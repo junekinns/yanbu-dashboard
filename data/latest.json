@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:51:29Z",
+ "generated_at": "2026-11-29T00:29:21Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:29Z",
+  "fetched_at": "2026-11-29T00:29:21Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 5,
   "baseline": 4.5,
   "tier": "평시",
-  "last_ok_at": "2026-11-28T18:51:29Z"
+  "last_ok_at": "2026-11-29T00:29:21Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:44Z",
+  "fetched_at": "2026-11-29T00:29:37Z",
   "events": [
    {
     "date": "2026-11-28",
@@ -349,8 +349,8 @@
    },
    {
     "date": "2026-11-16",
-    "time": "17:05",
-    "iso": "2026-11-16T17:05:00+03:00",
+    "time": "11:00",
+    "iso": "2026-11-16T11:00:00+03:00",
     "city": "메카",
     "type": "요격",
     "weapon": "드론",
@@ -475,20 +475,6 @@
    },
    {
     "date": "2026-11-11",
-    "time": "22:45",
-    "iso": "2026-11-11T22:45:24+03:00",
-    "city": "얀부",
-    "type": "경보",
-    "weapon": null,
-    "lat": 24.09,
-    "lon": 38.06,
-    "title": "Saudi Arabia gives all-clear in Taif, Yanbu, Khamis Mushait after alerts",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU5RUkJKb3F6MHdLb3g1MmdHVXZTWl9HQlh0VVhOcG02ZG1Ta3pWRWFCaklqc3dDZTIwbkpsY2c2M0RDWHU2dU9qd3d5UWNMRUpOUkY0UWxZR0d4dUJ6NHh1bmtsRGlOb1QtbzVFUjV6em5Wb2k1RjUyd3B0ekZIQTNqQkV1T2Jhc1NGU2JOem9uUnI2cjF1M2NqdFBEM0lHb3M4OFdkSDhLNFNfSjdIaF9WY3Axdw?oc=5",
-    "source": "Anadolu",
-    "outlets": 1
-   },
-   {
-    "date": "2026-11-11",
     "time": "19:56",
     "iso": "2026-11-11T19:56:01+03:00",
     "city": "메카",
@@ -514,6 +500,20 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGS3JRUWFtXzB0MTVXQ1dWSlZ1QjR5Z0pIeVpvR2p4MW1YRXBSaUtPYjFvY2c4WExqWVpGR2dGTFdPcDI4Mk1HLWxGN2pOTkNGOXFQY1hZYzFXN1R2RXhUeDlR?oc=5",
     "source": "뉴스1",
     "outlets": 2
+   },
+   {
+    "date": "2026-11-11",
+    "time": "11:00",
+    "iso": "2026-11-11T11:00:00+03:00",
+    "city": "얀부",
+    "type": "경보",
+    "weapon": null,
+    "lat": 24.09,
+    "lon": 38.06,
+    "title": "Saudi Arabia gives all-clear in Taif, Yanbu, Khamis Mushait after alerts",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU5RUkJKb3F6MHdLb3g1MmdHVXZTWl9HQlh0VVhOcG02ZG1Ta3pWRWFCaklqc3dDZTIwbkpsY2c2M0RDWHU2dU9qd3d5UWNMRUpOUkY0UWxZR0d4dUJ6NHh1bmtsRGlOb1QtbzVFUjV6em5Wb2k1RjUyd3B0ekZIQTNqQkV1T2Jhc1NGU2JOem9uUnI2cjF1M2NqdFBEM0lHb3M4OFdkSDhLNFNfSjdIaF9WY3Axdw?oc=5",
+    "source": "Anadolu",
+    "outlets": 1
    },
    {
     "date": "2026-11-11",
@@ -822,20 +822,6 @@
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uVUMwNTl0WE5JeGF2eUd3YlYtSS1UOGI5MHJSWmJlQzE3Y2R6RUxBXzNQSUxFeGVHdE9nakoxVW9YN3VvQzE0OE9iR3pwT3R1NHdiOXdqVnHSAVhBVV95cUxNblVDMDU5dFhOSXhhdnlHd2JWLUktVDhiOTByUlpiZUMxN2NkekVMQV8zUElMRXhlR3RPZ2pKMVVvWDd1b0MxNDhPYkd6cE90dTR3Yjl3alZx?oc=5",
     "source": "SBS",
     "outlets": 1
-   },
-   {
-    "date": "2026-10-29",
-    "time": "23:14",
-    "iso": "2026-10-29T23:14:57+03:00",
-    "city": "리야드",
-    "type": "피격",
-    "weapon": null,
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "후티 \"사우디 리야드 공항·아람코 석유시설 등 6곳 타격\"",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsaUdOemttRzFTb1U5MHlWa2JSeUZHZVhTMXZ2RnZFQUpqcmZjY0lpOUFhMWtveHQ3dmdBNl9kRnBEM0RUbkhFSVpMYTg3TjhYQnJiZE1KOFNaMWhHVm1QMnN0cC1GWGM?oc=5",
-    "source": "연합뉴스",
-    "outlets": 2
    }
   ],
   "tempo": {
@@ -856,10 +842,8 @@
    "메디나": {
     "7d": {},
     "total7d": 0,
-    "prev7d": {
-     "요격": 1
-    },
-    "prev_total": 1
+    "prev7d": {},
+    "prev_total": 0
    },
    "라비그": {
     "7d": {},
@@ -877,9 +861,9 @@
     "7d": {},
     "total7d": 0,
     "prev7d": {
-     "요격": 2
+     "요격": 1
     },
-    "prev_total": 2
+    "prev_total": 1
    },
    "타이프": {
     "7d": {},
@@ -976,16 +960,42 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-10-29",
-  "today": "2026-11-28",
-  "last_ok_at": "2026-11-28T18:51:44Z"
+  "history_since": "2026-10-30",
+  "today": "2026-11-29",
+  "last_ok_at": "2026-11-29T00:29:37Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:45Z",
+  "fetched_at": "2026-11-29T00:29:37Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-11-28 22:40",
+    "iso": "2026-11-28T22:40:01+03:00",
+    "places": [
+     "리야드",
+     "지잔",
+     "아브하",
+     "카미스무샤이트"
+    ],
+    "text_ar": "In response to the brutal Saudi aggression against our country and its heinous crimes against our people, including the targeting of power stations and civilian infrastructure in the capital, Sana'a, and several other governorates, The Yemeni Armed Forces, with Allah's help, carried out five qualitative military operations during the past 48 hours: The first operation targeted Khalid International…",
+    "text_ko": "수도 사나와 여러 다른 주에서 발전소와 민간 인프라를 겨냥하는 것을 포함하여 우리 나라에 대한 사우디아라비아의 잔혹한 침략과 우리 국민에 대한 끔찍한 범죄에 대응하여 예멘군은 알라의 도움으로 지난 48시간 동안 5차례의 질적 군사 작전을 수행했습니다. 첫 번째 작전은 칼리드 국제공항을 겨냥했으며...",
+    "url": "https://t.me/army21ye/4175"
+   },
+   {
+    "time": "2026-11-28 22:40",
+    "iso": "2026-11-28T22:40:01+03:00",
+    "places": [
+     "리야드",
+     "지잔",
+     "아브하",
+     "카미스무샤이트"
+    ],
+    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت الأولى مطار خالد الدولي بالرياض، والثانية استهدفت رادارين في منطقتي أبها وخميس مشيط، والثالثة استهدفت مصفاة جيزان، والرابعة استهدفت معمل غاز الحوية في المنطقة الشرقية، أما العملية الخامسة فقد استهدفت محطتي كهرباء الشقيق وجيزان، وقد حققت العمليات أهدافها بنجاح بفضل الله. جودة منخفضة http://t.me/army21ye",
+    "text_ko": "예멘군은 5차례의 정밀 군사 작전을 수행했다고 발표했다. 첫 번째 작전은 리야드의 칼리드 국제공항을, 두 번째 작전은 아브하와 카미스 무샤이트 지역의 두 대의 레이더를, 세 번째 작전은 지잔 정유소를, 네 번째 작전은 동부 지역의 하위야 가스 공장을, 다섯 번째 작전은 샤키크와 지잔의 발전소를 각각 목표로 삼았으며, 하나님의 은혜로 작전 목표를 성공적으로 달성했다. 저화질 http://t.me/army21ye",
+    "url": "https://t.me/army21ye/4176"
+   },
    {
     "time": "2026-11-28 20:12",
     "iso": "2026-11-28T20:12:42+03:00",
@@ -1072,6 +1082,17 @@
     "text_ar": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على استهدافِهِ لميناءِ الحديدةِ وتثبيتًا لمعادلةِ الميناءِ بالموانئِ. نفذتِ القواتُ المسلحةُ اليمنيةُ بعونِ اللهِ تعالى عمليتينِ عسكريتينِ نوعيتينِ: العمل…",
     "text_ko": null,
     "url": "https://t.me/army21ye/4162"
+   },
+   {
+    "time": "2026-11-25 21:40",
+    "iso": "2026-11-25T21:40:15+03:00",
+    "places": [
+     "제다",
+     "지잔"
+    ],
+    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين نوعيتين الأولى استهدفت ميناء جدة والأخرى استهدفت ميناء جيزان وكانت الإصابات مباشرة بفضل الله. جودة منخفضة http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4164"
    },
    {
     "time": "2026-11-25 21:06",
@@ -1605,89 +1626,78 @@
     "text_ar": "تمكنت قواتنا المسلحة بفضل الله فجر اليوم من إسقاط طائرة استطلاع مسلح نوع (CH4) تابعة للعدو السعودي أثناء قيامها بأعمال عدائية في أجواء محافظة الجوف وذلك بسلاح مناسب. وتعد هذه الطائرة هي الخامسة التي تمكنت قواتنا المسلحة من إسقاطها منذ بدء التصعيد. http://t.me/army21ye",
     "text_ko": "오늘 새벽, 사우디아라비아 적군의 무장 정찰기(CH4)가 자우프 주 상공에서 적대 행위를 벌이던 중 알라의 은총으로 우리 군이 적절한 무기로 이를 격추하는 데 성공했습니다. 이 드론은 긴장이 고조되기 시작한 이래 우리 군이 격추한 다섯 번째 드론이다. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4082"
-   },
-   {
-    "time": "2026-11-14 19:20",
-    "iso": "2026-11-14T19:20:19+03:00",
-    "places": [
-     "카미스무샤이트"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 72 غارة جوية استهدف بها الأعيان المدنية في محافظات صعدة وتعز ولحج والجوف وذلك من خلال طائرات \"F-15\" أقلعت من قاعدة خميس مشيط. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5020 غارةً جويةً وصاروخاً. http://t.me/army21ye",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트 기지에서 이륙한 F-15 전투기를 통해 사다, 타이즈, 라흐즈, 자우프 주에 있는 민간 시설을 대상으로 72회의 공습을 가했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 침략 공습 총계는 5,020회의 공습과 미사일입니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4081"
-   },
-   {
-    "time": "2026-11-14 16:42",
-    "iso": "2026-11-14T16:42:17+03:00",
-    "places": [],
-    "text_ar": "تمكنت قواتنا المسلحة من استهداف عدد من تحشيدات العدو السعودي التابعة للضابط السعودي بدر الحربي في منطقة خرز بمحافظة لحج بعدد من الصواريخ الباليستية وكانت الإصابات دقيقة ومباشرة بفضل الله وخلفت عشرات القتلى والجرحى وتدمير عدد كبير من الآليات. http://t.me/army21ye",
-    "text_ko": "우리 군은 라흐즈 주 카르즈 지역에서 사우디아라비아 장교 바드르 알-하르비 휘하의 사우디아라비아 적군 여러 부대를 탄도미사일 여러 발로 공격하는 데 성공했습니다. 알라의 은총으로 공격은 정확하고 직접적이었으며, 그 결과 수십 명이 사망하고 부상당했으며 다수의 차량이 파괴되었습니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4080"
    }
   ],
   "mentions7d": {
-   "카미스무샤이트": 8,
+   "카미스무샤이트": 10,
+   "지잔": 7,
    "나즈란": 7,
+   "리야드": 6,
    "타이프": 6,
-   "제다": 5,
-   "지잔": 4,
-   "리야드": 4,
+   "제다": 6,
    "라스타누라": 3,
-   "라비그": 1,
-   "메카": 1
+   "아브하": 2,
+   "라비그": 1
   },
-  "last_ok_at": "2026-11-28T18:51:45Z"
+  "last_ok_at": "2026-11-29T00:29:37Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:52Z",
+  "fetched_at": "2026-11-29T00:29:42Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-11-28T18:51:52Z"
+  "last_ok_at": "2026-11-29T00:29:42Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:52Z",
+  "fetched_at": "2026-11-29T00:29:43Z",
   "kr": [
    {
-    "date": "2026-11-28",
-    "published": "2026-11-28T17:47:05+00:00",
-    "source": "뉴시스",
-    "title": "사우디 주도 연합군 \"후티 발사 미사일 5발 요격\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZVjVTcjlsdUZvNEV0eTRjSlNXQ3pFeFJJZFFMLS1uSlNGWDdLd1NOcVBhNy00RDNLN2YtdjB2Qjc0NW1mUEZUSFlnaFNhUTFEY0NXUVR2ZTBWUWZmZjJJNNIBeEFVX3lxTE93aGhYVG1nUUEwS1NMbm5kSzVibTFFa3EwbC14ejVSdm5hYUl6cXoyd1hScVZJbnBoakdKT1VIVU5OMXNoUENINnJFR3pyNWpIblVzWUhZcURIdFF5cDBNU1J1eUtfT2U3THYyNVdnNGhMd3dicG16ZA?oc=5"
-   },
-   {
-    "date": "2026-11-28",
-    "published": "2026-11-28T16:56:00+00:00",
+    "date": "2026-11-29",
+    "published": "2026-11-29T00:00:00+00:00",
     "source": "연합뉴스",
-    "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGajV1MENHbWpiMU9hazV6SGdnNnZmeFFaWmpkMFBYaHNJRzR6NjM1MmY1eUxUY25IRUxhU1dxX3AtRDB1VlJVel8tanFZNnQ3ZkwyVS1hRnFoczV2dnVzUGlhbk45WUU?oc=5"
+    "title": "후티·사우디 충돌 격화…수도 겨냥해 맞불 난타전",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qQVFhVDRPeG1ZWTdiWDFGV0M4Z0tFU3d0LWRoN0Q3akxQLVFZdmIzeDAybkJNT19hRjhQd0wyb3hPUmo1dUVOZWc0ZXluWksxNkdRaF9GQTBZTWUzWDkwMF93cEkzNGc?oc=5"
    },
    {
     "date": "2026-11-28",
-    "published": "2026-11-28T14:29:25+00:00",
-    "source": "뉴스1",
-    "title": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5"
+    "published": "2026-11-28T23:58:00+00:00",
+    "source": "채널A",
+    "title": "사우디 연합군 “사우디 남부 향하던 탄도미사일 요격”",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82dm52M3lOcWhsbjFiTGRlZVF5T1FJVUhpOWFnVUxKT2NTMUZwazUxV2F2Q1UzZC1GSWNQaWJKenhSU3FBYjJNTi1oLTlWSWZJbHFzNHIwRk9MemFnbWfSAWNBVV95cUxQalhOWXNCV0hjZzJMaHFDMFFaOG1QUUtiSm1mMG9qVHBrZ21BZDF4ZHdVM2hmaDUxYXZMb29Ec0ZVal9vNExIU2Rsc2tLNGI0cFRBU2RaUU5mdkV4YzhjbG80Zk0?oc=5"
    },
    {
     "date": "2026-11-28",
-    "published": "2026-11-28T07:30:40+00:00",
-    "source": "뉴스1",
-    "title": "튀르키예·파키스탄, 후티 사우디 공격 규탄…\"집단방위 지원 강화\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUDlJWWxMNFRpc0lDTFV6VTR1TnVPd0UtTVV2LUNvMDNJWTRDaUhiRVBtbzN6b0lCZGEyNk55RmVnMHl4X3dveUhHdUhZZXBWWXpuLU4wd0I2RzExcWZxS1pB?oc=5"
+    "published": "2026-11-28T23:06:37+00:00",
+    "source": "SBS",
+    "title": "후티-사우디, 서로 수도 겨냥해 '맞불'…예멘 내전 충돌 격화",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Vmt2VzVuTGFaNGdqLVR4Tjl2V2xkQXRnZlliYXRiUEhPYzJDNXhKa0NubnRXQ2o1RkxwNXFONG8tcGNwQWVIdlAxeFQ1Wlp6UU8ycHB4eFJRd1hFcS14VFlrbnNHenBpdkE?oc=5"
    },
    {
     "date": "2026-11-28",
-    "published": "2026-11-28T01:36:42+00:00",
+    "published": "2026-11-28T22:50:02+00:00",
+    "source": "연합뉴스",
+    "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mQ2VEMmRGNnFvSUktdUpkOFQtSE9mLW85UzBkbUV2M09IZGFmNWZubk50U3hCaklEa1ZTRFQ5SDNpT3NWU09UYmcxTXNpeTVQMk9NOU8ta1E4MzN1N1lyT9IBYEFVX3lxTE9mQ2VEMmRGNnFvSUktdUpkOFQtSE9mLW85UzBkbUV2M09IZGFmNWZubk50U3hCaklEa1ZTRFQ5SDNpT3NWU09UYmcxTXNpeTVQMk9NOU8ta1E4MzN1N1lyTw?oc=5"
+   },
+   {
+    "date": "2026-11-28",
+    "published": "2026-11-28T22:28:06+00:00",
     "source": "뉴시스",
-    "title": "파키스탄·튀르키예 \"후티 공격받는 사우디 방어\"…집단방위 재확인",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sNlJLbG1PN1luQXJRVk84YWlGR2oyek1DY0tYOUcyaEZGdThnQVZYdUNkTHJMc3ptMHQzLU5wSzlJQ3NtTm5nNkt2QVAwOTNOTV9aR0RvTGY4WnFTQ1NqTNIBeEFVX3lxTE80NVpWVnFtUlpmdENYdXI3MmRsdHp6dGljYkZPSWhXbFJBbzd2U2E2TEdVbTBLcFpROEZkTGJsVVR6bHpNbVVKY2t1U2o3dXk5U2hyNVFlXzh5ZkpPTDJnbWJBTkU0LTJTUmlJYXBmazdpZ3JPRnBOVw?oc=5"
+    "title": "후티군, 공항 등 사우디 기반시설에 \"주말 5대 공습작전\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ma1pKS1UtODFPSDRVWTltM0MyeHJOUFphbHhTZ3F4cVpPOXBkRGw4R0NVS0FIUTJFRUpEanNROTZ0U1c0YWU0bHlYNDhidkVtOXVxdm1ZRENXcEgtb1dHRtIBeEFVX3lxTE4tX1dpUDZFZ2dkTG9jbE50LU02ZnQzejZ6LVltYXdUNlE4QmVpNml1Ym9OSTkzb2JoRlZhRlJOUXp6dXZRenowcEdUa2VZMjFVSVNDMVhUNUM4ZklDblVnWUQzWGl1XzVtSzFHaFB5YktnaTNaaUtKOA?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-11-28",
+    "published": "2026-11-28T16:28:24+00:00",
+    "source": "The National",
+    "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5"
+   },
    {
     "date": "2026-11-28",
     "published": "2026-11-28T09:43:30+00:00",
@@ -1697,10 +1707,10 @@
    },
    {
     "date": "2026-11-27",
-    "published": "2026-11-27T22:20:34+00:00",
-    "source": "Al Jazeera",
-    "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1AxQ1VuRm8tYXVibV8xNVpzMlNzZjZ6RkVHdmo4MlYxUzh1anRoektwcnZfcGFXX2ZrQ2pTLXZQb3BqU3BrZF9tQTN3dzVobGxBRzlFUGVkTVZuc2htUTJFeGlSM2JTZGdZZEpUR3RlZFRGQ3I5N0hhNzFOWFNwTUlDNmwxaS1FRVpMMk44NHBJTFVybFJtaXV1Q2VBeVBQZExHNVRMUmpEUdIBrwFBVV95cUxNdHN6TDh4OF9ZNng4Ums1MlB0UlZPT0hmVndtOFpLbVlDMFQ5M3BuUDJzYXJjY2RLNzZ5T19XbE9KZTZDX0FCMVpNbGwxMEt3RkcwalFoQXRBMjlTaG5vSE1TdGh0M0ZhcFg0RVlVT0dMY1RBd01CWHQwMXhrXzN0Zl85UzM0Z3E4TXYybHBKNndiZUxVVnpOVnk4OWI2S3JuTExUQlRQOWNRWFVjWU9r?oc=5"
+    "published": "2026-11-27T17:09:00+00:00",
+    "source": "AP News",
+    "title": "Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWNfVjBoUnQyN3lnTjdDVXdrSFZRaDFTYU9xQzk4ZkZtbE9nLUNxUUhJczE0aTVHRVliZ3Zlal9VanlaTWEyYmt0b2ZfcFlKV1c4SXVxLVE5SXRQaHl4bGJpcnpKWDJRWGVtZXRJOGVkMlIzR3I1TEVieldaZUNXSGdnT2ZxTXpfMkZoWWpycGZSZzRiQjhnN0dxd29Hc1lOZWpjMXppMXlDU3BhWkE?oc=5"
    },
    {
     "date": "2026-11-27",
@@ -1710,30 +1720,23 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1RiU2ROT3VrX1NKSmpEeGNsQXpzZDREM2NaR2I2T3BWNTBydDdCcW9vcnR1YVhuQlZMdGROU0FOOU84X2QwYWIwRFR6V0ZXSDlhQ3loSzY0X0R1TnJQNno4cGJrcFNKTHdQQ0xBSlVXVjFyQTFqQWdxQWpEWldBTk1PRklJRUZEdHN5b3JnTE1FZDRfVU5ncE1FY3JnVVB0MUlDakczWVJhWS1zZUdOUlhIbGl6MDhhOVhVWXZyVnNyRFZHSEdQQThiWQ?oc=5"
    },
    {
-    "date": "2026-11-27",
-    "published": "2026-11-27T08:00:00+00:00",
-    "source": "The National",
-    "title": "Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3ZyS1JmQzZjVFBiWkpZNnJoTkNBSlFkajR3THFUT0RieVFPTnVaOF9PdEU2aXU4LUFJUkExbks5dnp2WGFFRHFPVFpONEFZejVjWk1GUWdxSjBrZnlxb0JLUWZuR2x4MVdmb1R4TnhSSlpCS1N4c0p3TmZXbTdLU0V3MzFPVFV0cmxuUEtYVkNpQQ?oc=5"
-   },
-   {
-    "date": "2026-11-27",
-    "published": "2026-11-27T01:55:00+00:00",
+    "date": "2026-11-26",
+    "published": "2026-11-26T20:56:28+00:00",
     "source": "Reuters",
-    "title": "Oil notches first weekly gain in November on supply fears",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTzVQVzE5aGdzbGVhNEUtVl94M0V3RjN5Rks4UDU0U0plazFDcjFnUTBMMHBvdk9BRzFaVHljSXk1ZFdzSjlRTVRXNGZ0cnRyUWRRbFJaRjBsVWNFbDZqSnQ0cHo0TW5fRDlwMWlKWDI3V2ROcnlXczVET1RqSXR6UGtZSTZ0OTQtY1YwaG1yYTRwQnZ6TW43azNGNTFqMmpkNFhtbVJwRnVkVERhR1NnSlFIMzExZw?oc=5"
+    "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c?oc=5"
    }
   ],
-  "last_ok_at": "2026-11-28T18:51:52Z"
+  "last_ok_at": "2026-11-29T00:29:43Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-28T18:51:53Z",
+  "fetched_at": "2026-11-29T00:29:44Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 22,
-  "baseline": 28.0,
-  "baseline_n": 16,
+  "count": 42,
+  "baseline": 32.5,
+  "baseline_n": 20,
   "tier": "정상",
   "history": {
    "2026-09-16T15": 37,
@@ -2052,14 +2055,15 @@
    "2026-11-27T18": 31,
    "2026-11-28T01": 22,
    "2026-11-28T10": 32,
-   "2026-11-28T18": 22
+   "2026-11-28T18": 22,
+   "2026-11-29T00": 42
   },
-  "last_ok_at": "2026-11-28T18:51:53Z"
+  "last_ok_at": "2026-11-29T00:29:44Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-11-28T18:51:53Z",
-  "last_ok_at": "2026-11-28T18:51:53Z"
+  "fetched_at": "2026-11-29T00:29:44Z",
+  "last_ok_at": "2026-11-29T00:29:44Z"
  }
 }
