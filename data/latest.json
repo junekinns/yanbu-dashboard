@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:29:21Z",
+ "generated_at": "2026-11-29T08:38:35Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:21Z",
+  "fetched_at": "2026-11-29T08:38:35Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 5,
   "baseline": 4.5,
   "tier": "평시",
-  "last_ok_at": "2026-11-29T00:29:21Z"
+  "last_ok_at": "2026-11-29T08:38:35Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:37Z",
+  "fetched_at": "2026-11-29T08:38:56Z",
   "events": [
    {
     "date": "2026-11-28",
@@ -962,12 +962,12 @@
   "history_days": 31,
   "history_since": "2026-10-30",
   "today": "2026-11-29",
-  "last_ok_at": "2026-11-29T00:29:37Z"
+  "last_ok_at": "2026-11-29T08:38:56Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:37Z",
+  "fetched_at": "2026-11-29T08:38:57Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1639,21 +1639,35 @@
    "아브하": 2,
    "라비그": 1
   },
-  "last_ok_at": "2026-11-29T00:29:37Z"
+  "last_ok_at": "2026-11-29T08:38:57Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:42Z",
+  "fetched_at": "2026-11-29T08:38:57Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-11-29T00:29:42Z"
+  "last_ok_at": "2026-11-29T08:38:57Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:43Z",
+  "fetched_at": "2026-11-29T08:38:57Z",
   "kr": [
+   {
+    "date": "2026-11-29",
+    "published": "2026-11-29T08:27:28+00:00",
+    "source": "연합뉴스",
+    "title": "파키스탄, 후티반군 공격받는 '방위협정국' 사우디에 병력 파견",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUUdYWW0wc0h3N3ZlMFNweWRZTmJRYmwzSy1tX0JZVzhvZ1R2QkJYMGpvbWtidDhzNnlNZW8wZ2lCdV8wNDJOZXppT1Nic203ZFhUZWh1aC01REtLdUx2VTAtYThCSmprN3lZYVpjcWtUd0Vo?oc=5"
+   },
+   {
+    "date": "2026-11-29",
+    "published": "2026-11-29T02:57:01+00:00",
+    "source": "SBS",
+    "title": "[자막뉴스] 후티-사우디, 상대방 수도 겨냥해 맞불 난타전",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazFpZ0RLZHR4dTcwdTE4bkk4Y2xSdzdzS3I1R2VtMGJUYUsyQWFLTTdGQnoydlNMa3hQdVdWQldTY0E4R3lZd0Y3VnZCMmhWU0JLZnhpSXZrX3RtVVQwamhLQktkbEhXTWJEdHZNWmRGR2tVdjA2dHBHUkExdldvc2lxYmM5N0s0Y0FtYVZSSQ?oc=5"
+   },
    {
     "date": "2026-11-29",
     "published": "2026-11-29T00:00:00+00:00",
@@ -1674,29 +1688,15 @@
     "source": "SBS",
     "title": "후티-사우디, 서로 수도 겨냥해 '맞불'…예멘 내전 충돌 격화",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Vmt2VzVuTGFaNGdqLVR4Tjl2V2xkQXRnZlliYXRiUEhPYzJDNXhKa0NubnRXQ2o1RkxwNXFONG8tcGNwQWVIdlAxeFQ1Wlp6UU8ycHB4eFJRd1hFcS14VFlrbnNHenBpdkE?oc=5"
-   },
-   {
-    "date": "2026-11-28",
-    "published": "2026-11-28T22:50:02+00:00",
-    "source": "연합뉴스",
-    "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mQ2VEMmRGNnFvSUktdUpkOFQtSE9mLW85UzBkbUV2M09IZGFmNWZubk50U3hCaklEa1ZTRFQ5SDNpT3NWU09UYmcxTXNpeTVQMk9NOU8ta1E4MzN1N1lyT9IBYEFVX3lxTE9mQ2VEMmRGNnFvSUktdUpkOFQtSE9mLW85UzBkbUV2M09IZGFmNWZubk50U3hCaklEa1ZTRFQ5SDNpT3NWU09UYmcxTXNpeTVQMk9NOU8ta1E4MzN1N1lyTw?oc=5"
-   },
-   {
-    "date": "2026-11-28",
-    "published": "2026-11-28T22:28:06+00:00",
-    "source": "뉴시스",
-    "title": "후티군, 공항 등 사우디 기반시설에 \"주말 5대 공습작전\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ma1pKS1UtODFPSDRVWTltM0MyeHJOUFphbHhTZ3F4cVpPOXBkRGw4R0NVS0FIUTJFRUpEanNROTZ0U1c0YWU0bHlYNDhidkVtOXVxdm1ZRENXcEgtb1dHRtIBeEFVX3lxTE4tX1dpUDZFZ2dkTG9jbE50LU02ZnQzejZ6LVltYXdUNlE4QmVpNml1Ym9OSTkzb2JoRlZhRlJOUXp6dXZRenowcEdUa2VZMjFVSVNDMVhUNUM4ZklDblVnWUQzWGl1XzVtSzFHaFB5YktnaTNaaUtKOA?oc=5"
    }
   ],
   "en": [
    {
-    "date": "2026-11-28",
-    "published": "2026-11-28T16:28:24+00:00",
-    "source": "The National",
-    "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5"
+    "date": "2026-11-29",
+    "published": "2026-11-29T07:54:38+00:00",
+    "source": "ABC News",
+    "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlNrbHVCSUhGZ0FaSEZuaHBIbXRWNVNPZEk1OEt0TVotTml1WU93X18zeG9OXzhGaUZkX3ZNM1ZqZlZXeXd6YlZ6UjExZ2hsbVdfbl9aTGpxRXpGaUZvWDA1Mm44N0dkQ2ZCZzdnczI2WTN0eVdYeXdSM2tTV3dkM3ZnRjlHWk1WbXpQbzVZNjBycEZuY0V4UFFTWnRPSlpuckHSAacBQVVfeXFMTVFkZnhxVG5fTDBfZlZ3VXFnQ2x3N0xJaVljWDF3d0tZRld0bTdfUzBySFNGaWdzSjNIRUlremxkRzBBZk1BWUsydmVTZ09LVWJDVjNGV0djeXZuYjdCRzRsaVNoSkVSeExTaWJwMkNzd3RZbzZtTzNyQzhwRlBaeno2SGl3ZDMtY3JCWkJKaE5HTHp1SFpXV1V4cWI1cVMzbnU5ZXdiRTg?oc=5"
    },
    {
     "date": "2026-11-28",
@@ -1706,37 +1706,37 @@
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmRDVXQzS2ZBQjM5NUtnVzhxOXFKcVF5ZC1zZ2c4R1dvU2xjaG9vbFNYZm9UanNJUHZJQlhsYW5mUWRmdzE4aE56WXR1ZW4wbnlvaFZvNmdiUUZUdHNXMm5aRkszX3loTlVkZ0daclA5Uk5yVTFWODBHYWgzX2xZaklCTlVENlpkb0g1YWdkcGRCcV9rSDNKb1JtN3hYMFFCcW5FSVE3STRWcW84RTE2WVluQTBldnZOdjJDRnNUMUstWlJmUXAzOWRQQWRwUQ?oc=5"
    },
    {
+    "date": "2026-11-28",
+    "published": "2026-11-28T08:25:00+00:00",
+    "source": "The National",
+    "title": "Middle East latest: Saudi Arabia intercepts Houthi missiles targeting Riyadh and Eastern Province",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5"
+   },
+   {
+    "date": "2026-11-27",
+    "published": "2026-11-27T19:18:26+00:00",
+    "source": "The Washington Post",
+    "title": "Houthis report 11 killed, including children, in an airstrike, and other Mideast news",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclBnZVlkeUYzNzR4UDBkLTd0N3NyZ3ZoUXFtNzFDU3ZxSlZTVzhjS0VKaTJGdjlwZmxiR3VqRDhTdUlNcS10NTUyVmtPdllvV3NTcGNDcHkyVzZ0QzR5Uk43WHNXS3RMbkE4R3MxdVlmV2d6V3ItbDFVenVnbG9hZ2lGdUNaRDNyT0s0OHp5bFpkTnZiaHdxaHp5M01VOFZWc09MZ1dIQlFlZ0VfNzl1YWVmYmRGaTU4TXltcEMxVmRUeVRka0d3U0xiLVlfUGZWZHJleUl3?oc=5"
+   },
+   {
     "date": "2026-11-27",
     "published": "2026-11-27T17:09:00+00:00",
     "source": "AP News",
     "title": "Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWNfVjBoUnQyN3lnTjdDVXdrSFZRaDFTYU9xQzk4ZkZtbE9nLUNxUUhJczE0aTVHRVliZ3Zlal9VanlaTWEyYmt0b2ZfcFlKV1c4SXVxLVE5SXRQaHl4bGJpcnpKWDJRWGVtZXRJOGVkMlIzR3I1TEVieldaZUNXSGdnT2ZxTXpfMkZoWWpycGZSZzRiQjhnN0dxd29Hc1lOZWpjMXppMXlDU3BhWkE?oc=5"
-   },
-   {
-    "date": "2026-11-27",
-    "published": "2026-11-27T15:36:41+00:00",
-    "source": "The National",
-    "title": "Saudi Arabia shoots down 90 per cent of Houthi missiles in five-month barrage",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1RiU2ROT3VrX1NKSmpEeGNsQXpzZDREM2NaR2I2T3BWNTBydDdCcW9vcnR1YVhuQlZMdGROU0FOOU84X2QwYWIwRFR6V0ZXSDlhQ3loSzY0X0R1TnJQNno4cGJrcFNKTHdQQ0xBSlVXVjFyQTFqQWdxQWpEWldBTk1PRklJRUZEdHN5b3JnTE1FZDRfVU5ncE1FY3JnVVB0MUlDakczWVJhWS1zZUdOUlhIbGl6MDhhOVhVWXZyVnNyRFZHSEdQQThiWQ?oc=5"
-   },
-   {
-    "date": "2026-11-26",
-    "published": "2026-11-26T20:56:28+00:00",
-    "source": "Reuters",
-    "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c?oc=5"
    }
   ],
-  "last_ok_at": "2026-11-29T00:29:43Z"
+  "last_ok_at": "2026-11-29T08:38:57Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-29T00:29:44Z",
+  "fetched_at": "2026-11-29T08:38:58Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 42,
-  "baseline": 32.5,
-  "baseline_n": 20,
+  "count": 31,
+  "baseline": 30.0,
+  "baseline_n": 10,
   "tier": "정상",
   "history": {
    "2026-09-16T15": 37,
@@ -2056,14 +2056,15 @@
    "2026-11-28T01": 22,
    "2026-11-28T10": 32,
    "2026-11-28T18": 22,
-   "2026-11-29T00": 42
+   "2026-11-29T00": 42,
+   "2026-11-29T08": 31
   },
-  "last_ok_at": "2026-11-29T00:29:44Z"
+  "last_ok_at": "2026-11-29T08:38:58Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-11-29T00:29:44Z",
-  "last_ok_at": "2026-11-29T00:29:44Z"
+  "fetched_at": "2026-11-29T08:38:58Z",
+  "last_ok_at": "2026-11-29T08:38:58Z"
  }
 }
