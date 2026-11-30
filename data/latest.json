@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:58:25Z",
+ "generated_at": "2026-11-30T21:16:06Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:25Z",
+  "fetched_at": "2026-11-30T21:16:06Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 5,
   "baseline": 4.5,
   "tier": "평시",
-  "last_ok_at": "2026-11-30T07:58:25Z"
+  "last_ok_at": "2026-11-30T21:16:06Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:44Z",
+  "fetched_at": "2026-11-30T21:16:21Z",
   "events": [
    {
     "date": "2026-11-30",
@@ -780,34 +780,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HRGZHcXZ0Tmx4RDN5eGttUW82Y0drVm84Rk1GczZFMWF6SXdFdmJibS0wM0hLN0x1N3c1eHhnVkZ6dldjWmtDYTRTOHZ6M3JrMDlDMVl6WHlMRkNkMHZhdFZR?oc=5",
     "source": "뉴스1",
     "outlets": 1
-   },
-   {
-    "date": "2026-10-31",
-    "time": "09:51",
-    "iso": "2026-10-31T09:51:54+03:00",
-    "city": "리야드",
-    "type": "요격",
-    "weapon": "드론",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "Saudi coalition intercepts ‘hostile drone’ in Riyadh region",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWhKQUFOMGpCSTdGR3NpN1Y4dk9wM1JWaVZFYXJXVWtfLTFxT1JRLWhWckNaQXlYYWd3dk4teGVlY1FxdGhrNjg0bFA1QmctZ2RLMXlLX1ZYMllXVXpMdnVabGlhT19WT1BqNV85ZEhuMko0UzNDM2ZpeDMyczVJRnhyQnMzM2VmcTQ1SGtQSGJQVUFUMWQyR0ZFQ0FiS0tTd3E0X0gzQTBoQjhuNjd6RnA1emZQZGPSAbwBQVVfeXFMTTRQeHdPU1BOUVVvUG0tbWRxaHJod1l2QkdtQ1lFRFozelJaNTc4RHFIQ1Y0cmY2UWUwSV9sdnEtb1dyYXBkMXQ4ZG9DclJVUm4tNGFpNnFkSkw1VzFQRlhZdURaWHV4U3lzY2xxdkNNaWc0QjVBSGNFejYtVThfU09SWEYxYjhFNUpZQjFybEE1Q2xKR3Bxd1RuZ0hlNC1oUW1zblZIMUJUQzh5VkJlRUtUeDJ6VTRYMHRnazM?oc=5",
-    "source": "Al Arabiya",
-    "outlets": 1
-   },
-   {
-    "date": "2026-10-31",
-    "time": "05:29",
-    "iso": "2026-10-31T05:29:00+03:00",
-    "city": "메카",
-    "type": "피격",
-    "weapon": "드론",
-    "lat": 21.39,
-    "lon": 39.86,
-    "title": "사우디 \"후티, 메카 겨냥 무인기 공격 시도\"",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0RkY4c2VaYVh6T3pPWlhYQlpQdDBObk5femIyNW53VzROT1NvaTNYUlAyc3hONGRZTDNlVlB0YVBjajM3ZU1PT0dFX0NCVXp3amIxLUNTV1NLaTRNT2s4WnFlZmRPVjg?oc=5",
-    "source": "연합뉴스",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -945,17 +917,47 @@
     "prev_total": 0
    }
   },
-  "history_days": 31,
-  "history_since": "2026-10-31",
-  "today": "2026-11-30",
-  "last_ok_at": "2026-11-30T07:58:44Z"
+  "history_days": 30,
+  "history_since": "2026-11-02",
+  "today": "2026-12-01",
+  "last_ok_at": "2026-11-30T21:16:21Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:45Z",
+  "fetched_at": "2026-11-30T21:16:21Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-11-30 22:59",
+    "iso": "2026-11-30T22:59:55+03:00",
+    "places": [
+     "카미스무샤이트"
+    ],
+    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من استهداف محطة الغاز في خميس مشيط وكانت الإصابة دقيقة ومباشرة وتسببت بنشوب حرائق كبيرة. هذا الاستهداف يأتي في إطار الرد على العدوان السعودي الغاشم الذي يستهدف محطات الغاز والأعيان المدنية في بلدنا العزيز. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4198"
+   },
+   {
+    "time": "2026-11-30 20:14",
+    "iso": "2026-11-30T20:14:36+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 90 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وإب وعمران وحجة والضالع وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 6314 غارة جوية وصاروخا. http://t.me/army21…",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4197"
+   },
+   {
+    "time": "2026-11-30 19:44",
+    "iso": "2026-11-30T19:44:30+03:00",
+    "places": [],
+    "text_ar": "باصطفاف شعبي تاريخي وجهوزية جهادية تامة وروحية إيمانية عالية.. اليمن يخرج مع غزة ويحيي ذكرى استقلال جنوبه من المحتل البريطاني البغيض وهو يخوض معركة استقلاله وخلاصه من الوصاية السعودية الإجرامية. مليونية \"في عيد الجلاء التعبئة مستمرة.. نصرة لغزة ومواجهة للعدو السعودي\" ⁧ #صنعاء ⁩ ⁧ #ميدان_السبعين ⁩",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4196"
+   },
    {
     "time": "2026-11-30 05:47",
     "iso": "2026-11-30T05:47:09+03:00",
@@ -1577,50 +1579,6 @@
     "text_ar": "الغارات العدوانية التي نفذها العدو السعودي في محافظة صنعاء وغيرها من المحافظات لن تمر دون رد، وعواقب عناده ستكون وخيمةً عليه وستكون مصالحه ومنشآته ثمناً لذلك. http://t.me/army21ye",
     "text_ko": "사우디아라비아 적군이 사나 주와 다른 주에서 자행한 공격적인 공습은 응징 없이 지나가지 않을 것이며, 그들의 완고함이 초래할 결과는 심각할 것이고 그 대가는 그들의 이익과 시설이 치르게 될 것입니다. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4097"
-   },
-   {
-    "time": "2026-11-16 19:40",
-    "iso": "2026-11-16T19:40:51+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 88 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات صعدة وتعز ولحج والجوف ومأرب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف، والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5183 غارة جوية وصاروخا. http://t.me/army21ye",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 동원하여 카미스 무샤이트 및 타이프 기지에서 이륙하여 수도 사나, 사다, 타이즈, 라흐즈, 자우프, 마리브 주를 겨냥한 88회의 공습과 미사일 공격을 가했으며, 나즈란에서는 미사일 공격을 가하여 민간인 사상자가 발생했다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 공격 총계는 5,183회의 공습과 미사일 공격에 달한다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4095"
-   },
-   {
-    "time": "2026-11-16 19:35",
-    "iso": "2026-11-16T19:35:11+03:00",
-    "places": [],
-    "text_ar": "مشاهد نوعية من عمليات استهداف التحشيدات التابعة للعدو السعودي وآلياتهم في جبهات المضاربة ورأس العارة (قبل طردهم منها) بطائرات شواظ الانقضاضية - 16 نوفمبر 2026م",
-    "text_ko": "사우디아라비아 적군의 집결 병력 및 장비를 쇼아즈 공격 드론으로 무자라바 및 라스 알-아라 전선에서 공격한 장면(적군을 격퇴하기 전) - 2026년 11월 16일",
-    "url": "https://t.me/army21ye/4094"
-   },
-   {
-    "time": "2026-11-16 18:58",
-    "iso": "2026-11-16T18:58:53+03:00",
-    "places": [],
-    "text_ar": "مشاهد طرد تحشيدات العدو السعودي بقيادة الضابط فارس الشمّري من عدد من المواقع شرق مديرية رغوان بمحافظة مأرب - 16 نوفمبر 2026م",
-    "text_ko": "마리브 주 라그완 지구 동쪽 여러 지역에서 파리스 알-샴마리 장교가 이끄는 사우디아라비아 적군의 집결을 몰아내는 장면 - 2026년 11월 16일",
-    "url": "https://t.me/army21ye/4092"
-   },
-   {
-    "time": "2026-11-16 18:58",
-    "iso": "2026-11-16T18:58:53+03:00",
-    "places": [],
-    "text_ar": "ترقبوا 07:30 م مشاهد نوعية لاستهداف التحشيدات التابعة للعدو السعودي بطائرات شواظ الإنقضاضية في جبهات المضاربة ورأس العارة",
-    "text_ko": "오후 7시 30분에 무자라바와 라스 알-아라 전선에서 쇼와즈 공격기로 사우디아라비아 적군의 집결지를 타격하는 장면을 기대해 주십시오.",
-    "url": "https://t.me/army21ye/4093"
-   },
-   {
-    "time": "2026-11-16 14:26",
-    "iso": "2026-11-16T14:26:48+03:00",
-    "places": [],
-    "text_ar": "ترقبوا الساعة الرابعة عصرا مشاهد طرد تحشيدات تابعة للعدو السعودي بقيادة الضابط السعودي فارس الشمري من عدد من المواقع شرق مديرية رغوان بمحافظة مأرب",
-    "text_ko": "사우디아라비아 마리브 주 라그완 지구 동쪽의 여러 지역에서 사우디아라비아 장교 파리스 알-샴마리의 지휘 하에 사우디아라비아 적군의 병력 집결이 해산되는 장면을 오후 4시에 지켜보십시오.",
-    "url": "https://t.me/army21ye/4091"
    }
   ],
   "mentions7d": {
@@ -1629,108 +1587,108 @@
    "리야드": 9,
    "지잔": 9,
    "나즈란": 7,
-   "타이프": 6,
+   "타이프": 7,
    "아브하": 3,
    "라스타누라": 3
   },
-  "last_ok_at": "2026-11-30T07:58:45Z"
+  "last_ok_at": "2026-11-30T21:16:21Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:49Z",
+  "fetched_at": "2026-11-30T21:16:24Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-11-30T07:58:49Z"
+  "last_ok_at": "2026-11-30T21:16:24Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:49Z",
+  "fetched_at": "2026-11-30T21:16:25Z",
   "kr": [
    {
     "date": "2026-11-30",
-    "published": "2026-11-30T07:10:00+00:00",
-    "source": "JTBC",
-    "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBma3F1dmNOSm1ScGx5M0FyWWUtQksyS2hPbXowUDJMWDluRWc5Xy15ZHJMeWtTR09TS3BpWUoyWkRBZ2VsNDk2a0U2RDRIZjVzMThEWA?oc=5"
+    "published": "2026-11-30T19:57:00+00:00",
+    "source": "KBS",
+    "title": "“사우디 남부 가스시설, 후티 드론에 피격…가동 차질 없어”",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2NVNsb21lZW5CdHl1TlRzUDYteGxuZWxwX01QY3dwb29uZjdMMWpvT1lKbXZGVVpLZVBfZno1SkVycnRxeklUdTlyWjZyUktZZWlFTGtiV0FJNWs?oc=5"
    },
    {
     "date": "2026-11-30",
-    "published": "2026-11-30T06:05:00+00:00",
-    "source": "한국일보",
-    "title": "파키스탄, 사우디에 파병...후티 반군 공격에 '공동방위조약' 가동",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJVzBoM1NOOWxrMk5LVlRBTER6YTl3NXlHSk9yZVpuLU9wclV1dTJQVUVia0hfenY0am5GS3J5UXdaVERsVWszWWNXeUJUa0JQbWRQdGF4c1RtMFgtRnNEVTVJaTRzR1g3bDhMbWtR0gFzQVVfeXFMT3lwaUl0RGdZSVc5VEdnS1N3dUN1S2lmVWI5aFZ5RVhMX1d3UEtiOE15OEpqUVpoQkZsRVdFNXdrZzA3LTduak1mRktEeHdON2FDaUVjME9oWnY0anNSU0ZTRDlTWHFLRnpucVdZc3lOZkFZZw?oc=5"
+    "published": "2026-11-30T17:11:00+00:00",
+    "source": "연합뉴스",
+    "title": "예멘 반군 후티 \"유엔·오만 통해 사우디에 포괄적 휴전 제안\"",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VWgtb2xqTjF2aVlnTTNQczJfWmNQN0lmTXBsaUc2cDJiTkhfNzFuRTRIajNkNnFLWHdyZV9BNk1Lcml0LS1UOEM4eVpyRElSVHhmUlYwb1dmeFBxYno5dWx1RWlOM3M?oc=5"
    },
    {
     "date": "2026-11-30",
-    "published": "2026-11-30T04:45:56+00:00",
+    "published": "2026-11-30T17:00:26+00:00",
     "source": "뉴시스",
-    "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DVGxaSWtHSldDN0FRdEVJT3g2bEh0YmVqZ1liRnNQVG1jQ3NlM1VLYjAyX19SeDFjRzU5N1ZLNGRRcFJwMU9VRDg3RE9vQVFsb1Vnc0wxZmxrVHZIWVlMbNIBeEFVX3lxTFAwdWp1N3ZLdjg1dl8zV3dCeXNVX2ZEMlpmdGZoVzBlTV9sb1N6Y0pjVDE2Qm1sWE9jUUYyRnhMQkVsNnEyYW1Eb1RKdjBNUEVyTG0wbWM4N1loV3EyNVlVbEc5UTMwNUxSb1RiSU15V1hJS0NJdVU2Vw?oc=5"
+    "title": "예멘 후티, 사우디에 전면 휴전 제안…중재국 오만에 평화안 전달",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41RVhfb2tNQVVKVzdLVmJaS0lZSVY0Z2NVYWw1Q1NwdHd4Rk5aNmNfZWxFR0dPbi1HcGMwN0JRRzJWUzh2QlpFQUc1Mk1LZWpSQi1xU1oyaVBCMTR1T3hEcdIBeEFVX3lxTE9VOWJ6X2RFX2g3Sl9hUmVldEhDU244bXVsSzBWQmxEWWNmRHVBdDZhRDBvWVp4N0xQdzk0Nmd6WURVdTNlclU4X3ltXzk1ZEVCb1ZYYWg3X2RqRmgzTlg4Zm1XUjhZamg3aTlhYjlMdU9zRGlUZEUwWQ?oc=5"
    },
    {
-    "date": "2026-11-29",
-    "published": "2026-11-29T22:59:00+00:00",
-    "source": "경향신문",
-    "title": "후티 “사우디 제다항·가스시설 등 5곳 공격”",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TGF3TGZyNmwwYzM2bnBxUVVjWWl6Wm1IV2sxU1J2VlZGUllDalQ3TEZDazE2MGd6VFYzM1ZYT0c0cjlZN1hWNTg4OGRId2dEUHhPWlEtdjhzZ9IBX0FVX3lxTE1vYVU5cktwdmFqOWpJd1NaMk1ON0xyelYzeFJWRkpHMUs0ZXR2OW5MRzVVaThrYXMzdDJQa2lwMmpmbGE2dDdxZmNVeWtSeE85MlZUY0ZEcjg2YVpDMllJ?oc=5"
+    "date": "2026-11-30",
+    "published": "2026-11-30T16:53:00+00:00",
+    "source": "KBS",
+    "title": "후티 “유엔·오만 통해 사우디에 포괄적 휴전 제안”",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNnZycWMtaTczUEtYN2lTcnJTUDFZMmZ4WFRYcGRyclZLOHdDN3pqQmxNZnB5QVFTMVpPY0lSd2swdTRhVXNUblkzYXk5TFFRUVdKR2huUnROQ1k?oc=5"
    },
    {
-    "date": "2026-11-29",
-    "published": "2026-11-29T22:23:00+00:00",
-    "source": "SBS",
-    "title": "후티 사우디 제 1, 2 도시 정밀타격",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uZFR6OUkwZnp1VGVqVlpRak5uZWlLNGNLUkFTTHVsbjBadnhSSTk5anVrX2NqVGNHa0hGdVphMEh4U0ppMVdleDJTSEZrVXBRemNZ0gFYQVVfeXFMTzRncDhUSGN6TkxtSGVnNVZLaVBFakZNTjI0d0pOakNIY1FHUng2M3l2MHZUVFNmYV9iNzNqck9NUkpZWUhRUVg5YVFUallJZDBoNEp1amZsbQ?oc=5"
+    "date": "2026-11-30",
+    "published": "2026-11-30T10:42:00+00:00",
+    "source": "채널A",
+    "title": "기뢰 설치 전 해상드론 ‘쾅’…중동 긴장 고조",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51WmN4R3FMdWxGX3pTaFJnTXVsZTg4RXhVUFRrc25LeGE4TWYzUk9Tc1BYZ0ZBMjlkTk90YXpwRVhSblM4UW5MckE0WExodEdJc2gwT2poeVRzdmlWZmfSAWNBVV95cUxOR0dGVVdHRlM0QjFjYURyWGJRY0drZnlyWmdfb2lrY1pVb01GVGxpbmtEZ2xFaHdndG14OGlDdXZCYWF3aUVQcVZ6dExHNlRrM3c2QTlJWjBfOXhudWUxWTNUY2s?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-11-30",
+    "published": "2026-11-30T17:30:18+00:00",
+    "source": "Reuters",
+    "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5"
+   },
+   {
+    "date": "2026-11-30",
+    "published": "2026-11-30T15:26:50+00:00",
+    "source": "Al Jazeera",
+    "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0dFcTdlaC1vaElyMGRwVkJhaFVkQVF4M0o4UTRpc2FNcjJENlhxelRNX2d3dm1NR29uUUhJcFBFZkl4MHI5U0FkZWVzaTVib2xoYXFTTl9UV3Z0bUZ1UXI1THNBbGxkeGQyOTl4WEdEU0FlQVhFMnBuT1ZRNmtzUEpNOFJ2NzIxU1FkRERIcTA5d1ot0gGaAUFVX3lxTE92bGFkenFpSGlLZU5FUVdESlBmbGk4MGNMZEZWRmNMLVh3SWktZVYzWTJNdHZzSXhkRi0tV1ZSanEzeG9OZVdZOWxzejM1VERLcnljd3NlN1V4clNZUDFFTWFoNmlCclBCX01PRjRSSmdkVk9XZlZBakppbjZYWndFb0V3TkFQU1htY3hFbHhyMlctMTVyVDRqLVE?oc=5"
+   },
+   {
+    "date": "2026-11-30",
+    "published": "2026-11-30T11:21:47+00:00",
+    "source": "Al Jazeera",
+    "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT05LVXRuUHJTZ2J2T0F3VlFBd2RwdWZvTTVqVGxWc1pZZDZ3TFhVdXF5UDNQaFJCOTNiNEZXUzNGbnNTWXQzSlZ1NGRWNDJQSmotWXJPNnNxNzNfdWtlYUEwSEQwLVFtUnpWZ0RsU3M0b1BKOGFWZ2VjcWZCRFpKN0ZiUUF0UVRPVkJ0Sy1sWUpRT1BQWVFTM1VSbTB2MFpfdVF6MjY2RnIxOTDSAbABQVVfeXFMTXdQRXA4cGxPMUJ2V0JtLW9ObXVtai1fczV4c25RWmg2MEY0Q1VuRDhqNWNRVFVUdEtwRHJTcGdyMFBMWTdVUmh0QldHVDlPeC1ueklaLVhicmJjLTZWWWNxdWMxeXFibTdDZFV1RmFmOVE0WU1Tckk2dHhFZW1UYTBuUzlCR1BVYlVubThPQTZiSnFRbGZ4UFI5N01iVEJIemVOVlhGUDRMZTNuQ0Jfc2o?oc=5"
+   },
+   {
+    "date": "2026-11-30",
+    "published": "2026-11-30T09:46:44+00:00",
+    "source": "Bloomberg",
+    "title": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI2V1N5cDFnSmc5TjA4SnVPa0QxZjNYSmU5bklmZ1RaNkh2Vkc3cFNHRF9sNThlOEthellHSHlvVWh5SmhDUGhudVJad3ZSZlpGWmNILUdaN0gwUlF3WVRUMkxTYUJmeDJkYkpxSnV1YnZUXzk5OGtZQ2hVbDZQUWg1ZmJpSEhNZzZvLVYwbExhcm1YWW40cmpIa1pZaDBPOFJ3SlREMW5sU2k5dTZBZjVR?oc=5"
+   },
    {
     "date": "2026-11-30",
     "published": "2026-11-30T05:01:27+00:00",
     "source": "Financial Times",
     "title": "How Saudi Arabia’s dreams came under attack",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDBkb2J5bzVwYjVKd1BhdDZqVmJNckVpbzM5SGlHVXFHWDV2bk1hX2JBZzZULWcyMDZHYkR1eHlKVlU1TDVTeXlHc25zQ2pySldTdVBlU2JGTHJYVk4xMUc0QVNYdERHY3ZVbzg5UVdXNWJzWUdfQndGc0R3SUN2UUlERm0?oc=5"
-   },
-   {
-    "date": "2026-11-30",
-    "published": "2026-11-30T00:21:00+00:00",
-    "source": "Bloomberg",
-    "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeERPaUc0d3VzYWdqd2Zvd1F0aml1STdua1RMVWUzelJiZEZEb2tHd1MxQlQ3UFFSV1k2UGpoV3p5RmFNdzdsY3gxa29vdl9aUDdiUHhma2c4RWI0SmU0WlllVXlLaGI2NjFObWtaYUQxYWVaZkx4azdNbHlid0I2cmZkcDhGbnk3ZFdxQjZPcVVsVmhqN01LWlVnTlFJbUpZQUtLQXk5TC1HcF8yYzlQenhYeFY?oc=5"
-   },
-   {
-    "date": "2026-11-29",
-    "published": "2026-11-29T21:25:49+00:00",
-    "source": "BBC",
-    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbVBjbVhMc3ptdWZHRV9oc0JnNGgtTmlFNmo4ZWFwQUY4RGdabXNHYnpyd0VUamRKTmo0cWpwRTd1Z20tOU9FTDZZN0REWnh4NFpFX1VqdTFpa1YteXc?oc=5"
-   },
-   {
-    "date": "2026-11-29",
-    "published": "2026-11-29T18:58:00+00:00",
-    "source": "AP News",
-    "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
-   },
-   {
-    "date": "2026-11-29",
-    "published": "2026-11-29T15:41:36+00:00",
-    "source": "Bloomberg",
-    "title": "Satellites Show Saudi Oil Loadings in Gulf Pick Up After Lull",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI2V1N5cDFnSmc5TjA4SnVPa0QxZjNYSmU5bklmZ1RaNkh2Vkc3cFNHRF9sNThlOEthellHSHlvVWh5SmhDUGhudVJad3ZSZlpGWmNILUdaN0gwUlF3WVRUMkxTYUJmeDJkYkpxSnV1YnZUXzk5OGtZQ2hVbDZQUWg1ZmJpSEhNZzZvLVYwbExhcm1YWW40cmpIa1pZaDBPOFJ3SlREMW5sU2k5dTZBZjVR?oc=5"
    }
   ],
-  "last_ok_at": "2026-11-30T07:58:49Z"
+  "last_ok_at": "2026-11-30T21:16:25Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-11-30T07:58:50Z",
+  "fetched_at": "2026-11-30T21:16:26Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 33,
-  "baseline": 22,
-  "baseline_n": 11,
+  "count": 22,
+  "baseline": 27,
+  "baseline_n": 17,
   "tier": "정상",
   "history": {
    "2026-09-16T15": 37,
@@ -2054,14 +2012,15 @@
    "2026-11-29T08": 31,
    "2026-11-29T17": 28,
    "2026-11-30T00": 43,
-   "2026-11-30T07": 33
+   "2026-11-30T07": 33,
+   "2026-11-30T21": 22
   },
-  "last_ok_at": "2026-11-30T07:58:50Z"
+  "last_ok_at": "2026-11-30T21:16:26Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-11-30T07:58:51Z",
-  "last_ok_at": "2026-11-30T07:58:51Z"
+  "fetched_at": "2026-11-30T21:16:26Z",
+  "last_ok_at": "2026-11-30T21:16:26Z"
  }
 }
