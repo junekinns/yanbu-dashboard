@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:49:52Z",
+ "generated_at": "2026-12-03T11:20:50Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-02T08:49:52Z",
+  "fetched_at": "2026-12-03T11:20:50Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,15 +183,15 @@
     "summary": "ㅇ 최근 중동 내 군사적 긴장이 지속되는 가운데, 총영사관 관할지역인 사우디 서부 및 서남부 지역의 공항 운영에도 차질이 발생하고 있습니다. 우리 국민께서는 긴요한 용무가 아닌 한 사우디 방문을 자제하시되, 불가피한 여행 계획 수립시 아래 내용 참고하시고 공항 이동 전 해당 항공사나 사우디 민간항공청(GACA, +966-9200-11233)을 통해 공항 및…"
    }
   ],
-  "last7d": 3,
+  "last7d": 1,
   "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-02T08:49:52Z"
+  "last_ok_at": "2026-12-03T11:20:50Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-02T08:50:14Z",
+  "fetched_at": "2026-12-03T11:21:11Z",
   "events": [
    {
     "date": "2026-11-30",
@@ -303,6 +303,20 @@
     "title": "Saudis say they intercepted Houthi drone near key port in Jeddah",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWlR0LURsa1RnaUVFVU8zOGZndy1QeUFlX044RDRVRk1MYkVEbUVBQ3ZmWWRtcnJhUjN6TGsyRWVXVENjR01kZlladzRiaUxRckhraGw1VkNTTmk2RUh0YWk3Qlg5bTItRnlaTUl6VzgzSU92dzNEVEZ5LU05TzNFYjZVN0pzc2F6QzYtS3JSVDRYRW1FOGEzOWM5SWRiXzB0MS1MOW5jdWE0bXUzNExv?oc=5",
     "source": "The Times of Israel",
+    "outlets": 1
+   },
+   {
+    "date": "2026-11-25",
+    "time": "11:00",
+    "iso": "2026-11-25T11:00:00+03:00",
+    "city": "리야드",
+    "type": "피격",
+    "weapon": null,
+    "lat": 24.71,
+    "lon": 46.68,
+    "title": "Loud explosions rock Riyadh as Houthis attack Saudi ports",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjByX1BDT2k0SkpyMlo2X3FPbEFnR0sxM2lmMUZOZk5tc1FzR3djTmNDLVRZS25wZVBwcld6dkZQdHZHOE9CcHBfYVR2RXZYY1QwWDdtTDdYQzlSM2dGcVd0U2V2dFAxVmJLc0Q2Xy1GamdldzZOaWZwOWtKSjJNbDNJR1E2enI1SU10cA?oc=5",
+    "source": "Middle East Eye",
     "outlets": 1
    },
    {
@@ -766,20 +780,6 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDZUWUo5eFc5MlpIcHV2ZWNncXNFUTMzS21GM0VpZmlCLTFNdDY4M1B4SmdhNTRjRUZaUkhLVkRhOWdSWEJWQWtWVjdLN29NU0EzdklvWlFlT25saFJqc2FRalVhaExySlVvNE9obTBhbktSV3NnVDJJV05CTXMxXzJHaWh4XzhGd0FNZmZ2SzdJVzBYVW1pUTdtZFhlU0MzQWM3ZWdVdzBHZEJIdkhpOTNzWTBFZld0N3RkVWY4R3EyR2VyY043MGRXZEg0emc?oc=5",
     "source": "Anadolu",
     "outlets": 3
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:32",
-    "iso": "2026-11-02T20:32:36+03:00",
-    "city": "담맘",
-    "type": "피격",
-    "weapon": "드론",
-    "lat": 26.43,
-    "lon": 50.1,
-    "title": "후티 반군 \"사우디 담맘 공항 및 레이더·군 수송기 드론 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HRGZHcXZ0Tmx4RDN5eGttUW82Y0drVm84Rk1GczZFMWF6SXdFdmJibS0wM0hLN0x1N3c1eHhnVkZ6dldjWmtDYTRTOHZ6M3JrMDlDMVl6WHlMRkNkMHZhdFZR?oc=5",
-    "source": "뉴스1",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -832,16 +832,16 @@
    },
    "리야드": {
     "7d": {
-     "피격": 2,
+     "피격": 1,
      "요격": 1
     },
-    "total7d": 3,
+    "total7d": 2,
     "prev7d": {
-     "피격": 2,
+     "피격": 3,
      "요격": 1,
      "공습": 1
     },
-    "prev_total": 4
+    "prev_total": 5
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -892,12 +892,12 @@
     "prev_total": 0
    },
    "지잔": {
-    "7d": {
+    "7d": {},
+    "total7d": 0,
+    "prev7d": {
      "피격": 1
     },
-    "total7d": 1,
-    "prev7d": {},
-    "prev_total": 0
+    "prev_total": 1
    },
    "아브하": {
     "7d": {},
@@ -919,16 +919,29 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-02",
-  "today": "2026-12-02",
-  "last_ok_at": "2026-12-02T08:50:14Z"
+  "history_since": "2026-11-03",
+  "today": "2026-12-03",
+  "last_ok_at": "2026-12-03T11:21:11Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-02T08:50:15Z",
+  "fetched_at": "2026-12-03T11:21:12Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-02 20:54",
+    "iso": "2026-12-02T20:54:19+03:00",
+    "places": [
+     "타이프",
+     "지잔",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 124 غارة جوية وصاروخا استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران ولحج وصعدة وإب والحديدة ومأرب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 6504 غارة …",
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 조프, 타이즈, 이므란, 라흐즈, 사다, 이브, 호데이다, 마리브 주에 있는 민간 시설을 대상으로 124회의 공습과 미사일 공격을 가했으며, 이 전투기들은 카미스 무샤이트와 타이프 기지에서 이륙했다. 또한 나즈란과 지잔에서 미사일 공격을 가했으며, 이로 인해 어린이와 여성을 포함한 민간인 사상자가 발생했다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 침략 공습 총 횟수는 6,504회에 달한다.",
+    "url": "https://t.me/army21ye/4201"
+   },
    {
     "time": "2026-12-02 07:42",
     "iso": "2026-12-02T07:42:42+03:00",
@@ -1505,64 +1518,28 @@
     "text_ar": "مشاهد طرد التحشيدات التابعة للعدو بقيادة الضابط السعودي فارس الشمري في عدد من المواقع شرق مديرية رغوان بمحافظة مأرب - 19 نوفمبر 2026م",
     "text_ko": "마리브 주 라그완 지구 동쪽 여러 지역에서 사우디아라비아 장교 파리스 알-샴마리 대령이 이끄는 적군 집결지를 몰아내는 장면 - 2026년 11월 19일",
     "url": "https://t.me/army21ye/4113"
-   },
-   {
-    "time": "2026-11-18 23:24",
-    "iso": "2026-11-18T23:24:42+03:00",
-    "places": [
-     "지잔",
-     "카미스무샤이트"
-    ],
-    "text_ar": "تمكنت قواتنا المسلحة من تنفيذ عمليتين عسكريتين استهدفت الأولى هدفا حيويا حساسا في منطقة جيزان بعدد من الصواريخ الباليستية وكانت الإصابة دقيقة بفضل الله. والعملية الأخرى استهدفت هدفا حساسا في قاعدة خميس مشيط الجوية بطائرة مسيرة وكانت الإصابة مباشرة بفضل الله. http://t.me/army21ye",
-    "text_ko": "우리 군은 두 차례의 군사 작전을 수행할 수 있었습니다. 첫 번째 작전은 지잔 지역의 중요한 민감한 목표를 여러 발의 탄도미사일로 공격한 것이었으며, 하나님의 은혜로 정확하게 명중했습니다. 다른 작전은 무인기를 사용하여 카미스 무샤이트 공군 기지의 중요한 목표물을 겨냥했으며, 하나님의 은혜로 직격타를 맞혔습니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4112"
-   },
-   {
-    "time": "2026-11-18 23:06",
-    "iso": "2026-11-18T23:06:22+03:00",
-    "places": [
-     "리야드"
-    ],
-    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من استهداف مطار خالد الدولي والمركز المالي في عاصمة العدو السعودي الرياض وذلك بعدد كبير من الصواريخ المجنحة وكانت الإصابات دقيقة ومباشرة. يأتي هذا الاستهداف في إطار الرد على استهداف العدو السعودي للأعيان المدنية في بلدنا العزيز. http://t.me/army21ye",
-    "text_ko": "하나님의 은혜로 우리 군은 사우디아라비아 적국의 수도 리야드에 있는 칼리드 국제공항과 금융 센터를 다수의 순항 미사일로 공격할 수 있었으며, 공격은 정확하고 직접적이었다. 이번 공격은 사우디아라비아 적이 우리 소중한 조국의 민간 시설을 공격한 데 대한 대응의 일환으로 이루어졌습니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4111"
-   },
-   {
-    "time": "2026-11-18 19:53",
-    "iso": "2026-11-18T19:53:36+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 87 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران ولحج وصعدة والبيضاء ومأرب وإب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف، والعدوان الصاروخي من نجران، وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5351 غارة جوية وصاروخا. http://…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 수도 사나, 조프, 타이즈, 이므란, 라흐즈, 사다, 바이다, 마리브, 이브 주에 있는 민간 시설을 겨냥한 87회의 공습과 미사일 공격을 감행했으며, 나즈란에서는 미사일 공격이 이루어져 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 공격 총계는 5,351회의 공습과 미사일 공격에 달한다. http://…",
-    "url": "https://t.me/army21ye/4110"
    }
   ],
   "mentions7d": {
    "카미스무샤이트": 13,
-   "지잔": 9,
-   "제다": 8,
    "나즈란": 7,
    "타이프": 7,
+   "지잔": 6,
    "리야드": 5,
+   "제다": 3,
    "아브하": 3
   },
-  "last_ok_at": "2026-12-02T08:50:15Z"
+  "last_ok_at": "2026-12-03T11:21:12Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-02T08:50:19Z",
+  "fetched_at": "2026-12-03T11:21:15Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-02T08:50:19Z"
+  "last_ok_at": "2026-12-03T11:21:15Z"
  },
  "news": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-02T08:50:19Z",
   "kr": [
    {
     "date": "2026-11-30",
@@ -1637,16 +1614,20 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXZuckRjZmhHOEFHd3VfNUpmQWhucXZPMTVfX0Q1TVJvNkcxdGM5YXlMMWdMeE1ZZjQxUGRaVHBDQ0RXS0wyNkRXN3BlSjRReDVxbkRvX19uNFV4RTEtb0pOQUFKcGdhRTJkWl9RRnhuNWJIaC1DejhrdDctV2VtbFBtZWNSekFDbVdlRjMyazJWQV8tTTFCV0VUZHF1OTdTWkdfYmYzR2JVZw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-02T08:50:19Z"
+  "last_ok_at": "2026-12-02T08:50:19Z",
+  "ok": false,
+  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Saudi%20%28Houthi%20OR%20Yanbu%20OR%20Jeddah%20OR%20Riyadh%20OR%20Dhahran%20OR%20Aramco%20OR%20pipeline%20OR%20drone%20OR%20missile%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "fetched_at": "2026-12-03T11:21:15Z",
+  "stale": true
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-02T08:50:20Z",
+  "fetched_at": "2026-12-03T11:21:16Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 25,
-  "baseline": 31,
-  "baseline_n": 11,
+  "count": 35,
+  "baseline": 32,
+  "baseline_n": 7,
   "tier": "정상",
   "history": {
    "2026-09-16T15": 37,
@@ -1973,14 +1954,15 @@
    "2026-11-30T07": 33,
    "2026-11-30T21": 22,
    "2026-12-01T10": 27,
-   "2026-12-02T08": 25
+   "2026-12-02T08": 25,
+   "2026-12-03T11": 35
   },
-  "last_ok_at": "2026-12-02T08:50:20Z"
+  "last_ok_at": "2026-12-03T11:21:16Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-02T08:50:20Z",
-  "last_ok_at": "2026-12-02T08:50:20Z"
+  "fetched_at": "2026-12-03T11:21:16Z",
+  "last_ok_at": "2026-12-03T11:21:16Z"
  }
 }
