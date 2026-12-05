@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:49:37Z",
+ "generated_at": "2026-12-05T07:29:48Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:37Z",
+  "fetched_at": "2026-12-05T07:29:48Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 0,
   "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-04T23:49:37Z"
+  "last_ok_at": "2026-12-05T07:29:48Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:54Z",
+  "fetched_at": "2026-12-05T07:30:04Z",
   "events": [
    {
     "date": "2026-12-03",
@@ -919,12 +919,12 @@
   "history_days": 31,
   "history_since": "2026-11-05",
   "today": "2026-12-05",
-  "last_ok_at": "2026-12-04T23:49:54Z"
+  "last_ok_at": "2026-12-05T07:30:04Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:55Z",
+  "fetched_at": "2026-12-05T07:30:05Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1488,20 +1488,20 @@
    "제다": 3,
    "아브하": 3
   },
-  "last_ok_at": "2026-12-04T23:49:55Z"
+  "last_ok_at": "2026-12-05T07:30:05Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:58Z",
+  "fetched_at": "2026-12-05T07:30:06Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-04T23:49:58Z"
+  "last_ok_at": "2026-12-05T07:30:06Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:58Z",
+  "fetched_at": "2026-12-05T07:30:06Z",
   "kr": [
    {
     "date": "2026-12-04",
@@ -1518,6 +1518,13 @@
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSW9hdzBYRUxkMTFUUERLcG9rdWNZUjZMMG1BSWFUTzNQZmZJSWtWQ0hPN0RldWRDN3NlcWpXSlF1T0Z6UFBQUXpkWEtaRmRDS25rdm15UlZfdTdDUVJtWEtTd1ZSUmZhZkRPLTYwTW1OcEtl?oc=5"
    },
    {
+    "date": "2026-12-04",
+    "published": "2026-12-04T02:11:42+00:00",
+    "source": "뉴시스",
+    "title": "시리아 해군사령관, 사우디서 경위불명 사망…후티 \"우리가 공격\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbmZINkM0SmRnaG5NTENYcVR0QmRKTEE0UHF5WEd2UE4wZlY5S2hnOXB3YWJSNExCMEstbHBDeTl3NmRzcUY0U3lkbmcwOW9oWHdVdXdzejhkRk5acEZES9IBeEFVX3lxTE1naUJtSkJaN09TZ1JyODdsOTY3WDFZTTE3QzVUVnI3cGYtYnB5UEpVbGx0aGVmUFNwZEtva0VTanNEaGFLMklYbUctVVpySWVSbVdYYS1tWmMtbDFERGtNS0ZkVEpZQUJyZHlVclVvX3FWaHNlMnlPag?oc=5"
+   },
+   {
     "date": "2026-12-03",
     "published": "2026-12-03T22:28:44+00:00",
     "source": "SBS",
@@ -1530,29 +1537,22 @@
     "source": "MBC",
     "title": "사우디 심장부 리야드 마천루에 후티 미사일 '쿵'",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YeE1HazBoRE5LTTF4UEQyN2xwVlRrY2hHMjNSdEljQXNqYXpXOV9VdEdzbUlNeFc2cDZyQUFacllQcWwzRHFYV2NVT3BTeW8yVFlBOUI3TVFlQTMwRW8yR2tSTUtPbnF3YnN5eEdvYUdIN3VlaTNJUEtn0gF6QVVfeXFMTVh4TUdrMGhETktNMXhQRDI3bHBWVGtjaEcyM1J0SWNBc2phelc5X1V0R3NtSU14VzZwNnJBQVpyWVBxbDNEcVhXY1VPcFN5bzJUWUE5QjdNUWVBMzBFbzJHa1JNS09ucXdic3l4R29hR0g3dWVpM0lQS2c?oc=5"
-   },
-   {
-    "date": "2026-12-03",
-    "published": "2026-12-03T18:18:39+00:00",
-    "source": "뉴스1",
-    "title": "후티 \"사우디 군사시설 공격…시리아 해군사령관 등 사망\" 주장",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWktjSW04N25KYzFEOHFFT28xUVpyeEh4cUJ2RGxTVlR0QlIxWnZQaVVpOEU5cmQ0eVl3ZXJ4YWFlM3FZc3RsNVpycU92ZXFBUjdfR0dUclhGT201SlJiajFB?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-04",
+    "published": "2026-12-04T23:00:32+00:00",
+    "source": "Reuters",
+    "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
+   },
    {
     "date": "2026-12-04",
     "published": "2026-12-04T09:41:05+00:00",
     "source": "NPR",
     "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5"
-   },
-   {
-    "date": "2026-12-04",
-    "published": "2026-12-04T00:17:00+00:00",
-    "source": "CBS News",
-    "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5"
    },
    {
     "date": "2026-12-03",
@@ -1566,26 +1566,26 @@
     "published": "2026-12-03T20:05:22+00:00",
     "source": "Al Jazeera",
     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
    },
    {
     "date": "2026-12-03",
-    "published": "2026-12-03T19:16:42+00:00",
-    "source": "Arab News",
-    "title": "Coalition spokesman briefs military attaches on Houthi attacks targeting Saudi Arabia",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTjF2NjlhSDExXzZnRzVaRVJWUG9xaHZiLXhOZG1MZ0lQbVlBbUZWVWtMLWVHZHJheFkyVnIzcUNXWGFhTEhBdU1CdFV4VjE2VzJHa0YyemZJZDh1d0oyX3d6di10RXpheTdsekRuWkZNU3JWQ01VYzZJMFU2Tl9WY3V0YUN0dW54RWtKamJtREh6V05WSFgzdVAtdlJCc1V1eVRoZE9SZHlIZzlCZHFWUHdESWVrQ2JBZHhuamt6WFFTNGFlbDVUb3hucw?oc=5"
+    "published": "2026-12-03T19:10:57+00:00",
+    "source": "BBC",
+    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-04T23:49:58Z"
+  "last_ok_at": "2026-12-05T07:30:06Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-04T23:49:59Z",
+  "fetched_at": "2026-12-05T07:30:07Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 28,
-  "baseline": 26,
-  "baseline_n": 19,
+  "count": 25,
+  "baseline": 22,
+  "baseline_n": 13,
   "tier": "정상",
   "history": {
    "2026-09-16T15": 37,
@@ -1916,14 +1916,15 @@
    "2026-12-03T11": 35,
    "2026-12-04T07": 21,
    "2026-12-04T16": 15,
-   "2026-12-04T23": 28
+   "2026-12-04T23": 28,
+   "2026-12-05T07": 25
   },
-  "last_ok_at": "2026-12-04T23:49:59Z"
+  "last_ok_at": "2026-12-05T07:30:07Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-04T23:49:59Z",
-  "last_ok_at": "2026-12-04T23:49:59Z"
+  "fetched_at": "2026-12-05T07:30:08Z",
+  "last_ok_at": "2026-12-05T07:30:08Z"
  }
 }
