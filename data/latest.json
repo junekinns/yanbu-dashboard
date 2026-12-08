@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:44:46Z",
+ "generated_at": "2026-12-08T07:35:31Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:44:46Z",
+  "fetched_at": "2026-12-08T07:35:31Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -184,14 +184,14 @@
    }
   ],
   "last7d": 2,
-  "baseline": 3.0,
+  "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-07T21:44:46Z"
+  "last_ok_at": "2026-12-08T07:35:31Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:45:01Z",
+  "fetched_at": "2026-12-08T07:35:49Z",
   "events": [
    {
     "date": "2026-12-07",
@@ -349,8 +349,8 @@
    },
    {
     "date": "2026-11-26",
-    "time": "23:38",
-    "iso": "2026-11-26T23:38:48+03:00",
+    "time": "11:00",
+    "iso": "2026-11-26T11:00:00+03:00",
     "city": "지잔",
     "type": "피격",
     "weapon": null,
@@ -961,12 +961,12 @@
   "history_days": 31,
   "history_since": "2026-11-08",
   "today": "2026-12-08",
-  "last_ok_at": "2026-12-07T21:45:01Z"
+  "last_ok_at": "2026-12-08T07:35:49Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:45:02Z",
+  "fetched_at": "2026-12-08T07:35:50Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1549,29 +1549,43 @@
   ],
   "mentions7d": {
    "지잔": 8,
-   "타이프": 7,
    "카미스무샤이트": 7,
+   "타이프": 7,
    "나즈란": 7,
    "리야드": 6,
    "메디나": 1,
    "메카": 1,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-07T21:45:02Z"
+  "last_ok_at": "2026-12-08T07:35:50Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:45:05Z",
+  "fetched_at": "2026-12-08T07:35:51Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-07T21:45:05Z"
+  "last_ok_at": "2026-12-08T07:35:51Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:45:06Z",
+  "fetched_at": "2026-12-08T07:35:51Z",
   "kr": [
+   {
+    "date": "2026-12-08",
+    "published": "2026-12-08T03:07:00+00:00",
+    "source": "채널A",
+    "title": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 [현장영상]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtRllRSUhPSHZyel8tV3hpYzdZYlFIZUtOdDVPRG1ldU1wOTdXWklTaXNIX05makl4RDMzS0NSOVVPcm5iZGZPcWNXYndoa2k5SUhMM1RPOS1CWEJXc3fSAWNBVV95cUxPemZXSkR0RmhCUE9LUktwajV1TkNBNkpkYXRwX09PelpLNnFNU3ppdkNaQWY3RW9FVElCTmJ6MHFETVk2TFByTGtfdmdCY0V3UWdjeG9hck9SaC13SXZ3ZlVoSmc?oc=5"
+   },
+   {
+    "date": "2026-12-08",
+    "published": "2026-12-08T02:40:28+00:00",
+    "source": "뉴시스",
+    "title": "후티 반군 \"사우디 공습으로 최소 6명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySHM2d09RckI2UTNWTGFUeV9kWmFFdXEwMkNlaGR4X2s2eDYtcVBhY3laTTNOVmNheUZBT3FrS3NiTWxXQlVFNTFWRHExXzVnVE1MTkp5RnF3R3VyZURhaQ?oc=5"
+   },
    {
     "date": "2026-12-07",
     "published": "2026-12-07T21:19:35+00:00",
@@ -1592,30 +1606,9 @@
     "source": "중앙일보",
     "title": "[박현도의 퍼스펙티브] 미국 없는 사우디, 좌초 위기에 놓인 빈 살만의 꿈",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwdi1CUDZWamwtR2JCLXhGOEt0QzdiU1BPWk9JdXdHd01LamFmcHRvYjlnZGxpZWR3RWxLTjV4dnBUTXhyR00zM2tUQnZIWU1HNl94Tmd3?oc=5"
-   },
-   {
-    "date": "2026-12-07",
-    "published": "2026-12-07T10:25:42+00:00",
-    "source": "JTBC",
-    "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80U3BVQTVsRG9oNUVMS3FjNmxzQzUyRUszcnBmQ2FhNDVET1FGMnVUWmVyaThCLTBIX0kxckpPV2hwOHpNcVVtZ1hRM2Z4aklNYUE?oc=5"
-   },
-   {
-    "date": "2026-12-07",
-    "published": "2026-12-07T08:37:41+00:00",
-    "source": "뉴시스",
-    "title": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQU82T2hpTEJiY2FHanI1cGtvaVdNZ3VzSE9NQURKcTg5blRSZTE3T3V5OENUemhabzNabHlaNWN6eWpDcTlQQ3JnWXBqQnE0cGI5QmY5VDVXakhQMURYS9IBeEFVX3lxTE1ZazFzUFl2MFRYUEQ1OHlmdE9uNGh5eGxhYjk4UWlOUHVTUUVxaTdlX3ZqUEg0azFtSURiZlZLdjBaa1prZnhIVVlycmR0Ukh1UFFkZkE5X3hvV3dpcnZ0SlJna25sTldGQW8tZzM5ckRHQ1RIR3RTXw?oc=5"
    }
   ],
   "en": [
-   {
-    "date": "2026-12-07",
-    "published": "2026-12-07T20:32:00+00:00",
-    "source": "The Guardian",
-    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | Saudi Arabia",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5"
-   },
    {
     "date": "2026-12-07",
     "published": "2026-12-07T13:41:02+00:00",
@@ -1625,10 +1618,10 @@
    },
    {
     "date": "2026-12-07",
-    "published": "2026-12-07T03:43:30+00:00",
-    "source": "Reuters",
-    "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+    "published": "2026-12-07T01:05:00+00:00",
+    "source": "The Guardian",
+    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | Saudi Arabia",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5"
    },
    {
     "date": "2026-12-06",
@@ -1643,21 +1636,27 @@
     "source": "The New York Times",
     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5"
+   },
+   {
+    "date": "2026-12-06",
+    "published": "2026-12-06T18:17:50+00:00",
+    "source": "Bloomberg",
+    "title": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-07T21:45:06Z"
+  "last_ok_at": "2026-12-08T07:35:51Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-07T21:45:07Z",
+  "fetched_at": "2026-12-08T07:35:52Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 22,
-  "baseline": 26.5,
-  "baseline_n": 18,
+  "count": 25,
+  "baseline": 25.5,
+  "baseline_n": 16,
   "tier": "정상",
   "history": {
-   "2026-09-16T16": 38,
    "2026-09-17T02": 38,
    "2026-09-17T04": 29,
    "2026-09-17T06": 38,
@@ -1992,14 +1991,15 @@
    "2026-12-06T16": 38,
    "2026-12-06T23": 34,
    "2026-12-07T07": 26,
-   "2026-12-07T21": 22
+   "2026-12-07T21": 22,
+   "2026-12-08T07": 25
   },
-  "last_ok_at": "2026-12-07T21:45:07Z"
+  "last_ok_at": "2026-12-08T07:35:52Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-07T21:45:07Z",
-  "last_ok_at": "2026-12-07T21:45:07Z"
+  "fetched_at": "2026-12-08T07:35:52Z",
+  "last_ok_at": "2026-12-08T07:35:52Z"
  }
 }
