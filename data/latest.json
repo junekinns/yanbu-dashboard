@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:16:52Z",
+ "generated_at": "2026-12-09T05:34:49Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:16:52Z",
+  "fetched_at": "2026-12-09T05:34:49Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -184,15 +184,29 @@
    }
   ],
   "last7d": 3,
-  "baseline": 3.5,
+  "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-08T20:16:52Z"
+  "last_ok_at": "2026-12-09T05:34:49Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:17:08Z",
+  "fetched_at": "2026-12-09T05:35:09Z",
   "events": [
+   {
+    "date": "2026-12-09",
+    "time": "04:05",
+    "iso": "2026-12-09T04:05:56+03:00",
+    "city": "리야드",
+    "type": "피격",
+    "weapon": "미사일",
+    "lat": 24.71,
+    "lon": 46.68,
+    "title": "후티군, 사우디 리야드 시내 고층타워 킹덤센터에도 미사일 공격",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wYTREcnZaYnJNN09HcDlsc2pDcFhHd3ZiaXY5NExqUi0wNm5EWThSUG9NeGM1MktFN0hxR0xJc1BncDRrdy1PN3lBUVFNZklzY3B6Z1V6S0dVMmNURUtXX9IBeEFVX3lxTFBpS0FUa21iODNYaTZ5Ml8taVZYeDhtdjhqejhKQ09JZDJnQ3kxRnpjM0NtYW9raHhxSmNJWGdFeHRjNmVQVEF6dkYxQ2FKZWJhc256cXhQeGdWYzJ3SmJ3MU5KZTF2T244MFBLUWJnS1k2YjJ0eTNkTg?oc=5",
+    "source": "뉴시스",
+    "outlets": 1
+   },
    {
     "date": "2026-12-07",
     "time": "18:38",
@@ -794,34 +808,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQSHBaLUsyWHh2LTBHLXJHOE54bGVwMUZuT0s2SGxuSzUxS2UyM3doVUR1aUEwelVWdmJWRzdCZHRiWTJpVDFuX09YMmp6RVVtLVBGNkhvNzgyUHPSAWBBVV95cUxPNkVXMUZ2c0ZCQ3BUTGtvMkdhTmZUTjVoNkFjM2YtQVhpTnVpVEs4NVB4NldxbzdDZlU5ekVFMjQtYnhDdVBlVnUwNGhzV0o3a2ZqdmRwSlQ1MHc4Wjd4U1Q?oc=5",
     "source": "연합뉴스",
     "outlets": 1
-   },
-   {
-    "date": "2026-11-08",
-    "time": "14:02",
-    "iso": "2026-11-08T14:02:38+03:00",
-    "city": "리야드",
-    "type": "피격",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "사우디 리야드 금융지구, 예멘 후티 미사일에 피격…\"아람코 타워 파손\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FbEdCZXc5bW0tY1pYM3UxWkVmV0JON1lOSW5HRG8tRTd1Nl9PTm9pTzllaUFTOGRvekI2VDhHZERpa3ZQYmN1NjdfWHdRVFZHTF9KMmpoc3RQczNOTGlOQmRR?oc=5",
-    "source": "뉴스1",
-    "outlets": 2
-   },
-   {
-    "date": "2026-11-08",
-    "time": "02:42",
-    "iso": "2026-11-08T02:42:00+03:00",
-    "city": "리야드",
-    "type": "공습",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "후티 “사우디 공습에 27명 사망”…리야드에 미사일 보복",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QaEgwTU83Z1JnUWpvbEFEQ21qakdKVDJ3N0pVOWNqRDE5VjRzT012T1VfUTExUnh1TXFkaVNlVUlucmdxWVF2LWkxd2x2OUUzYjlCdHVnRzlkbWRrZnfSAWNBVV95cUxQaFk1TEpSTHl6WGgzNzRycjBjTGZ6THNFdUhJTG1mT094V29iZG0yZHZlYW5uQjVMV0FNc0R4akRzSUtDZ1VLNWU3eHB5ckdrcnQ3V1BPeFNCdVp0eERJQmxKZE0?oc=5",
-    "source": "채널A",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -836,10 +822,9 @@
     "total7d": 0,
     "prev7d": {
      "피격": 2,
-     "공습": 1,
-     "요격": 1
+     "공습": 1
     },
-    "prev_total": 4
+    "prev_total": 3
    },
    "메디나": {
     "7d": {},
@@ -873,15 +858,15 @@
    },
    "리야드": {
     "7d": {
-     "피격": 4,
+     "피격": 5,
      "공습": 1
     },
-    "total7d": 5,
+    "total7d": 6,
     "prev7d": {
-     "피격": 3,
+     "피격": 2,
      "요격": 2
     },
-    "prev_total": 5
+    "prev_total": 4
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -959,14 +944,14 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-08",
-  "today": "2026-12-08",
-  "last_ok_at": "2026-12-08T20:17:08Z"
+  "history_since": "2026-11-09",
+  "today": "2026-12-09",
+  "last_ok_at": "2026-12-09T05:35:09Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:17:09Z",
+  "fetched_at": "2026-12-09T05:35:10Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1545,139 +1530,118 @@
     "text_ar": "تعلن القوات المسلحة أن ميناء جدة وجميع موانئ العدو السعودي في ساحل البحر الأحمر ستكون هدفا لقواتنا في حال نفذ العدو تهديداته بقصف ميناء الحديدة. ونحذر الموظفين والعاملين فيها والمتواجدين بالقرب منها بإخلائها فورا والابتعاد عنها وندعو جميع الشركات الملاحية لإخلاء سفنها من تلك الموانئ فورا. http://t.me/army21ye",
     "text_ko": "군은 사우디아라비아 적이 호데이다 항을 폭격하겠다는 위협을 실행할 경우, 제다 항과 홍해 연안의 모든 사우디아라비아 적 항구가 우리군의 목표가 될 것이라고 선언한다. 우리는 항구의 직원들과 근처에 있는 사람들에게 즉시 항구를 비우고 그곳에서 멀리 떨어지라고 경고하며, 모든 해운 회사들에게 즉시 해당 항구에서 선박을 철수시킬 것을 촉구합니다. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4145"
-   },
-   {
-    "time": "2026-11-24 21:03",
-    "iso": "2026-11-24T21:03:20+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 72 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة والحديدة وإب ولحج وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5720 غارة جوية وصاروخا. http://t.me/army21ye",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 조프, 타이즈, 사다, 호데이다, 이브, 라흐즈 주에 있는 민간 시설을 목표로 72회의 공습과 미사일 공격을 가했으며, 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일 공격을 통해 이루어졌고, 이로 인해 민간인 사상자가 발생했다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 침략 공습 총계는 5,720회의 공습과 미사일 공격에 달합니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4144"
-   },
-   {
-    "time": "2026-11-24 05:57",
-    "iso": "2026-11-24T05:57:09+03:00",
-    "places": [],
-    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع مسلح نوع \"وينق لونق 2\" (Wing Loong II) تابعة للعدو السعودي أثناء قيامها بأعمال عدائية في أجواء سواحل محافظة لحج وذلك بسلاح مناسب. وتعد هذه الطائرة هى الحادية عشرة التي يتم إسقاطها من هذا النوع منذ بدء التصعيد. http://t.me/army21ye",
-    "text_ko": "하나님의 은혜로 우리 군대는 사우디아라비아 적군의 '윙룽 II'(Wing Loong II) 무장 정찰기를 라흐즈 주 해안 상공에서 적대 행위를 하던 중 적절한 무기로 격추하는 데 성공했다. 이 드론은 긴장이 고조되기 시작한 이래로 격추된 11번째 드론이다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4143"
    }
   ],
   "mentions7d": {
    "지잔": 9,
-   "타이프": 7,
    "카미스무샤이트": 7,
+   "타이프": 7,
    "나즈란": 6,
    "리야드": 6,
    "메카": 1,
    "메디나": 1,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-08T20:17:09Z"
+  "last_ok_at": "2026-12-09T05:35:10Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:17:14Z",
+  "fetched_at": "2026-12-09T05:35:11Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-08T20:17:14Z"
+  "last_ok_at": "2026-12-09T05:35:11Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:17:14Z",
+  "fetched_at": "2026-12-09T05:35:11Z",
   "kr": [
    {
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:53:26+00:00",
-    "source": "뉴스1",
-    "title": "사우디 연합군 \"후티 반군, 민간 주유소 드론 공격…4명 부상\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vT0VBTW9sNFNYOU9mbzBRaVBsbnFWWDdKV0c2VXRnMkJ3TC1YdTJTYVVNek9pUEUyMzZtNDN1Z2FiMkdVY2hmODA2dEZzd1ZtdFQyMkYteVdpMjd2SUdqUG5n?oc=5"
+    "date": "2026-12-09",
+    "published": "2026-12-09T04:36:31+00:00",
+    "source": "MBC",
+    "title": "예멘 반군, 사우디 수도 랜드마크 빌딩 또 타격",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLeTZkZGx6QjV3XzlwR2NBX2oxbDlHZ05IaU5qM09SdDJkbXpQdVMwQ09nbjNwYV9QRC12Mlo0V2lXTy1XMnVrZi1wSC1sOGtrUF9LSUQ2WXhMRkpIRmtLWnd6anVWWE45bjJxY0lyeDAybWlo0gF0QVVfeXFMTVNMMVRfamxSTWswM2MwOXdSZ0gyRGVhN2ZKaldOUzFrNDlLZXpYa3lLd2d0a1RRRnRjUEFKVEpfRnc4V2ZLdWJUTDFKZ1hFcTNMOVY2ZVI1REVUTlhEbUZfZGx5Uk53ZHRGUTBEYWVydk9LRUY?oc=5"
    },
    {
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:42:25+00:00",
-    "source": "SBS",
-    "title": "사우디 연합군 \"후티 반군이 민간 주유소 공격…4명 다쳐\"",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmpWWFhIajdOSEk1aVAzS0FUWjFra3VaenhmbHUyd280TDhYVWVRSjNfZGNOR09HM1NORzkwYWNHM01tYkJkNVhPa0dEOGFRZHhaVUxGNUlKS0V4X2VlN3FDS1B2c0NTWnJ4dUVBbERVbms3c2psNXFzWDRTNkFmbHBLN3ZUZGtXRDRRSjh2RQ?oc=5"
+    "date": "2026-12-09",
+    "published": "2026-12-09T02:38:00+00:00",
+    "source": "KBS",
+    "title": "예멘 후티 반군, 사우디 수도 고층건물 또 타격…13명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10STlic0puQVFKLWRiekZhZzdFYkJPdFR2Wk05bFViVmE3UVhxWEVEU01wV255M3VacVN5aWJkZWJJdW5KOXR1Vlg4NUowdHVacHQ5SlZrMnZxNUU?oc=5"
    },
    {
-    "date": "2026-12-08",
-    "published": "2026-12-08T12:01:22+00:00",
-    "source": "연합뉴스",
-    "title": "사우디 연합군 \"후티 반군, 민간 주유소 공격해 4명 부상\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92NFZFcXdhNGVMN3hXTTRZN1FQVGxnSHd0VGduQ0VOam5DT2dMZU1Pcy1GTzFCRVNFazhsWXhkbzlCdlhDQWZDaEtzci1IOXNoN3J6Q0sxVFBLY2_SAWBBVV95cUxQekNRdXFLYUhKQ3Zaa080bTVHZVA0dVB1Z3JCeURxbFA5bmI2MnYxZG91RzFHVjNzRmNzM1ZsQ0ZSZHduX29PeVJkZVVXTmlQV1V2Y1k4MkFwQ21OZDhjbkk?oc=5"
-   },
-   {
-    "date": "2026-12-08",
-    "published": "2026-12-08T03:07:00+00:00",
+    "date": "2026-12-09",
+    "published": "2026-12-09T01:23:00+00:00",
     "source": "채널A",
-    "title": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 [현장영상]",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtRllRSUhPSHZyel8tV3hpYzdZYlFIZUtOdDVPRG1ldU1wOTdXWklTaXNIX05makl4RDMzS0NSOVVPcm5iZGZPcWNXYndoa2k5SUhMM1RPOS1CWEJXc3fSAWNBVV95cUxPemZXSkR0RmhCUE9LUktwajV1TkNBNkpkYXRwX09PelpLNnFNU3ppdkNaQWY3RW9FVElCTmJ6MHFETVk2TFByTGtfdmdCY0V3UWdjeG9hck9SaC13SXZ3ZlVoSmc?oc=5"
+    "title": "‘펑’ 폭발 뒤 초고층 건물서 연기 ‘대혼란’…후티 또 사우디 수도 공습 [현장영상]",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kcGZDZm9mUkV5N0ZpYXgtTE1SR0R2cHM2S21XeG9weVBMZTBXSmpmVGR1Q3F0dDVydFFsQmRrTGkwXzAzXzJvN2xrRkxFWGRjZWNkSDZOYVdsRjNHcm9xeUN0UdIBY0FVX3lxTE1kcGZDZm9mUkV5N0ZpYXgtTE1SR0R2cHM2S21XeG9weVBMZTBXSmpmVGR1Q3F0dDVydFFsQmRrTGkwXzAzXzJvN2xrRkxFWGRjZWNkSDZOYVdsRjNHcm9xeUN0UQ?oc=5"
+   },
+   {
+    "date": "2026-12-09",
+    "published": "2026-12-09T01:05:56+00:00",
+    "source": "뉴시스",
+    "title": "후티군, 사우디 리야드 시내 고층타워 킹덤센터에도 미사일 공격",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wYTREcnZaYnJNN09HcDlsc2pDcFhHd3ZiaXY5NExqUi0wNm5EWThSUG9NeGM1MktFN0hxR0xJc1BncDRrdy1PN3lBUVFNZklzY3B6Z1V6S0dVMmNURUtXX9IBeEFVX3lxTFBpS0FUa21iODNYaTZ5Ml8taVZYeDhtdjhqejhKQ09JZDJnQ3kxRnpjM0NtYW9raHhxSmNJWGdFeHRjNmVQVEF6dkYxQ2FKZWJhc256cXhQeGdWYzJ3SmJ3MU5KZTF2T244MFBLUWJnS1k2YjJ0eTNkTg?oc=5"
    },
    {
     "date": "2026-12-08",
-    "published": "2026-12-08T02:40:28+00:00",
-    "source": "뉴시스",
-    "title": "후티 반군 \"사우디 공습으로 최소 6명 사망\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySHM2d09RckI2UTNWTGFUeV9kWmFFdXEwMkNlaGR4X2s2eDYtcVBhY3laTTNOVmNheUZBT3FrS3NiTWxXQlVFNTFWRHExXzVnVE1MTkp5RnF3R3VyZURhaQ?oc=5"
+    "published": "2026-12-08T23:05:06+00:00",
+    "source": "뉴스1",
+    "title": "사우디 리야드 초고층 '킹덤타워' 피격…친이란 후티 사전 경고",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVFVYY292c25HY3hqc3B4RnR0X0g3RjhTWGxCSkVzbTM0Qk52VnFKVVdlM3cwd19FcF9oSWJ6ckVYQ2VabHczcWNYTGJxNWN6ZDN2bFRhOEE1NWVMS0F5aVRR?oc=5"
    }
   ],
   "en": [
    {
-    "date": "2026-12-08",
-    "published": "2026-12-08T17:45:29+00:00",
-    "source": "Arab News",
-    "title": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkQxRmxmUGNMRVFFTzlwMjRmcmM0Y0J6a0V4VnE0bVBCR0VLRDlIY2tSSTdrMHh6NTZSRkZzSVB2STdCLVNCV05vdTJVNHZ0SWd4dnRhaFBoek9ZZTBpYlE0OXJnLTlRamFuZzRZZ2NCaVl2WFNvTXQ1Znp1eGFMbm9zamFMd0ctOG1Nc3dQS0wwMlFYSEl5eGhFRzdyZG5Zdm5YZ3k2SW5Ua29mRVE5cHhRcDBiWVlGMEJ4NTBaeEVzS1NIdDhkSGp3UWJGZw?oc=5"
+    "date": "2026-12-09",
+    "published": "2026-12-09T04:23:00+00:00",
+    "source": "DW",
+    "title": "Yemen's Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzQ2S0VXV0hZRFJLT1p3a1duZk9JQXV1cHpFMkw2c0FJb2ZyZzBWbWIwZWJ0M2ZvS2xIaU5ScHFEWFoyZ2l0ZTh6am1Kc3Zod3ZmNWxiQWZweEI2bVVPOTZLVnczQndMSmFCMzNWTkh6RWE2RWdyQThLQ2ttdnRJMTBLbzN3Y1BZRzN2Q2xIREdiLWFPbDYyVEhRNWg3M1JWdHfSAaIBQVVfeXFMTUVRbXp1VjNOSkh0RFJoeUFzM0NGQUl5dzhLV3U3eUJ3aWpLMnhuN0k0Q2RZNWcxdTJmT25iRGRjbkQ0TnE1bVNyZTgzYWhTcnh0U3ZyVlI3UDhOcUp2TjF6bVItTm5CZGNBc0ZNRmNMS1BqSkN3TDNWc2U2dC1DVEV0ckhNSVFGcmhHaF9sa3BVd1NFUTBKNWZnQUlpNXNmb1hB?oc=5"
    },
    {
-    "date": "2026-12-08",
-    "published": "2026-12-08T13:26:30+00:00",
+    "date": "2026-12-09",
+    "published": "2026-12-09T04:14:30+00:00",
+    "source": "Euronews",
+    "title": "Houthi strike on Saudi Kingdom Tower injures 13",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTl9QSVUxelgtQkVja0pKVldfTXlFRHNQNjVPRW1USVQwTFNfQzBOd2g1cGtYejJxeVdwZmxFVHBMVi16LXoyY1RhNGhCdW9PV1FHb1lONUtzaTZzMU1TdUktYnVIdFJuam9sdHRabWNtVUFpWlU4R1doS2djZjNpTWtlVTlJSlhwV0FxUkx6cmhaZHJJelI3b2REMGhJSWJNSm04?oc=5"
+   },
+   {
+    "date": "2026-12-09",
+    "published": "2026-12-09T03:18:53+00:00",
     "source": "Reuters",
-    "title": "Most Gulf stocks in red on Saudi-Houthi clashes, Hormuz disruptions",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5"
+    "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
    },
    {
-    "date": "2026-12-07",
-    "published": "2026-12-07T13:41:02+00:00",
-    "source": "Reuters",
-    "title": "Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
-   },
-   {
-    "date": "2026-12-07",
-    "published": "2026-12-07T01:05:00+00:00",
+    "date": "2026-12-09",
+    "published": "2026-12-09T03:09:00+00:00",
     "source": "The Guardian",
-    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island | Saudi Arabia",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5"
+    "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFRyUjRDQ2pIVTNMZFNweWM1N2NPN2l6V0hDXzFLaHlySXhXQ0hJY2RUVEozcUpXcnktblE2NHI0T1c1NWotSG9XTHViUU5YbnVmX1BnRmt6U1FhYnQ4d1g4ckw4ck41SzRtanBjSHF2MlBTX3ZDOE1VYlgzVmwyd2pRVzJweTI4bm15SlZieVN6TWgyYVpaMUxUVmRhM012Y1lVNGw1VWp5UkU?oc=5"
    },
    {
-    "date": "2026-12-06",
-    "published": "2026-12-06T21:03:23+00:00",
-    "source": "ABC News",
-    "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGFESkJCcHZiQ3hvRjVSYUxuOTJsYk9qV0VHSHFyU1VmRU9vTDZvQ2I1T05YVTZfbDRtQ2VvY3VHOERobXU0ZXMtNnY3VlN1UG56Tm9UNnYwQUdwSE1tV19RdGc2RDJLb0VhN2lfS1hQRmgwcTNJUDEzT0d5RThiWWpwX1JkekRPaTZYVm9XaHNFS0trYTF6eFp3THFNb0RYYWhkVWVJWThrbEVpZUdz0gG0AUFVX3lxTE1FTTlLZjk1MklBd3NXWmg2ZGtCdzRvc0hEY25DcnlpU3YxZkFVR2FLbzVramlyOHdKRm1XcTBRRW1FTWxhemwwZ2tDNm9ocDlwdDRHRllFX1oySDFodHRIZlVWdk84Yk8zVDVTazl0UmlPamZ6cDJjd1pqa3dLWjdoUXJFMzM4X2ZYOU5SanhoajFNWG9ZQkFYaGlRZEJJaWR5S1ZidENzSGFBajJCMC05S3NYRw?oc=5"
+    "date": "2026-12-09",
+    "published": "2026-12-09T02:59:00+00:00",
+    "source": "CBS News",
+    "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqQUlKRTdQdXFzdEM4YmpXTEhEN0J3c1k4ZDlyYnVTVng4VHZjd2RoMmVBRlFOUnpPU1l0anhHeHlHY0MwclJkdURGOGNLYkxicGJZNU9QOUcwWDhzUjd0LWEzdWdROUVnWkZKMWZCeGZpQQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-08T20:17:14Z"
+  "last_ok_at": "2026-12-09T05:35:11Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-08T20:17:15Z",
+  "fetched_at": "2026-12-09T05:35:12Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 24,
-  "baseline": 23.5,
-  "baseline_n": 18,
+  "count": 18,
+  "baseline": 22,
+  "baseline_n": 9,
   "tier": "정상",
   "history": {
-   "2026-09-17T04": 29,
    "2026-09-17T06": 38,
    "2026-09-17T11": 38,
    "2026-09-17T16": 35,
@@ -2012,14 +1976,15 @@
    "2026-12-07T07": 26,
    "2026-12-07T21": 22,
    "2026-12-08T07": 25,
-   "2026-12-08T20": 24
+   "2026-12-08T20": 24,
+   "2026-12-09T05": 18
   },
-  "last_ok_at": "2026-12-08T20:17:15Z"
+  "last_ok_at": "2026-12-09T05:35:12Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-08T20:17:16Z",
-  "last_ok_at": "2026-12-08T20:17:16Z"
+  "fetched_at": "2026-12-09T05:35:12Z",
+  "last_ok_at": "2026-12-09T05:35:12Z"
  }
 }
