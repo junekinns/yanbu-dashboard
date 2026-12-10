@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:38:29Z",
+ "generated_at": "2026-12-10T09:25:50Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:38:29Z",
+  "fetched_at": "2026-12-10T09:25:50Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,13 +186,27 @@
   "last7d": 4,
   "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-09T20:38:29Z"
+  "last_ok_at": "2026-12-10T09:25:50Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:38:51Z",
+  "fetched_at": "2026-12-10T09:26:10Z",
   "events": [
+   {
+    "date": "2026-12-10",
+    "time": "02:22",
+    "iso": "2026-12-10T02:22:00+03:00",
+    "city": "리야드",
+    "type": "피격",
+    "weapon": "미사일",
+    "lat": 24.71,
+    "lon": 46.68,
+    "title": "리야드 '킹덤타워'에 뚫린 큰 구멍...후티 미사일 공격에 13명 부상 [자막뉴스]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LdVlkYmNPalJSSGJKem1neHJCZWQwRkswbVVpenQxdHBxdVRpUS1ZZm9OWHN4OFVtMmN0NXB4TlZhQi1lOVhsaFl4UGxoQzhralVoTWIxV3NaSjl5elE?oc=5",
+    "source": "YTN",
+    "outlets": 3
+   },
    {
     "date": "2026-12-09",
     "time": "18:23",
@@ -433,8 +447,8 @@
    },
    {
     "date": "2026-11-25",
-    "time": "18:46",
-    "iso": "2026-11-25T18:46:00+03:00",
+    "time": "11:00",
+    "iso": "2026-11-25T11:00:00+03:00",
     "city": "제다",
     "type": "요격",
     "weapon": "드론",
@@ -794,48 +808,6 @@
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZkNFMFU1NG15N19TMjVJMGtLT2xJS1dtOENyWDQ5U0VJaGpKUXczQmtpbnVYZTNZMV9aQ0s4c0xEdzhaNjRWeVkwY2dPYnVYSDFoYkNOYlNpaWJlVDBGMVpLQlBCempaWWY0ck9uRGVFSXPSAXNBVV95cUxQRGZDRTBVNTRteTdfUzI1STBrS09sSUtXbThDclg0OVNFSWhqSlF3M0JraW51WGUzWTFfWkNLOHNMRHc4WjY0VnlZMGNnT2J1WEgxaGJDTmJTaWliZVQwRjFaS0JQQnpqWllmNHJPbkRlRUlz?oc=5",
     "source": "한국일보",
     "outlets": 2
-   },
-   {
-    "date": "2026-11-09",
-    "time": "11:00",
-    "iso": "2026-11-09T11:00:00+03:00",
-    "city": "메디나",
-    "type": "피격",
-    "weapon": "미사일",
-    "lat": 24.47,
-    "lon": 39.61,
-    "title": "\"사우디 동서송유관 메디나 구간 피격\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcFZmSGN5WnNBTXozRVBrYkZTWEhLRDFUcUpEZzYyYnl3WEpiUWdhWWNVZDZCN2szQnAyQTZ1cmZJcThNamZPcS1aY2dVWDYwdnB6MHB6bTQxdFHSAWBBVV95cUxNN3JEeHJFekRlbU9ubF83d3dmRWZFeEZrZ1FVY3NHeXU4d3BkX0Q3UzZ3OEpXNTJyTG0tVmpud2hRLTZVRE5UV2dFa01VSkpUXzJXWlpjVndPdmJub1lLLUk?oc=5",
-    "source": "연합뉴스",
-    "outlets": 6
-   },
-   {
-    "date": "2026-11-09",
-    "time": "11:00",
-    "iso": "2026-11-09T11:00:00+03:00",
-    "city": "송유관",
-    "type": "피격",
-    "weapon": null,
-    "lat": null,
-    "lon": null,
-    "title": "Saudi Arabia reports new attack on key East-West pipeline",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUtUMTUxcHlqWWZsSmNOdkxic1NGY0VKejdJOHVMZWhRZzVWODZDOE1lcC1MQXFlYmZzQnZIQlUwWF9OdDg3UFZFQnBjYnhfZTQ1bVFiVWFGSkFGU3lNYmZQeEJhbGhwRDRHdGVXY3M5V1EtdVFCcUV2dlFiRDRLWG5SYmc2aHhVcGRsQnNYR2dFOVVvNUd0Zm9CY3JzemvSAaQBQVVfeXFMUFdBQWFtVTZqWlVBTXNERjlNVDBZZjI5bldxYU1sanBhNkluVk4tdHYza181cWNnODNhZnREWmpXS2RsdmROdi1UWmgxbk5FNWt0RFZTaXp6Ry0xdXVJZ2tYLUZVNkFCU1dhWmtXQ1AtUHk3X1F2Q1JMNjk4aEM2YmdWVEFUVy1ZTDkzd0FDYjVUWXpzV3A5RGstLUVIUUVfaktTMk8?oc=5",
-    "source": "Al Jazeera",
-    "outlets": 1
-   },
-   {
-    "date": "2026-11-09",
-    "time": "10:58",
-    "iso": "2026-11-09T10:58:59+03:00",
-    "city": "리야드",
-    "type": "피격",
-    "weapon": null,
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "[영상] 후티 공격에 사우디 리야드 금융지구 '아람코 타워' 파손",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQSHBaLUsyWHh2LTBHLXJHOE54bGVwMUZuT0s2SGxuSzUxS2UyM3doVUR1aUEwelVWdmJWRzdCZHRiWTJpVDFuX09YMmp6RVVtLVBGNkhvNzgyUHPSAWBBVV95cUxPNkVXMUZ2c0ZCQ3BUTGtvMkdhTmZUTjVoNkFjM2YtQVhpTnVpVEs4NVB4NldxbzdDZlU5ekVFMjQtYnhDdVBlVnUwNGhzV0o3a2ZqdmRwSlQ1MHc4Wjd4U1Q?oc=5",
-    "source": "연합뉴스",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -888,15 +860,15 @@
    },
    "리야드": {
     "7d": {
-     "공습": 2,
-     "피격": 5
+     "피격": 5,
+     "공습": 2
     },
     "total7d": 7,
     "prev7d": {
      "피격": 2,
-     "요격": 2
+     "요격": 1
     },
-    "prev_total": 4
+    "prev_total": 3
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -949,10 +921,8 @@
    "지잔": {
     "7d": {},
     "total7d": 0,
-    "prev7d": {
-     "피격": 1
-    },
-    "prev_total": 1
+    "prev7d": {},
+    "prev_total": 0
    },
    "아브하": {
     "7d": {},
@@ -974,14 +944,14 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-09",
-  "today": "2026-12-09",
-  "last_ok_at": "2026-12-09T20:38:51Z"
+  "history_since": "2026-11-10",
+  "today": "2026-12-10",
+  "last_ok_at": "2026-12-10T09:26:10Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:38:52Z",
+  "fetched_at": "2026-12-10T09:26:11Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1476,149 +1446,6 @@
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 109 غارات جوية وصواريخ استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران وحجة وصعدة والحديدة ولحج والبيضاء ومأرب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5934 غارة جوية وصاروخا. …",
     "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 동원하여 수도 사나, 조프, 타이즈, 이므란, 하자, 사다, 호데이다, 라흐즈, 바이다, 마리브 주에 있는 민간 시설을 대상으로 109회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일에 의해 이루어졌으며, 이로 인해 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 침략 공습 총계는 5,934회의 공습과 미사일 공격에 달한다. …",
     "url": "https://t.me/army21ye/4168"
-   },
-   {
-    "time": "2026-11-25 21:52",
-    "iso": "2026-11-25T21:52:32+03:00",
-    "places": [
-     "제다",
-     "지잔"
-    ],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين نوعيتين استهدفت مينائي جدة وجيزان ردا على استهداف العدو السعودي ميناء الحديدة وتثبيتًا لمعادلة الميناء بالموانئ. http://t.me/army21ye",
-    "text_ko": "사우디아라비아 적군이 호데이다 항구를 공격한 데 대한 대응 조치이자 항구 대 항구 원칙을 확립하기 위한 조치로 예멘군이 제다 항구와 지잔 항구를 겨냥한 두 차례의 특수 군사 작전을 실시했다는 성명. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4166"
-   },
-   {
-    "time": "2026-11-25 21:40",
-    "iso": "2026-11-25T21:40:15+03:00",
-    "places": [
-     "제다",
-     "지잔"
-    ],
-    "text_ar": "In response to the brutal Saudi aggression against our country, and in retaliation for the targeting of Hodeidah port, and to establish the equation of \"a port for ports\" The Yemeni Armed Forces, with Allah's help, carried out two qualitative military operations: The first operation targeted Jeddah port, and by the grace of Allah, the strike was accurate. The second operation targeted Jizan port, …",
-    "text_ko": "우리나라에 대한 사우디아라비아의 잔인한 침략에 대응하고, 호데이다 항을 목표로 한 것에 대한 보복으로, 그리고 '항구 대 항구'라는 방정식을 확립하기 위해 예멘군은 알라의 도움으로 두 차례의 질적 군사 작전을 수행했다. 첫 번째 작전은 제다 항을 목표로 했으며, 알라의 은혜로 공격은 정확했다. 두 번째 작전은 지잔 항구를 목표로 했으며, …",
-    "url": "https://t.me/army21ye/4163"
-   },
-   {
-    "time": "2026-11-25 21:40",
-    "iso": "2026-11-25T21:40:15+03:00",
-    "places": [
-     "제다",
-     "지잔"
-    ],
-    "text_ar": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على استهدافِهِ لميناءِ الحديدةِ وتثبيتًا لمعادلةِ الميناءِ بالموانئِ. نفذتِ القواتُ المسلحةُ اليمنيةُ بعونِ اللهِ تعالى عمليتينِ عسكريتينِ نوعيتينِ: العمل…",
-    "text_ko": null,
-    "url": "https://t.me/army21ye/4162"
-   },
-   {
-    "time": "2026-11-25 21:40",
-    "iso": "2026-11-25T21:40:15+03:00",
-    "places": [
-     "제다",
-     "지잔"
-    ],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين نوعيتين الأولى استهدفت ميناء جدة والأخرى استهدفت ميناء جيزان وكانت الإصابات مباشرة بفضل الله. جودة منخفضة http://t.me/army21ye",
-    "text_ko": null,
-    "url": "https://t.me/army21ye/4164"
-   },
-   {
-    "time": "2026-11-25 21:06",
-    "iso": "2026-11-25T21:06:43+03:00",
-    "places": [],
-    "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة 9:40م، بعد قليل. http://t.me/army21ye",
-    "text_ko": "예멘군이 사우디아라비아 심층부에서 수행한 여러 차례의 특수 군사 작전을 발표하는 중요한 성명이 곧 오후 9시 40분에 있을 예정입니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4161"
-   },
-   {
-    "time": "2026-11-25 20:35",
-    "iso": "2026-11-25T20:35:08+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 105 غارات جوية وصواريخ استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران وحجة وصعدة والحديدة والضالع وإب ولحج والحديدة والبيضاء وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف، والعدوان الصاروخي من نجران، وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 5825 غا…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트 및 타이프 기지에서 이륙한 F-15 및 타이푼 전투기를 통해 수도 사나, 조프, 타이즈, 아마란, 하자, 사다, 호데이다, 달레, 이브, 라흐즈, 호데이다, 바이다 주에 있는 민간 시설을 겨냥한 105회의 공습과 미사일 공격을 감행했으며, 나즈란에서는 미사일 공격이 이루어져 민간인 사상자가 발생했다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 공습 총 횟수는 5,825회에 달한다.",
-    "url": "https://t.me/army21ye/4160"
-   },
-   {
-    "time": "2026-11-25 14:42",
-    "iso": "2026-11-25T14:42:00+03:00",
-    "places": [
-     "제다"
-    ],
-    "text_ar": "تجدد القوات المسلحة تأكيدها أن ميناء جدة وجميع موانئ العدو السعودي في ساحل البحر الأحمر ستكون هدفا لقواتنا في حال نفذ العدو تهديداته بقصف ميناء الحديدة. ونحذر الموظفين والعاملين فيها والمتواجدين بالقرب منها بإخلائها فورا والابتعاد عنها وندعو جميع الشركات الملاحية لإخلاء سفنها من تلك الموانئ فورا. http://t.me/army21ye",
-    "text_ko": "사우디아라비아 적군이 호데이다 항을 폭격하겠다는 위협을 실행할 경우, 제다 항과 홍해 연안의 모든 사우디아라비아 적군 항구가 우리 군의 공격 대상이 될 것이라는 점을 예멘 무장군은 다시 한번 강조한다. 우리는 항구의 직원들과 근처에 있는 사람들에게 즉시 항구를 비우고 그곳에서 멀리 떨어지도록 경고하며, 모든 해운 회사들에게 즉시 해당 항구에서 선박을 철수시킬 것을 촉구한다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4156"
-   },
-   {
-    "time": "2026-11-25 10:07",
-    "iso": "2026-11-25T10:07:58+03:00",
-    "places": [],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين داخل العمق السعودي. http://t.me/army21ye",
-    "text_ko": "사우디아라비아 심층 지역 내 두 차례 군사 작전 수행에 관한 예멘군 성명. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4154"
-   },
-   {
-    "time": "2026-11-25 10:02",
-    "iso": "2026-11-25T10:02:18+03:00",
-    "places": [
-     "리야드",
-     "라스타누라"
-    ],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين نوعيتين الأولى استهدفت مصفاة رأس تنورة في المنطقة الشرقية والأخرى استهدفت المركز المالي في مدينة الملك عبدالله الاقتصادية في عاصمة العدو السعودي الرياض. http://t.me/army21ye",
-    "text_ko": null,
-    "url": "https://t.me/army21ye/4153"
-   },
-   {
-    "time": "2026-11-25 10:02",
-    "iso": "2026-11-25T10:02:02+03:00",
-    "places": [
-     "리야드",
-     "라스타누라"
-    ],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ عمليتين عسكريتين نوعيتين الأولى استهدفت مصفاة رأس تنورة في المنطقة الشرقية والأخرى استهدفت المركز المالي في مدينة الملك عبدالله الاقتصادية في عاصمة العدو السعودي الرياض. جودة منخفضة http://t.me/army21ye",
-    "text_ko": "예멘군 성명: 두 건의 특수 군사 작전이 수행되었다. 첫 번째 작전은 동부 지역의 라스 타누라 정유소를 목표로 했고, 두 번째 작전은 사우디아라비아 적국의 수도 리야드에 위치한 압둘라 국왕 경제도시의 금융 센터를 목표로 했다. 저화질 http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4152"
-   },
-   {
-    "time": "2026-11-25 10:00",
-    "iso": "2026-11-25T10:00:20+03:00",
-    "places": [
-     "리야드"
-    ],
-    "text_ar": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على جرائمِهِ بحقِّ شعبِنا العزيزِ ومنها استهدافُهُ لحافلاتِ نقلِ وشاحناتِ المواطنينَ في مديريةِ المقاطرةِ بلحجٍ وغيرُها من الجرائمِ في العاصمةِ صنعاءَ وال…",
-    "text_ko": "예멘군 발표문\n자비로우시고 자비로우신 알라의 이름으로\n알라께서 말씀하시길, \"그러므로 누가 너희에게 가해를 가하면, 그가 너희에게 가한 것과 같은 정도로 그에게 가해를 가하라.\"\n위대한 알라의 말씀은 진리입니다.\n우리나라에 대한 사우디아라비아의 잔인한 침략에 대응하고, 라흐즈의 마카트라 지구에서 민간인들의 버스와 트럭을 공격한 것을 비롯하여 수도 사나와...에서 저지른 다른 범죄들에 대한 대응의 일환으로,",
-    "url": "https://t.me/army21ye/4150"
-   },
-   {
-    "time": "2026-11-25 10:00",
-    "iso": "2026-11-25T10:00:20+03:00",
-    "places": [
-     "리야드",
-     "라스타누라"
-    ],
-    "text_ar": "In response to the brutal Saudi aggression against our country and its crimes against our dear people, including the targeting of civilian buses and trucks in the Al-Maqatirah district of Lahj, and other crimes in the capital, Sana'a, and other governorates, The Yemeni Armed Forces, with Allah's help, carried out two qualitative military operations. The first targeted the Ras Tanura refinery in th…",
-    "text_ko": "라흐즈주 마카티라 지구에서 민간 버스와 트럭을 표적으로 삼은 것을 비롯하여 수도 사나와 다른 주에서 저지른 범죄 등, 우리 나라에 대한 사우디의 잔혹한 침략과 우리 소중한 국민에 대한 범죄에 대응하여 예멘군은 알라의 도움으로 두 차례의 질적 군사 작전을 수행했습니다. 첫 번째는 ...에 있는 라스 타누라 정유소를 목표로 했습니다.",
-    "url": "https://t.me/army21ye/4151"
-   },
-   {
-    "time": "2026-11-25 09:33",
-    "iso": "2026-11-25T09:33:43+03:00",
-    "places": [],
-    "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة العاشرة صباحا، بعد قليل. http://t.me/army21ye",
-    "text_ko": "예멘군이 사우디아라비아 깊숙한 곳에서 수행한 여러 건의 특수 군사 작전을 발표하는 중요한 성명. 오전 10시, 곧 발표 예정. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4149"
-   },
-   {
-    "time": "2026-11-25 01:14",
-    "iso": "2026-11-25T01:14:04+03:00",
-    "places": [
-     "제다"
-    ],
-    "text_ar": "تعلن القوات المسلحة أن ميناء جدة وجميع موانئ العدو السعودي في ساحل البحر الأحمر ستكون هدفا لقواتنا في حال نفذ العدو تهديداته بقصف ميناء الحديدة. ونحذر الموظفين والعاملين فيها والمتواجدين بالقرب منها بإخلائها فورا والابتعاد عنها وندعو جميع الشركات الملاحية لإخلاء سفنها من تلك الموانئ فورا. http://t.me/army21ye",
-    "text_ko": "군은 사우디아라비아 적이 호데이다 항을 폭격하겠다는 위협을 실행할 경우, 제다 항과 홍해 연안의 모든 사우디아라비아 적 항구가 우리군의 목표가 될 것이라고 선언한다. 우리는 항구의 직원들과 근처에 있는 사람들에게 즉시 항구를 비우고 그곳에서 멀리 떨어지라고 경고하며, 모든 해운 회사들에게 즉시 해당 항구에서 선박을 철수시킬 것을 촉구합니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4145"
    }
   ],
   "mentions7d": {
@@ -1632,107 +1459,106 @@
    "메카": 1,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-09T20:38:52Z"
+  "last_ok_at": "2026-12-10T09:26:11Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:39:01Z",
+  "fetched_at": "2026-12-10T09:26:11Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-09T20:39:01Z"
+  "last_ok_at": "2026-12-10T09:26:11Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:39:01Z",
+  "fetched_at": "2026-12-10T09:26:11Z",
   "kr": [
    {
-    "date": "2026-12-09",
-    "published": "2026-12-09T20:24:42+00:00",
-    "source": "연합뉴스",
-    "title": "후티 반군, 사우디 고층빌딩 또 공습…13명 다쳐",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pRjY4VW1JWVdOYU5McTNQVFJ5Q1ZKdXFCd3IxNGhISVBDWWY4OVl3SnVVRGlsaVdGX1hPbHZiYXNDMG0wVGxrYm9saUtkMEtYcGQtYmtSdzI0eUNGTUFuUHJzU1dnTjd6T3JqR21ObjFnem93?oc=5"
-   },
-   {
-    "date": "2026-12-09",
-    "published": "2026-12-09T16:51:16+00:00",
-    "source": "중앙일보",
-    "title": "후티, 사우디 리야드 랜드마크 ‘킹덤 타워’ 공격…13명 부상",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4WmxfR3ViWnVOMnhsZnVsNjNIaHMyVEt4eEpsbk1FeDVoMFp6cmQ1WDVXd3BPZDF3OG5OeWx5eG5KZUxGS19FVkQ3Vlg2RURlZ0ljZlhR?oc=5"
-   },
-   {
-    "date": "2026-12-09",
-    "published": "2026-12-09T15:04:21+00:00",
+    "date": "2026-12-10",
+    "published": "2026-12-10T02:53:56+00:00",
     "source": "뉴시스",
-    "title": "사우디 주도 연합군, 예멘 마리브서 드론 등으로 후티 반군 공격",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rbThLb3ZWQTg3NWhyOE5FUGpTZFpPSy0tX1IxSW1fdERVd1JYcGdrTHJOQUZEYTBGTF9RMGxEOE5EZGtURkEzUF9fb2VibE9pNmNJemZPQ2lodGVDZy1oVTFFVnM3bFRFZVRvLUhCZ2R0Q2d2d0VHa9IBeEFVX3lxTE9rbThLb3ZWQTg3NWhyOE5FUGpTZFpPSy0tX1IxSW1fdERVd1JYcGdrTHJOQUZEYTBGTF9RMGxEOE5EZGtURkEzUF9fb2VibE9pNmNJemZPQ2lodGVDZy1oVTFFVnM3bFRFZVRvLUhCZ2R0Q2d2d0VHaw?oc=5"
+    "title": "후티 반군 \"사우디 공격으로 최소 16명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xMWVQS1NGcmFfSTN6T2UxcnFzNUVObVV0eXF4Y3R6M0d5UzUyZF9oaWRjM21kbU10Z2QwRFpBTENmTHRCdFljZzJzandmYmpuZzRPNWpzamxnbUJTbXBZNDhDM2pLb1dTTHFrYTU2QnZSd2txZmVNRdIBeEFVX3lxTE9xMWVQS1NGcmFfSTN6T2UxcnFzNUVObVV0eXF4Y3R6M0d5UzUyZF9oaWRjM21kbU10Z2QwRFpBTENmTHRCdFljZzJzandmYmpuZzRPNWpzamxnbUJTbXBZNDhDM2pLb1dTTHFrYTU2QnZSd2txZmVNRQ?oc=5"
+   },
+   {
+    "date": "2026-12-10",
+    "published": "2026-12-10T01:59:00+00:00",
+    "source": "채널A",
+    "title": "후티 반군, 68차례 사우디발 공습에 16명 사망",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42Vk00Q0Q2M2xBeG1qbVFQa0RhcGJxdHl3d3FkRlBMUlVEQmlhMEdja2FJYnVITVc2YkY3ZWlOT0ZNS2VYZE1Ndk5NVVY0bU41czBtcU1XSDFmQnZtYzZ6ajROONIBY0FVX3lxTE42Vk00Q0Q2M2xBeG1qbVFQa0RhcGJxdHl3d3FkRlBMUlVEQmlhMEdja2FJYnVITVc2YkY3ZWlOT0ZNS2VYZE1Ndk5NVVY0bU41czBtcU1XSDFmQnZtYzZ6ajROOA?oc=5"
+   },
+   {
+    "date": "2026-12-10",
+    "published": "2026-12-10T01:01:01+00:00",
+    "source": "뉴시스",
+    "title": "예멘 후티, 하루새 사우디공습 68회로 16명 죽고 95명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5MUtOcGQxNUNTbTl4VjFjTjBrWDJlUFFsenZYbU9kSUlIUVdXSDM2X1E1NEJ5Y1JNLVFhb1g3cDRoNTNVdlJFSVJZN1hkc0p3LXF3XzVkalZNY056UUxDdtIBeEFVX3lxTFBhZHdPR1lJUzJwZmtKdHZZZ1U3YVhqdWw4TDJPanZRaVo1NUlNcmc0RXphcllQNFFTVWdkcG1uS1BjeFZhY1g1U2RNSS1CYXNLZzFNY3hNUVZ1UEw2T0tlVlpJTGkzLVRWX01adjI3VU1VRjFrSGFkdg?oc=5"
    },
    {
     "date": "2026-12-09",
-    "published": "2026-12-09T14:48:00+00:00",
-    "source": "KBS",
-    "title": "후티 반군 “사우디 리야드 킹덤타워 등 5곳 보복 타격”",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tNnNTYjZXNVIyZnZzcVNlSGMzdWhRcENfcHdEN1RRZVhlYU1sRFpfd2pCX2NqeW5ERmV3bV91VEtKRy1oek1xd1dlaWtQbHRJLUlSYkRHNl80N2M?oc=5"
+    "published": "2026-12-09T23:22:00+00:00",
+    "source": "YTN",
+    "title": "리야드 '킹덤타워'에 뚫린 큰 구멍...후티 미사일 공격에 13명 부상 [자막뉴스]",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5halYzM3pIdGxuellXbDRWaVh4VGRFWEtfOGJpWXE2VnNMZENpUXdxMm83aWtFbGQyVnpycWRnLTJFZWozbWdnM0UzY3lrOVlfdEt2b21vejcxOGZKZXFGWXExQzhGN0x4TTBoLXhqT0dTNEVpa2c?oc=5"
    },
    {
     "date": "2026-12-09",
-    "published": "2026-12-09T14:46:00+00:00",
-    "source": "연합뉴스",
-    "title": "후티 반군, 사우디 리야드 초고층 빌딩 또 공습…13명 다쳐",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMEo5UmlsY0lnWHpUWGV5dDY1UWVFTkZQZmZ3ODBQMzNpZGxkU1RzS3hNYlZlalRNazBCcjhQX1FfVWxuX1pUWUVvb3JrSnZCUUNrWk1fMEtFdXpaMnk0YUpxLVF0OFU?oc=5"
+    "published": "2026-12-09T21:37:00+00:00",
+    "source": "YTN",
+    "title": "사우디 상징 '킹덤타워' 공습...랜드마크 집중 타격하는 후티",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZTZmTnZpcVJOY3NBcDJBdUFiMHNjN2ZxTFdJSG9LM25SRDZMS3lUOHRydlEwTW4tVHdyeU8xVzk1a1pfSV9DUnpRU2k5RDYtUUpDbU9IWlBEUmtsbkE?oc=5"
    }
   ],
   "en": [
    {
-    "date": "2026-12-09",
-    "published": "2026-12-09T17:46:01+00:00",
-    "source": "Reuters",
-    "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5"
-   },
-   {
-    "date": "2026-12-09",
-    "published": "2026-12-09T17:45:40+00:00",
+    "date": "2026-12-10",
+    "published": "2026-12-10T03:58:23+00:00",
     "source": "Al Jazeera",
-    "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5"
+    "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw?oc=5"
    },
    {
     "date": "2026-12-09",
-    "published": "2026-12-09T16:53:46+00:00",
-    "source": "CNN",
-    "title": "Saudi Arabia’s Kingdom Tower hit in Houthi attack",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamYyNUduMll4U0Q1NU5mWnYxaWF5WUdlX0dsb0xXTGlUbERvYTNJNGNPVGdkRzR3aXU3MTlSN3hicGZnV1ZfSmY3Y2lmQjhUcnpXaG5ZLTRXOGpXRmxiZ2tqMnVQY3MxNmRxMUh1Szk4RUlvb1YwR2J4QXpxLUZmTC1qV3dDOG5WYl9NQ2otLU9rNGVOeGF3SjNVb0RhQmdVZFFxZWdlMjVVcnFnWXhvNXRXbw?oc=5"
+    "published": "2026-12-09T23:50:08+00:00",
+    "source": "PBS",
+    "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSURoSGMxSm56OUliS19sRE5hTE43VzJxLXhHUXB6MTVUOXZmS29HTFdRamY1R3ZNazdtRXB0NUJON1FJTEhUVVh3RkVGWjJqRjM5UHZjUnpGYjZLWUNNc0prS0dfejlYVVROeUdQUlI2dzA5SzVjcUotRk1pWE5WOFhqNS1jdVRaOW9SRlF2UF9nVWVJemRKM0ozeWtReEtYRU8yVUdBS0M5T0ZFMG9SMA?oc=5"
    },
    {
     "date": "2026-12-09",
-    "published": "2026-12-09T16:06:00+00:00",
-    "source": "AP News",
-    "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5"
+    "published": "2026-12-09T20:23:33+00:00",
+    "source": "Arab News",
+    "title": "How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0MybTkwdXRiVHhpZjN1aTNJWEY0UUVsSFM5OWhpTFFXTDhMZXlscTJJWFlFS2dNWkhrTkFYdWpTdDRJckpKaGc2UzB2Vl91SlpfQkgyLWY0a0x0aVlGVU1ERWZqQzY4b2FOS252bkp1Mmc3djJ4U3lrSEpfQ0hSXzBhRmczNmJ2NTR3c2dSM3o4RFJkd1dqVFoxUUJEQk9nRHQ0Z1dUUUhXbmQtaG5qdXg0VVZvcFozeGhTNjZROVdHUFhpREN3cE1Rb29LeWRyOUFn?oc=5"
    },
    {
     "date": "2026-12-09",
-    "published": "2026-12-09T15:40:00+00:00",
+    "published": "2026-12-09T19:27:00+00:00",
     "source": "The New York Times",
     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1R0MDcwNjBaeXlOcDZCLUZSeXlieVhFaWNqSEVVSDZQbjBUbUdMem9Vcko1dlBBM3pZRUlFdjNGQ1hkQXE2NGU0RU1uWlNzNGRpOE00elJsMUZUYUZBdWdiQjlvaXdWYk5MSW5oZDg4bFA3SkRpQ0o0UUUzMGVPcmhieW5CLWV6cVI0SzN0Mkg5LTdGanc?oc=5"
+   },
+   {
+    "date": "2026-12-09",
+    "published": "2026-12-09T18:42:25+00:00",
+    "source": "BBC",
+    "title": "Three Saudi towers attacked in a week",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QamEtT2FLeVJrVGg3SzdlMVhBMnBDYVNtbFgwS3JfaHZKbHJVUVl4NWpBN2hxM0l2ZWtfOWlQZG80bTNnNUg0TUJSVnp1SmNFVnZhTVRaX1o?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-09T20:39:01Z"
+  "last_ok_at": "2026-12-10T09:26:11Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-09T20:39:02Z",
+  "fetched_at": "2026-12-10T09:26:12Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 18,
-  "baseline": 24,
-  "baseline_n": 19,
+  "count": 35,
+  "baseline": 30,
+  "baseline_n": 13,
   "tier": "정상",
   "history": {
-   "2026-09-17T11": 38,
    "2026-09-17T16": 35,
    "2026-09-17T20": 43,
    "2026-09-17T23": 45,
@@ -2067,14 +1893,15 @@
    "2026-12-08T07": 25,
    "2026-12-08T20": 24,
    "2026-12-09T05": 18,
-   "2026-12-09T20": 18
+   "2026-12-09T20": 18,
+   "2026-12-10T09": 35
   },
-  "last_ok_at": "2026-12-09T20:39:02Z"
+  "last_ok_at": "2026-12-10T09:26:12Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-09T20:39:03Z",
-  "last_ok_at": "2026-12-09T20:39:03Z"
+  "fetched_at": "2026-12-10T09:26:12Z",
+  "last_ok_at": "2026-12-10T09:26:12Z"
  }
 }
