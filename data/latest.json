@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:46:05Z",
+ "generated_at": "2026-12-13T17:25:47Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:05Z",
+  "fetched_at": "2026-12-13T17:25:47Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 3,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-13T02:46:05Z"
+  "last_ok_at": "2026-12-13T17:25:47Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:26Z",
+  "fetched_at": "2026-12-13T17:26:09Z",
   "events": [
    {
     "date": "2026-12-13",
@@ -819,12 +819,12 @@
   "history_days": 31,
   "history_since": "2026-11-13",
   "today": "2026-12-13",
-  "last_ok_at": "2026-12-13T02:46:26Z"
+  "last_ok_at": "2026-12-13T17:26:09Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:27Z",
+  "fetched_at": "2026-12-13T17:26:10Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1317,25 +1317,39 @@
    "카미스무샤이트": 10,
    "타이프": 7,
    "지잔": 7,
-   "리야드": 6,
    "제다": 5,
+   "리야드": 5,
    "나즈란": 5
   },
-  "last_ok_at": "2026-12-13T02:46:27Z"
+  "last_ok_at": "2026-12-13T17:26:10Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:34Z",
+  "fetched_at": "2026-12-13T17:26:11Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-13T02:46:34Z"
+  "last_ok_at": "2026-12-13T17:26:11Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:35Z",
+  "fetched_at": "2026-12-13T17:26:11Z",
   "kr": [
+   {
+    "date": "2026-12-13",
+    "published": "2026-12-13T17:14:07+00:00",
+    "source": "연합뉴스",
+    "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FUlo0V3BleGsyOUc0bXA5YWVGak5fVE9KdnNOYWFrdWQzaTFxQ2p2cmk3dF9vSW9HTTB3QnphTjh2em5mUy1ObFBXdTViTFlyZDFpczFjNVM4VE54dnA5dVVfOGNIbDlocUc3bWR0aFJRNWtnbDA5aTBOdkxLQQ?oc=5"
+   },
+   {
+    "date": "2026-12-12",
+    "published": "2026-12-12T15:18:00+00:00",
+    "source": "KBS",
+    "title": "후티 반군, 예멘 정부군 소속 아덴 공격…4명 사망",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sazhIZEMzTTI3Q1JQLTZzSDRHNWNVU1A2TGpmY1k5U3M0U0dmYVQwQ09lbFFrWjkxbUZ3bmQ0VWl6cXNzeU5hU2lZbXdoc3N4ZXZRSXJPMXpxd00?oc=5"
+   },
    {
     "date": "2026-12-12",
     "published": "2026-12-12T14:40:20+00:00",
@@ -1356,72 +1370,57 @@
     "source": "MBC",
     "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRmlOWmUzYWplYkFhRUNMTmtmcnNURFFBOGdtQzVfZmVYUHc0M3pWQmFTOHdkbmlpMld3X0k5Z0pwNEV0YmxxWmN5Yk9KWHE2aTRjVmdIZzZhYmlvWUZzSE1ELWVPbVFQYlFnZ3Q4SkE2RW9CMkHSAXZBVV95cUxQaEt6QVZFdFA5QjRjWk8wSFBFYzl1cVQ4UFBzMkRneHZEalBhVTFpZE9WalNfcnhWaDZLOGpkQ2wtNjlmNnNraDlOc3pqazA2M1g2aEMzeWxqNk1aSEZOaW82cmJ6M3M3ek1kWVpielQzWVlJcTd3?oc=5"
-   },
-   {
-    "date": "2026-12-11",
-    "published": "2026-12-11T19:28:00+00:00",
-    "source": "연합뉴스",
-    "title": "사우디·후티 간 충돌 심화…빈 살만 왕세자 G20 불참",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94M1NtUlRtU0tSb0ExQ3FmYldSM3lSWlJERkdLQXIzOTloNzFIbVhpWElQSnZTQVV2YWY5LWI3Mnc5V0prTFN3ZmRhYlVZZ2dXU3dyaEtIdXlvQTJYaW8yYzR4eTY1cXM?oc=5"
-   },
-   {
-    "date": "2026-12-11",
-    "published": "2026-12-11T13:20:02+00:00",
-    "source": "뉴스1",
-    "title": "빈살만, 美 G20 정상회의 불참…\"사우디 안보 직접 감독\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tNnhaNk1LUUVMYTZMRTltWWp4VzM2UDNkYmFtcUpFNTdPRXlkc2FPUkRPQkRXTnZ0Y0FRanZReHFsZ05RdmMwbmp4MWo5cjBGNU5tZEkwUUFoemVKVjBzdEFn?oc=5"
    }
   ],
   "en": [
    {
-    "date": "2026-12-12",
-    "published": "2026-12-12T21:59:37+00:00",
-    "source": "France 24",
-    "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5"
+    "date": "2026-12-13",
+    "published": "2026-12-13T15:47:00+00:00",
+    "source": "The Guardian",
+    "title": "Houthi strikes have ruined Saudi Arabia’s grand plans, and put its very future in jeopardy | Nesrine Malik",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV29Kd1hlMDJqNFJLODNqcWNHcW5vUGcyUmF4WjA3TEZFUTlhOXkwQXRvOFNqZmh6U2pJc2NDekkyVE5ZWnZjdVRROVF6enlBTWRjZnhObnZSWjJqbDRuRWhPWGRTNVMyTkY4Q1Fjd0NWR1BlTjVjRmlhdTFsTWoxTE5sUVVCNlh1anRtZm5tbmNhbzRkazJRSGowX19WR1VTVTVJa1ZXdGx4ME9maVE?oc=5"
    },
    {
-    "date": "2026-12-12",
-    "published": "2026-12-12T19:46:15+00:00",
+    "date": "2026-12-13",
+    "published": "2026-12-13T14:11:36+00:00",
+    "source": "Al Jazeera",
+    "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA?oc=5"
+   },
+   {
+    "date": "2026-12-13",
+    "published": "2026-12-13T13:40:31+00:00",
+    "source": "Reuters",
+    "title": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVWVFlKNV9lMU9raXdsTDA5RjdIaGRwbllXaEpIZjJRdlpaNVhvZ2ZqVHdxNDJ5NnNraUp1bERUNXlacndCRDV5LWQySzRKdDVGbUtkdEV0RFA3TWlhVXpidXNiandtanIwdXpINkJpbGVmejhGdk04Z0x6ZmhpbVVIekwxSkJmbnl6djc1c3ZnS3pQT0ZGTzdoazB6bm8zLXMtSEJTZEFWbkQ1eEVoVWtmVWZieThWWnk5eA?oc=5"
+   },
+   {
+    "date": "2026-12-13",
+    "published": "2026-12-13T11:06:28+00:00",
+    "source": "ABC News",
+    "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkJqbzlfN091V1c5TlpLMXc0MGVJOFAwRkk2dFpzd0RXZFdrSHJ5VDhLZHhBR09sU1B2cFZrby1fWVRmWGdGdllkZVkzWmZXYUdfcWprOVNqR25UQTFQOGVXWExOVzZ2emRnT3VNcklvLUNyOFhLZzZ4SnF0czNjUkxEMUJ4VGF4T2hSemZRRzNrV1pJOU5rRWtBNUh1Y1A1MnI4TEktZFLSAa4BQVVfeXFMTTlHbGlJX3RISG1tVVBsSlNWTlB2b0ltMFdtM0xvSkRsTi1MYng2eklKVUJQTENzdFRBVUltVDBpQTJqeEZFYndBLWRwZDB1Um03RWRuVC1PT2JtaXJqVlhsc0cxMVRRNTRQRF8xZ0w5dFFPdFoxdDNiMk5VRXZNdmtWTDBGX2x6RUtuR0xKd2hPelBoTERqUFVKeHIwS3N5bnhzTUV2ckgwb3JCYW53?oc=5"
+   },
+   {
+    "date": "2026-12-13",
+    "published": "2026-12-13T04:15:28+00:00",
     "source": "The National",
     "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5"
-   },
-   {
-    "date": "2026-12-12",
-    "published": "2026-12-12T16:03:04+00:00",
-    "source": "The New York Times",
-    "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVdWYjA4c0xCS1dsUWhYM3pKQmpqQXMzallSQW9jaktLeHZrVlQ1ZU1ZWVZYT0NXYk5sZmk2dmJoQlBrSkl6VXVqQnZNRUdFY1BqR2s5UkQ0MFFnc1lndHRMTGFrbjNqYVNYNjNXcjk5TGxPcDBmNW52dDJudEU1MW1aSm9tNnB1bVM4Y2x0Rk4?oc=5"
-   },
-   {
-    "date": "2026-12-12",
-    "published": "2026-12-12T06:54:29+00:00",
-    "source": "Arab News",
-    "title": "Riyadh-Miami chamber eyes new investment corridor linking Saudi Arabia and the Americas",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWxRdENIZzloMmREZmd3c3gzM3Q5MWlxckRFbVZLQTFlaGpfM3k0anNtOFdfSXNmYVROVGgwQTNjTzVnWldtME9zNHoyVnNpSXlSTnQ5amdrT2p2RE1UaXlzNkhsbHNLOHZxODhkNWlhUk93RkNFMmoxRkZjRXZ4OTI0d3pDTWtLMHZhRjBfa2c5VTVmeWtYV2xtYnplMnpieUlFREVUWTFHRFVZZXFnY0VaUTViRktDQzh0QjBuUndyejBEWkl1dg?oc=5"
-   },
-   {
-    "date": "2026-12-11",
-    "published": "2026-12-11T00:51:00+00:00",
-    "source": "Bloomberg",
-    "title": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGF3Z0J3cDd2ZENxblZwNHhrNTZua05vcUYtc014MUxzSmJHdzc1emkxcTJZMmxWLU80d3pySmJDZEV6RldCdElZLTZPTzVGa2tvU0ZOUGx6cjhLcHBIaUxCR052eEptZUpELUlnWEJXazl1RF9QaUtScnVSZXJDZW5VMHppMXFjTjhGY0RWVFRxbk9rSE94c01Xb1F2Uk1MNi1Qdk9BYm1xREV0T1o3bzd3?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-13T02:46:35Z"
+  "last_ok_at": "2026-12-13T17:26:11Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-13T02:46:36Z",
+  "fetched_at": "2026-12-13T17:26:12Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 40,
-  "baseline": 31.5,
-  "baseline_n": 6,
+  "count": 30,
+  "baseline": 28.0,
+  "baseline_n": 14,
   "tier": "정상",
   "history": {
-   "2026-09-18T09": 35,
    "2026-09-18T14": 37,
    "2026-09-18T18": 21,
    "2026-09-18T21": 30,
@@ -1756,14 +1755,15 @@
    "2026-12-11T03": 26,
    "2026-12-11T20": 17,
    "2026-12-12T10": 36,
-   "2026-12-13T02": 40
+   "2026-12-13T02": 40,
+   "2026-12-13T17": 30
   },
-  "last_ok_at": "2026-12-13T02:46:36Z"
+  "last_ok_at": "2026-12-13T17:26:12Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-13T02:46:36Z",
-  "last_ok_at": "2026-12-13T02:46:36Z"
+  "fetched_at": "2026-12-13T17:26:12Z",
+  "last_ok_at": "2026-12-13T17:26:12Z"
  }
 }
