@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:04:03Z",
+ "generated_at": "2026-12-16T12:16:05Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-16T12:16:05Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -162,6 +165,12 @@
   "tracking_since": "2026-09-17T02:02:51Z",
   "notices": [
    {
+    "date": "2026-12-15",
+    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
+    "url": "https://www.0404.go.kr/bbs/safetyNtc/1321149/detail2?ntnCd=107",
+    "summary": "ㅇ 후티 반군은 12.14(월) 예멘 라스이사 항구 공격에 대한 보복으로 젯다항 공격 가능성을 경고하였습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요한 용무가 아닌 한 출국하시고, 여행예정자는 여행을 취소하거나 연기하실 것을 권고드립니다. ㅇ 불가피한 사유로 여행을 계획하시는 경우…"
+   },
+   {
     "date": "2026-12-09",
     "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
     "url": "https://www.0404.go.kr/bbs/safetyNtc/1321148/detail2?ntnCd=107",
@@ -172,28 +181,32 @@
     "title": "사우디 남부 인명피해 발생 관련 신변 유의",
     "url": "https://www.0404.go.kr/bbs/safetyNtc/1321147/detail2?ntnCd=107",
     "summary": "ㅇ 아랍연합군은 오늘 사우디 남부 카미스무사이트 내 가스시설에 드론 공격이 발생하여 4명이 부상을 입었다고 발표했습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요한 용무가 아닌 한 출국하시고, 여행예정자는 여행을 취소하거나 연기하실 것을 권고드립니다. ㅇ 불가피한 사유로 여행을 계획…"
-   },
-   {
-    "date": "2026-12-07",
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "url": "https://www.0404.go.kr/bbs/safetyNtc/1321146/detail2?ntnCd=107",
-    "summary": "ㅇ 최근 중동 내 군사적 긴장이 지속되는 가운데, 총영사관 관할지역인 사우디 서부 및 서남부 지역의 공항 운영에도 차질이 발생하고 있습니다. 우리 국민께서는 긴요한 용무가 아닌 한 사우디 방문을 자제하시되, 불가피한 여행 계획 수립시 아래 내용 참고하시고 공항 이동 전 해당 항공사나 사우디 민간항공청(GACA, +966-9200-11233)을 통해 공항 및…"
    }
   ],
   "last7d": 1,
-  "baseline": 3.5,
+  "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-15T04:56:51Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x71b7fab79e80>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-16T01:04:03Z",
-  "stale": true
+  "last_ok_at": "2026-12-16T12:16:05Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T01:05:03Z",
+  "fetched_at": "2026-12-16T12:16:23Z",
   "events": [
+   {
+    "date": "2026-12-16",
+    "time": "06:08",
+    "iso": "2026-12-16T06:08:09+03:00",
+    "city": "리야드",
+    "type": "요격",
+    "weapon": "미사일",
+    "lat": 24.71,
+    "lon": 46.68,
+    "title": "Middle East latest: Saudi air defences intercept Houthi missile fired towards Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+    "source": "The National",
+    "outlets": 1
+   },
    {
     "date": "2026-12-15",
     "time": "21:23",
@@ -735,10 +748,11 @@
    },
    "리야드": {
     "7d": {
+     "요격": 1,
      "피격": 3,
      "공습": 1
     },
-    "total7d": 4,
+    "total7d": 5,
     "prev7d": {
      "공습": 2,
      "피격": 5
@@ -821,12 +835,12 @@
   "history_days": 31,
   "history_since": "2026-11-16",
   "today": "2026-12-16",
-  "last_ok_at": "2026-12-16T01:05:03Z"
+  "last_ok_at": "2026-12-16T12:16:23Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T01:05:04Z",
+  "fetched_at": "2026-12-16T12:16:24Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1328,20 +1342,20 @@
    "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-16T01:05:04Z"
+  "last_ok_at": "2026-12-16T12:16:24Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T01:05:14Z",
+  "fetched_at": "2026-12-16T12:16:26Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-16T01:05:14Z"
+  "last_ok_at": "2026-12-16T12:16:26Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T01:05:14Z",
+  "fetched_at": "2026-12-16T12:16:26Z",
   "kr": [
    {
     "date": "2026-12-15",
@@ -1349,6 +1363,13 @@
     "source": "뉴스1",
     "title": "후티 \"사우디 6차례 공격…리야드 타워·정유시설·제다항 겨냥\"",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EMzNtRGNWM2RLdUJCVXJVWDZyS192TlBmbFpaOVM5RkNQTXBEX19WNldaMnRFYlV1aHRmemFoZWM3Q3hwOVZMR0UzM1RqNTVrcVU2dkFtc2oyVXBZWVpJMWln?oc=5"
+   },
+   {
+    "date": "2026-12-15",
+    "published": "2026-12-15T06:41:09+00:00",
+    "source": "뉴시스",
+    "title": "다르 글로벌, 트럼프 플라자 제다 본공사 시공사 선정",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04QVM3c0s1bVRfTjFNclFLNEJvYVRwekczdkZ5YndNNUljaC1ONXZDUjFaYTVTTXJVRFJ5alRxMEdwTWR1dkxJX2NKb1ZHci04RGJuOXVLYlR6a09qeXIyNA?oc=5"
    },
    {
     "date": "2026-12-15",
@@ -1370,16 +1391,30 @@
     "source": "YTN",
     "title": "이란, 쿠웨이트 미군기지 타격...예멘·사우디 보복 공방 격화",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5za2RDZU1KdGFmN0ZiVzNOaF9HNXctYWx3bW5xd3BLWDViMVoxMUN2M1A1LUFUS1N6RWdWVlcxUmo0MUk0dGFJRUw1UWhYVkZpSVFrVzQ1WXBQLThWNkNDanpUZUZvUGtTZTBOQXNRZHFKSl9jZkE?oc=5"
-   },
-   {
-    "date": "2026-12-14",
-    "published": "2026-12-14T20:12:20+00:00",
-    "source": "뉴스1",
-    "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5M1hITGpyS1lDeW9SeFMtSkpDdzNtSlpJdjdzUG9HNV9QSnlJcGJmMGlXb1p6ODViVXdqUC03OVZuYmdDRFNuTVIyVUpwUWNoX25QZUpDVXE?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T09:39:17+00:00",
+    "source": "Arab News",
+    "title": "Fitch affirms Saudi Aramco at ‘A+’ with stable outlook",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0pfY18tOVdPNVNvNkw2WHljX0taREc4RW5hTXdrNUtJMmIza1AtZnBrY3RhOTFkWURaNDgzUHJ3M0xIalBWYXdCbElWbVJDZVFBOXROVTZidXV1cDJVNFRHUXlSbzFxTDNMU0VKTUFhWWoxeW4tZHExSXk0R0dLaU9Sd2tVRThjSEltQ0xvRWloZk5vZ3ZEWg?oc=5"
+   },
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T03:08:09+00:00",
+    "source": "The National",
+    "title": "Middle East latest: Saudi air defences intercept Houthi missile fired towards Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+   },
+   {
+    "date": "2026-12-15",
+    "published": "2026-12-15T15:18:32+00:00",
+    "source": "Arab News",
+    "title": "Archie Owen caps 2026 Aramco F4 Saudi Arabian Championship with fifth straight victory in Lusail",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzZuNkstOExNVGppdU0tdXRhTHlNRmhtSmR0YkptRjZYVGpoWHlvdUVyUHZjQUxkcUJ6X2JKZTE5LVVRZXRTS045WWVXQjFBaVNhVXFGdzZjX2JDaWx2R3VjMXFja0VxcUtWT2NPcnp2YXIzR2xpM25vYXpKa2UzOFJJSVE5SmpSVGJ0MTZsVXZSaHFweVJZSEJZbjBDLW5VLWUzNl85Y29PNF9ESGgyT0FER3hvNUoweGxWeTBFX0RVbTE5SFNlMTE0VFFVUVFLN0ZwLXF4MA?oc=5"
+   },
    {
     "date": "2026-12-15",
     "published": "2026-12-15T08:45:45+00:00",
@@ -1389,46 +1424,24 @@
    },
    {
     "date": "2026-12-15",
-    "published": "2026-12-15T05:16:48+00:00",
+    "published": "2026-12-15T00:39:59+00:00",
     "source": "The National",
-    "title": "Middle East latest: Houthi ballistic missile intercepted heading towards Riyadh",
+    "title": "Middle East latest: Drone hits oil tanker in Iraqi waters",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5"
-   },
-   {
-    "date": "2026-12-15",
-    "published": "2026-12-15T00:34:15+00:00",
-    "source": "Al Jazeera",
-    "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVFWT2hWQVpGSzFNZ3pOQTBjeFFxbFEtSkV6R21KZnRBN0VNV1V5NDRUcGRiV3U2WWhRbWZWbTR4YV9mYzl4eDEzUzRBLVdhczlEMUZMVFFIQl9kZGM1d0dnbXl4YTdQQXlLQmhROFZqUGJFUGRNc1JnbHEyR00tR0pDMU5pUXgySnZFOVp6LTl5TUZrMlE4VGd5ZFR2MkJOTnVLcFQ5V2NIdDU4MFHSAbMBQVVfeXFMUGt1ZFhjVHNQQW5oU0NLX3BISkFTdXpnS1gxRWN4UlBIVHNIbEh3S1pVakNjYk9HUzZhZGd5UjBDWGVLM2tzOFp6dDRkNzVXYzJfLWFIUGNHSFNyRGxsT1hid3hfZms2Q01UMW5vd0djUlVhY29UaVBpTEV0OHZ6cmFoUzFSN25oRTBjcDg3WlRlMEVweUdJMWMyY3BjR3VlTkkta2hBUllfdTRjX2JjZHZSSWc?oc=5"
-   },
-   {
-    "date": "2026-12-14",
-    "published": "2026-12-14T15:20:22+00:00",
-    "source": "Arab News",
-    "title": "Coalition says attempted Houthi attack on civilian site in Riyadh thwarted",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2NkbkZTN21Jd2VNRHZ4RHV4aXF1UFNrMFBJeEMya3JqblJKZGNGa3IwUm1xRmx0cVVDNU9Vb0FQRnBKbHA1aDhyQVpXdVVsWlY5REVuS3NKVVBEZlF2X2pNa3pFMElpS1I3NnJ2SXhEYTg3WEVRcVdvWGh2eFZzSHBqbGppQWlGNHFnZjlDdXQzMHZQWWtvbksweEo4LUFhazRPYWN1RGdaODJQRW9rRTFHbk1HWTJHdm9xdg?oc=5"
-   },
-   {
-    "date": "2026-12-14",
-    "published": "2026-12-14T14:09:29+00:00",
-    "source": "Bloomberg",
-    "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-16T01:05:14Z"
+  "last_ok_at": "2026-12-16T12:16:26Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T01:05:15Z",
+  "fetched_at": "2026-12-16T12:16:27Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 37,
-  "baseline": 29,
-  "baseline_n": 23,
+  "count": 62,
+  "baseline": 31,
+  "baseline_n": 7,
   "tier": "정상",
   "history": {
-   "2026-09-19T00": 25,
    "2026-09-19T05": 28,
    "2026-09-19T10": 40,
    "2026-09-19T14": 49,
@@ -1763,14 +1776,15 @@
    "2026-12-13T17": 30,
    "2026-12-14T07": 32,
    "2026-12-15T04": 15,
-   "2026-12-16T01": 37
+   "2026-12-16T01": 37,
+   "2026-12-16T12": 62
   },
-  "last_ok_at": "2026-12-16T01:05:15Z"
+  "last_ok_at": "2026-12-16T12:16:27Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-16T01:05:16Z",
-  "last_ok_at": "2026-12-16T01:05:16Z"
+  "fetched_at": "2026-12-16T12:16:27Z",
+  "last_ok_at": "2026-12-16T12:16:27Z"
  }
 }
