@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:16:05Z",
+ "generated_at": "2026-12-16T21:39:23Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:05Z",
+  "fetched_at": "2026-12-16T21:39:23Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 1,
   "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-16T12:16:05Z"
+  "last_ok_at": "2026-12-16T21:39:23Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:23Z",
+  "fetched_at": "2026-12-16T21:39:41Z",
   "events": [
    {
     "date": "2026-12-16",
@@ -682,20 +682,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13eDZRMXZ4SmJYT2hOWDBrTEZOcFI4LWt0d0Vuc1liWlZzMkdfZm9fTzN4VmtJbHVyM2ZUT3BtUjl3MUNnSzZjbEpPZk5JOVlNSkhaYndsMFY0dEpTY2F6YXNn?oc=5",
     "source": "뉴스1",
     "outlets": 1
-   },
-   {
-    "date": "2026-11-16",
-    "time": "11:00",
-    "iso": "2026-11-16T11:00:00+03:00",
-    "city": "메카",
-    "type": "요격",
-    "weapon": "드론",
-    "lat": 21.39,
-    "lon": 39.86,
-    "title": "Saudi-led coalition intercepts two drones launched by Houthis in Mecca and Riyadh regions",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmdBSGhublY4aWYwdEtpbGtNQ1d1RHNhRXJtSVloRjVKclFyYVBrb2NIUTJZV09VaVZTQTQxbkxEYlEwcmtBb195U2taY0ttMC1pNEhQLUdFUmJLdXJRbEY3ZTVIRk1kQ1pkRUprek93TG5UVnRiaEUtQkpwSHgxRE1vV0RWalpSV1B2bFVyMXNPVXVrQl9RQlBwalF5Sm9QbmV2OF9BY00yclRMUGZLZEJTLTMyZWNUQlBMa3ZTNVJsWTJ0U01icEw0VG9Vem1hSER2TjZiQjNlbWF4czd5VdIB5gFBVV95cUxPZGhqTEwzS1UxUmJMRmZRVU5jUVd6dHRpYkgwU2NmM0xWUGdJLWhfUlQ3N1VpVWJ1RHBFcHE1ZGJJNUo4ZTVmbUhUZm9GWmFYYWJyVHF5MkI4N184Q0o3bFlFazg3Y3VhMl8tcGEwdmxHdW5PVmxtVENGSzR2bEs1N05MQ2xkdklPWVR5c2FhVHh4dWh3cW5oNWgyeVllVUc2WVVXMlJfWTBwV29VV3BWckNETDF0RFhadGh0NUFxb0JvOXBCUHJfLXV4TTJzclNtVUEwWlh1cTlUM2tybGlnTTNvU0doZw?oc=5",
-    "source": "Al Arabiya",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -749,15 +735,14 @@
    "리야드": {
     "7d": {
      "요격": 1,
-     "피격": 3,
-     "공습": 1
+     "피격": 2
     },
-    "total7d": 5,
+    "total7d": 3,
     "prev7d": {
-     "공습": 2,
+     "공습": 3,
      "피격": 5
     },
-    "prev_total": 7
+    "prev_total": 8
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -833,16 +818,28 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-16",
-  "today": "2026-12-16",
-  "last_ok_at": "2026-12-16T12:16:23Z"
+  "history_since": "2026-11-17",
+  "today": "2026-12-17",
+  "last_ok_at": "2026-12-16T21:39:41Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:24Z",
+  "fetched_at": "2026-12-16T21:39:42Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-16 20:16",
+    "iso": "2026-12-16T20:16:53+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 97 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في محافظات صعدة وتعز ولحج والجوف ومأرب والضالع وإب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8024 غارة جوية وصاروخا. http:…",
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 사다, 타이즈, 라흐즈, 자우프, 마리브, 달레, 이브 주에 있는 민간 시설을 겨냥한 97회의 공습과 미사일 공격을 감행했으며, 나즈란에서 발사된 미사일 공격으로 여성과 어린이를 포함한 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 8,024회의 공습과 미사일 공격에 이릅니다. http:…",
+    "url": "https://t.me/army21ye/4264"
+   },
    {
     "time": "2026-12-15 22:53",
     "iso": "2026-12-15T22:53:31+03:00",
@@ -893,6 +890,14 @@
     "text_ar": "The criminal Saudi regime continues its aggression, blockade, and atrocities against our country and our beloved Yemeni people—now in their twelfth year—with stubbornness, persistence, and arrogance. It is a criminal, deviant regime founded on weaving conspiracies against the [Islamic] nation, and on inciting division and strife among its people—in Iraq, Libya, Palestine, Sudan, and Bahrain. It fu…",
     "text_ko": "범죄적인 사우디아라비아 정권은 고집, 끈기, 오만함을 가지고 우리 국가와 사랑하는 예멘 국민에 대한 침략, 봉쇄, 만행을 계속하고 있으며, 이제 12년째에 접어들었습니다. 이것은 [이슬람] 국가에 대한 음모를 꾸미고 이라크, 리비아, 팔레스타인, 수단, 바레인에서 국민들 사이의 분열과 갈등을 조장하는 범죄적이고 타락한 정권이다. 그것은...",
     "url": "https://t.me/army21ye/4259"
+   },
+   {
+    "time": "2026-12-15 19:31",
+    "iso": "2026-12-15T19:31:28+03:00",
+    "places": [],
+    "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة 8:10مساءٍ. http://t.me/army21ye",
+    "text_ko": "예멘군이 사우디아라비아 깊숙한 곳에서 수행한 여러 차례의 특수 군사 작전을 발표하는 중요한 성명, 오후 8시 10분. http://t.me/army21ye",
+    "url": "https://t.me/army21ye/4256"
    },
    {
     "time": "2026-12-14 21:33",
@@ -1309,67 +1314,53 @@
     "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة 7:10مساء. http://t.me/army21ye",
     "text_ko": "예멘군이 사우디아라비아 심층부에서 여러 건의 특수 군사 작전을 발표하는 중요한 성명, 오후 7시 10분. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4202"
-   },
-   {
-    "time": "2026-12-02 20:54",
-    "iso": "2026-12-02T20:54:19+03:00",
-    "places": [
-     "타이프",
-     "지잔",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 124 غارة جوية وصاروخا استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وعمران ولحج وصعدة وإب والحديدة ومأرب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي منذ بدء التصعيد على بلدِنا 6504 غارة …",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 조프, 타이즈, 이므란, 라흐즈, 사다, 이브, 호데이다, 마리브 주에 있는 민간 시설을 대상으로 124회의 공습과 미사일 공격을 가했으며, 이 전투기들은 카미스 무샤이트와 타이프 기지에서 이륙했다. 또한 나즈란과 지잔에서 미사일 공격을 가했으며, 이로 인해 어린이와 여성을 포함한 민간인 사상자가 발생했다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아의 침략 공습 총 횟수는 6,504회에 달한다.",
-    "url": "https://t.me/army21ye/4201"
-   },
-   {
-    "time": "2026-12-02 07:42",
-    "iso": "2026-12-02T07:42:42+03:00",
-    "places": [],
-    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع إسرائيلية نوع \"أور بيتر Orbiter\" أثناء قيامها بأعمال عدائية في أجواء محافظة صعدة وذلك بسلاح مناسب. وقد وجه العدو السعودي المجرم طيرانه الحربي باستهداف حطامها لإخفاء الدور الصهيوني في العدوان على بلدِنا. فمن يقوم بتشغيلها وتحريكها هو العدو الصهيوني ومن يستفيد منها ومن معلوماتها هو العدو السعودي. http://t.me/army21ye",
-    "text_ko": "하나님의 은혜로 우리 군대는 사다 주 상공에서 적대 행위를 하던 이스라엘의 '오르비터' 정찰기를 적절한 무기로 격추하는 데 성공했습니다. 범죄자인 사우디아라비아 적군은 우리 나라에 대한 침략에서 시온주의의 역할을 숨기기 위해 전투기를 동원하여 드론 잔해를 공격하도록 지시했습니다. 드론을 운용하고 조종하는 것은 시온주의 적이며, 드론과 그 정보로부터 이익을 얻는 것은 사우디아라비아 적이다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4200"
    }
   ],
   "mentions7d": {
-   "제다": 11,
-   "카미스무샤이트": 10,
-   "리야드": 10,
+   "제다": 8,
+   "카미스무샤이트": 7,
    "타이프": 7,
-   "지잔": 7,
+   "리야드": 7,
    "나즈란": 6,
+   "지잔": 4,
    "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-16T12:16:24Z"
+  "last_ok_at": "2026-12-16T21:39:42Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:26Z",
+  "fetched_at": "2026-12-16T21:39:47Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-16T12:16:26Z"
+  "last_ok_at": "2026-12-16T21:39:47Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:26Z",
+  "fetched_at": "2026-12-16T21:39:47Z",
   "kr": [
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T14:40:21+00:00",
+    "source": "뉴스1",
+    "title": "이라크·사우디 해역서 유조선 연쇄 피격",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iYWNkYjZyT1pTeTViZW5EZWpuUzNNb1FleHJCbEJidE9CcmtaemZSV1pvTy1xRUI1VWpSZDZwOFR6NkIxVzlZQjF0MEdCYzhYRzJUU3o5UVk5cnJCMnRHaTd3?oc=5"
+   },
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T13:30:03+00:00",
+    "source": "연합뉴스",
+    "title": "이라크 항구·사우디 해상에서 유조선 잇따라 피격",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83aGRBMXFyWVNpTHJieUVUVFBvM0ozaDF2Y0JHcnh4ZkRrekpRRkxsc2VZR3UtX0JrNnhPQ1RvTlh3Y01mWHZSenA0M1loRC1Kd2JQdDE0U2xwVm_SAWBBVV95cUxPc2otM1VEWDRJbS0xRjBvenFkVnotaDhpUmZxbjJiTnI3MkNBWHZQVnBka3JnRWloeW5DT0hWWUhpZm12SGhCVHpKSDRkeDVsYkdxcmh2OGo4NVlxTFkxTlY?oc=5"
+   },
    {
     "date": "2026-12-15",
     "published": "2026-12-15T18:23:46+00:00",
     "source": "뉴스1",
     "title": "후티 \"사우디 6차례 공격…리야드 타워·정유시설·제다항 겨냥\"",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EMzNtRGNWM2RLdUJCVXJVWDZyS192TlBmbFpaOVM5RkNQTXBEX19WNldaMnRFYlV1aHRmemFoZWM3Q3hwOVZMR0UzM1RqNTVrcVU2dkFtc2oyVXBZWVpJMWln?oc=5"
-   },
-   {
-    "date": "2026-12-15",
-    "published": "2026-12-15T06:41:09+00:00",
-    "source": "뉴시스",
-    "title": "다르 글로벌, 트럼프 플라자 제다 본공사 시공사 선정",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04QVM3c0s1bVRfTjFNclFLNEJvYVRwekczdkZ5YndNNUljaC1ONXZDUjFaYTVTTXJVRFJ5alRxMEdwTWR1dkxJX2NKb1ZHci04RGJuOXVLYlR6a09qeXIyNA?oc=5"
    },
    {
     "date": "2026-12-15",
@@ -1384,16 +1375,16 @@
     "source": "KBS",
     "title": "“사우디, 후티 구금시설 맹폭”…“사우디 ‘랜드마크’ 또 피격”",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URTRVMnJzV2JydWhZTWNYREZSQXNFOEYyVGw3ZDZOVG8zMmJneFNFSktJaHl5czlndzRsbGVnOHRwTHcwRXJSZVdyTUpqb3A2ZnFPb3ZCN3I0U1k?oc=5"
-   },
-   {
-    "date": "2026-12-14",
-    "published": "2026-12-14T20:18:00+00:00",
-    "source": "YTN",
-    "title": "이란, 쿠웨이트 미군기지 타격...예멘·사우디 보복 공방 격화",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5za2RDZU1KdGFmN0ZiVzNOaF9HNXctYWx3bW5xd3BLWDViMVoxMUN2M1A1LUFUS1N6RWdWVlcxUmo0MUk0dGFJRUw1UWhYVkZpSVFrVzQ1WXBQLThWNkNDanpUZUZvUGtTZTBOQXNRZHFKSl9jZkE?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T19:28:00+00:00",
+    "source": "AP News",
+    "title": "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
+   },
    {
     "date": "2026-12-16",
     "published": "2026-12-16T09:39:17+00:00",
@@ -1403,17 +1394,17 @@
    },
    {
     "date": "2026-12-16",
-    "published": "2026-12-16T03:08:09+00:00",
+    "published": "2026-12-16T03:49:02+00:00",
     "source": "The National",
-    "title": "Middle East latest: Saudi air defences intercept Houthi missile fired towards Riyadh",
+    "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
    },
    {
     "date": "2026-12-15",
-    "published": "2026-12-15T15:18:32+00:00",
+    "published": "2026-12-15T10:57:13+00:00",
     "source": "Arab News",
-    "title": "Archie Owen caps 2026 Aramco F4 Saudi Arabian Championship with fifth straight victory in Lusail",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzZuNkstOExNVGppdU0tdXRhTHlNRmhtSmR0YkptRjZYVGpoWHlvdUVyUHZjQUxkcUJ6X2JKZTE5LVVRZXRTS045WWVXQjFBaVNhVXFGdzZjX2JDaWx2R3VjMXFja0VxcUtWT2NPcnp2YXIzR2xpM25vYXpKa2UzOFJJSVE5SmpSVGJ0MTZsVXZSaHFweVJZSEJZbjBDLW5VLWUzNl85Y29PNF9ESGgyT0FER3hvNUoweGxWeTBFX0RVbTE5SFNlMTE0VFFVUVFLN0ZwLXF4MA?oc=5"
+    "title": "Coalition says forces intercept 6 drones fired by Houthis toward Saudi Arabia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT0piSjJkeWh6d0Y2c1F0bXU3U2Rhd0tsY0h0NHlHdmNUMV9Nb3liS1IwUzdhSDRZUFhILUdIem9XeVdBZG0yWFZ4Zy1LSjZEajYzVFh6NUFkNzJtMlpQTUVhQ2J2QTlkdW8xaHB0cEwtY2hhMVNPcjVjcnVJTmkzQ2VUdU9RSjBfSHRYVHBzRnVMdmlEQ1pyakRxMmM2dmVPVnNCYjZ4b3dEeWdaR2ZhYWo1VWc3Yzd1My1JWTM0aVk?oc=5"
    },
    {
     "date": "2026-12-15",
@@ -1421,28 +1412,20 @@
     "source": "ABC News",
     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5"
-   },
-   {
-    "date": "2026-12-15",
-    "published": "2026-12-15T00:39:59+00:00",
-    "source": "The National",
-    "title": "Middle East latest: Drone hits oil tanker in Iraqi waters",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-16T12:16:26Z"
+  "last_ok_at": "2026-12-16T21:39:47Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T12:16:27Z",
+  "fetched_at": "2026-12-16T21:39:48Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 62,
-  "baseline": 31,
-  "baseline_n": 7,
+  "count": 54,
+  "baseline": 26.0,
+  "baseline_n": 18,
   "tier": "정상",
   "history": {
-   "2026-09-19T05": 28,
    "2026-09-19T10": 40,
    "2026-09-19T14": 49,
    "2026-09-19T17": 38,
@@ -1777,14 +1760,15 @@
    "2026-12-14T07": 32,
    "2026-12-15T04": 15,
    "2026-12-16T01": 37,
-   "2026-12-16T12": 62
+   "2026-12-16T12": 62,
+   "2026-12-16T21": 54
   },
-  "last_ok_at": "2026-12-16T12:16:27Z"
+  "last_ok_at": "2026-12-16T21:39:48Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-16T12:16:27Z",
-  "last_ok_at": "2026-12-16T12:16:27Z"
+  "fetched_at": "2026-12-16T21:39:48Z",
+  "last_ok_at": "2026-12-16T21:39:48Z"
  }
 }
