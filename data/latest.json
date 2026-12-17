@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:39:23Z",
+ "generated_at": "2026-12-17T02:15:36Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:23Z",
+  "fetched_at": "2026-12-17T02:15:36Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -184,15 +184,29 @@
    }
   ],
   "last7d": 1,
-  "baseline": 4.0,
+  "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-16T21:39:23Z"
+  "last_ok_at": "2026-12-17T02:15:36Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:41Z",
+  "fetched_at": "2026-12-17T02:15:56Z",
   "events": [
+   {
+    "date": "2026-12-17",
+    "time": "02:18",
+    "iso": "2026-12-17T02:18:58+03:00",
+    "city": "지잔",
+    "type": "공습",
+    "weapon": null,
+    "lat": 16.89,
+    "lon": 42.57,
+    "title": "예멘 후티군, 사우디 국내 자잔 지역의 발전소 공습 --사우디 연합군",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNkZMeVdGUlczY29LWTBTdEFyaG96NEtjSlVjU01xNkU4SFVYWVJrMkJwbkNjTXhiVGM2ZjJhaTFMM3pkbHFBNXl4YUstWGdzekZxcVJJMXFtMzZLdEJxQ9IBeEFVX3lxTE5hVWxZemVMTkZZblYzMC1ESVNYeGp6VnY5c25fblVYVDEwWmttZ1lUQ0RGYU4yVEVEN3Q0WWQ3bmxCQm5RZ3p2VXBVdG5VbWp2ZXViZ01Kdm52RTJUemNUdlMxOHhzWE0zY1dkLXdyMTgtV3N2cnRkSA?oc=5",
+    "source": "뉴시스",
+    "outlets": 1
+   },
    {
     "date": "2026-12-16",
     "time": "06:08",
@@ -793,8 +807,10 @@
     "prev_total": 0
    },
    "지잔": {
-    "7d": {},
-    "total7d": 0,
+    "7d": {
+     "공습": 1
+    },
+    "total7d": 1,
     "prev7d": {},
     "prev_total": 0
    },
@@ -820,12 +836,12 @@
   "history_days": 31,
   "history_since": "2026-11-17",
   "today": "2026-12-17",
-  "last_ok_at": "2026-12-16T21:39:41Z"
+  "last_ok_at": "2026-12-17T02:15:56Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:42Z",
+  "fetched_at": "2026-12-17T02:15:57Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1318,29 +1334,43 @@
   ],
   "mentions7d": {
    "제다": 8,
-   "카미스무샤이트": 7,
    "타이프": 7,
+   "카미스무샤이트": 7,
    "리야드": 7,
    "나즈란": 6,
    "지잔": 4,
    "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-16T21:39:42Z"
+  "last_ok_at": "2026-12-17T02:15:57Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:47Z",
+  "fetched_at": "2026-12-17T02:15:58Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-16T21:39:47Z"
+  "last_ok_at": "2026-12-17T02:15:58Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:47Z",
+  "fetched_at": "2026-12-17T02:15:58Z",
   "kr": [
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T23:18:58+00:00",
+    "source": "뉴시스",
+    "title": "예멘 후티군, 사우디 국내 자잔 지역의 발전소 공습 --사우디 연합군",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNkZMeVdGUlczY29LWTBTdEFyaG96NEtjSlVjU01xNkU4SFVYWVJrMkJwbkNjTXhiVGM2ZjJhaTFMM3pkbHFBNXl4YUstWGdzekZxcVJJMXFtMzZLdEJxQ9IBeEFVX3lxTE5hVWxZemVMTkZZblYzMC1ESVNYeGp6VnY5c25fblVYVDEwWmttZ1lUQ0RGYU4yVEVEN3Q0WWQ3bmxCQm5RZ3p2VXBVdG5VbWp2ZXViZ01Kdm52RTJUemNUdlMxOHhzWE0zY1dkLXdyMTgtV3N2cnRkSA?oc=5"
+   },
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T22:00:05+00:00",
+    "source": "연합뉴스",
+    "title": "사우디 e스포츠재단 부대표 \"한국, e스포츠월드컵 생태계 핵심\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5N0Exay1wOVo4bXYxcERBM241a0h4MHc5empLVlptYnhndkZwSFdkYk1lbEJWQmswTjdpNGlEckVyQnVYc3N2UFM1MU04Yncwa3k0aFFqblVyV3PSAWBBVV95cUxPRDd4Q25sZzRGNEhnUnRFeGhUd196TlJvQkhvRm80ZnJvbXFnSjdtSVotbS1IX2VjRkdPTHdpTURJb3B6SVczTEIxZUQ5T0Ntai1JQm9XSHlhUm9qTGhpOFI?oc=5"
+   },
    {
     "date": "2026-12-16",
     "published": "2026-12-16T14:40:21+00:00",
@@ -1350,10 +1380,10 @@
    },
    {
     "date": "2026-12-16",
-    "published": "2026-12-16T13:30:03+00:00",
+    "published": "2026-12-16T13:56:00+00:00",
     "source": "연합뉴스",
-    "title": "이라크 항구·사우디 해상에서 유조선 잇따라 피격",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83aGRBMXFyWVNpTHJieUVUVFBvM0ozaDF2Y0JHcnh4ZkRrekpRRkxsc2VZR3UtX0JrNnhPQ1RvTlh3Y01mWHZSenA0M1loRC1Kd2JQdDE0U2xwVm_SAWBBVV95cUxPc2otM1VEWDRJbS0xRjBvenFkVnotaDhpUmZxbjJiTnI3MkNBWHZQVnBka3JnRWloeW5DT0hWWUhpZm12SGhCVHpKSDRkeDVsYkdxcmh2OGo4NVlxTFkxTlY?oc=5"
+    "title": "이라크·사우디 해상서 유조선 잇단 피격…당국 조사 중",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15TkJnek5idExEYWVxX3lOaVp6aTg4R3RtVE5nUHY0SFhOSnJzMG0xYXN2LVZGdEljZVE2RGJkekdMVkhtV0ZRMHdsWmZnUmRoRTE2SkJaTVM5eDMyRWVid1Jtc3d4WXM?oc=5"
    },
    {
     "date": "2026-12-15",
@@ -1361,44 +1391,9 @@
     "source": "뉴스1",
     "title": "후티 \"사우디 6차례 공격…리야드 타워·정유시설·제다항 겨냥\"",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EMzNtRGNWM2RLdUJCVXJVWDZyS192TlBmbFpaOVM5RkNQTXBEX19WNldaMnRFYlV1aHRmemFoZWM3Q3hwOVZMR0UzM1RqNTVrcVU2dkFtc2oyVXBZWVpJMWln?oc=5"
-   },
-   {
-    "date": "2026-12-15",
-    "published": "2026-12-15T03:32:37+00:00",
-    "source": "연합뉴스",
-    "title": "사우디 수도 초고층 건물서 폭발음·연기",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UR0Z4RjQ3dklsV2czWkVyb3pNZGhnb3IycXFYdldyRElkSUxKT1NRYk1zNlBFM3FLMHRXWTA3c01hRm1Mc3cxSVNGMXp2Zk13OUNiaEZkclkwSDDSAWBBVV95cUxNeGN5V01GY3BuZEFxbmF0SnBvck9KaHVtbFRLTUlUa0pidnVIRlZsbVRLOTd0NnVNdFg2eERENlN0ZkRWa3NuemhYb1pILThyWFh5N2gxNGRJbFVGdk0zaEI?oc=5"
-   },
-   {
-    "date": "2026-12-14",
-    "published": "2026-12-14T21:38:00+00:00",
-    "source": "KBS",
-    "title": "“사우디, 후티 구금시설 맹폭”…“사우디 ‘랜드마크’ 또 피격”",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URTRVMnJzV2JydWhZTWNYREZSQXNFOEYyVGw3ZDZOVG8zMmJneFNFSktJaHl5czlndzRsbGVnOHRwTHcwRXJSZVdyTUpqb3A2ZnFPb3ZCN3I0U1k?oc=5"
    }
   ],
   "en": [
-   {
-    "date": "2026-12-16",
-    "published": "2026-12-16T19:28:00+00:00",
-    "source": "AP News",
-    "title": "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
-   },
-   {
-    "date": "2026-12-16",
-    "published": "2026-12-16T09:39:17+00:00",
-    "source": "Arab News",
-    "title": "Fitch affirms Saudi Aramco at ‘A+’ with stable outlook",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0pfY18tOVdPNVNvNkw2WHljX0taREc4RW5hTXdrNUtJMmIza1AtZnBrY3RhOTFkWURaNDgzUHJ3M0xIalBWYXdCbElWbVJDZVFBOXROVTZidXV1cDJVNFRHUXlSbzFxTDNMU0VKTUFhWWoxeW4tZHExSXk0R0dLaU9Sd2tVRThjSEltQ0xvRWloZk5vZ3ZEWg?oc=5"
-   },
-   {
-    "date": "2026-12-16",
-    "published": "2026-12-16T03:49:02+00:00",
-    "source": "The National",
-    "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
-   },
    {
     "date": "2026-12-15",
     "published": "2026-12-15T10:57:13+00:00",
@@ -1412,21 +1407,41 @@
     "source": "ABC News",
     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXVFM3ptLVQtTGI2bmVQLWFwY1NXZF9xVmJPVllWVGxMQXRPYV9vY09DSmxtMnZNU282R2dOQzJxdUlaUV9Ka2dTT3VSWDBjQS1NV3lCczl4X3YtQXB6aFl2X1J0R2daUGhyRmZ6V01uRW5WRnFrMU9JWEJsWWU2elVlWHhEX3pmcnJFbHBPWkc0d3pGWDZBUFNhUlU2TF9yR0c0d2txeTZHZGljSnl2SE02cULSAboBQVVfeXFMUHJZaXZjbHZPX1FFVHE3eUkxV0hHb3FUTlRIMjJJQUFkTDdIbU1saXk4bE5LVkdfVjFxSEl6b2tpMEZRNTlYX0xqRXlHaEZRenJNYTd4SVJiWUotV2tkWV9XWnA2b1RkWV9IOU0wRHZuU2o2TTRnNHlfN3V1WS15anktTXUwZTQyM2xqdFQ1TlZXR3BVNUczbm9XTDVWMU1uLVp6bGRYN1E2VWszTWtSZjNraGlwaFZJdWZB?oc=5"
+   },
+   {
+    "date": "2026-12-15",
+    "published": "2026-12-15T00:39:59+00:00",
+    "source": "The National",
+    "title": "Middle East latest: Drone hits oil tanker in Iraqi waters",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5"
+   },
+   {
+    "date": "2026-12-14",
+    "published": "2026-12-14T15:06:52+00:00",
+    "source": "Reuters",
+    "title": "Saudi Arabia cuts oil production sharply in November",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5"
+   },
+   {
+    "date": "2026-12-14",
+    "published": "2026-12-14T14:09:29+00:00",
+    "source": "Bloomberg",
+    "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-16T21:39:47Z"
+  "last_ok_at": "2026-12-17T02:15:58Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-16T21:39:48Z",
+  "fetched_at": "2026-12-17T02:15:59Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 54,
-  "baseline": 26.0,
-  "baseline_n": 18,
+  "count": 39,
+  "baseline": 32,
+  "baseline_n": 7,
   "tier": "정상",
   "history": {
-   "2026-09-19T10": 40,
    "2026-09-19T14": 49,
    "2026-09-19T17": 38,
    "2026-09-19T20": 37,
@@ -1761,14 +1776,15 @@
    "2026-12-15T04": 15,
    "2026-12-16T01": 37,
    "2026-12-16T12": 62,
-   "2026-12-16T21": 54
+   "2026-12-16T21": 54,
+   "2026-12-17T02": 39
   },
-  "last_ok_at": "2026-12-16T21:39:48Z"
+  "last_ok_at": "2026-12-17T02:15:59Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-16T21:39:48Z",
-  "last_ok_at": "2026-12-16T21:39:48Z"
+  "fetched_at": "2026-12-17T02:15:59Z",
+  "last_ok_at": "2026-12-17T02:15:59Z"
  }
 }
