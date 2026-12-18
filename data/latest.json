@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:41:09Z",
+ "generated_at": "2026-12-18T23:35:12Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:09Z",
+  "fetched_at": "2026-12-18T23:35:12Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 3,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-18T19:41:09Z"
+  "last_ok_at": "2026-12-18T23:35:12Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:29Z",
+  "fetched_at": "2026-12-18T23:35:28Z",
   "events": [
    {
     "date": "2026-12-18",
@@ -710,34 +710,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nd3paU3hNQ0xYdDFRQXBRazZaQnFnWmVVMno2UllOZnloTVc4Q0Q2blY2Zk9UTFluN2xuRXR1cG1hUHJDbzJ3TGdaRk10cGN0aTNqeVpHckdIX25RSFBlUFB3?oc=5",
     "source": "뉴스1",
     "outlets": 2
-   },
-   {
-    "date": "2026-11-18",
-    "time": "02:08",
-    "iso": "2026-11-18T02:08:40+03:00",
-    "city": "송유관",
-    "type": "피격",
-    "weapon": null,
-    "lat": null,
-    "lon": null,
-    "title": "후티 \"사우디 송유관 타격\"…예멘 내전 격화속 민간인 피해 속출",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4MUN6RGFFWWFkaEprdlg4VG5FWTdwQ0VfcWE5WmNhVnRoV3FLYm5XT3FPS0xlb1RuLVJTU0I1SVhNNHB1X3N0WmE4RXRiRXhOZDZBd2gtcS1Rb1NwS3hUMdIBYEFVX3lxTFA4MUN6RGFFWWFkaEprdlg4VG5FWTdwQ0VfcWE5WmNhVnRoV3FLYm5XT3FPS0xlb1RuLVJTU0I1SVhNNHB1X3N0WmE4RXRiRXhOZDZBd2gtcS1Rb1NwS3hUMQ?oc=5",
-    "source": "연합뉴스",
-    "outlets": 2
-   },
-   {
-    "date": "2026-11-18",
-    "time": "00:41",
-    "iso": "2026-11-18T00:41:14+03:00",
-    "city": "송유관",
-    "type": "공습",
-    "weapon": null,
-    "lat": null,
-    "lon": null,
-    "title": "후티군 \"사우디 최대 송유관에 공습 시작\".. 사우디 폭격에 보복",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ma3NPS3Z4cmkzaFVnRF92OHp3TXNTSjZZd3F3QkpnM2xxSjlwdkU1ZlItR0lxekNaazZ0aU1EVHBMekNlbld2SndTcy1NWkwtTVg0VGM1aFhiSFlkSE8xN9IBeEFVX3lxTE9CTG8xRG5RRGwtN1lFbXBGNWJkR01IQklpTnFmWWlhQUNEb2FEMlNPVjJfZlNNR2phYlZIM1UwUFZ0REpjcFl0UERya2hVbDg3SW5CdHZabUNsRFVpUkt2dlF2NkRKUkRySXVtbHZiODU0SndibmJOUg?oc=5",
-    "source": "뉴시스",
-    "outlets": 2
    }
   ],
   "tempo": {
@@ -749,14 +721,14 @@
    },
    "제다": {
     "7d": {
-     "피격": 3,
+     "피격": 2,
      "요격": 1
     },
-    "total7d": 4,
+    "total7d": 3,
     "prev7d": {
-     "피격": 1
+     "피격": 2
     },
-    "prev_total": 1
+    "prev_total": 2
    },
    "메디나": {
     "7d": {},
@@ -795,10 +767,10 @@
     },
     "total7d": 3,
     "prev7d": {
-     "피격": 6,
+     "피격": 5,
      "공습": 3
     },
-    "prev_total": 9
+    "prev_total": 8
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -877,14 +849,14 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-18",
-  "today": "2026-12-18",
-  "last_ok_at": "2026-12-18T19:41:29Z"
+  "history_since": "2026-11-19",
+  "today": "2026-12-19",
+  "last_ok_at": "2026-12-18T23:35:28Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:30Z",
+  "fetched_at": "2026-12-18T23:35:29Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1353,19 +1325,6 @@
     "text_ar": "ترقبوا الرابعة عصرا مشاهد نوعية لطرد التحشيدات التابعة للعدو السعودي بقيادة الضابط السعودي فارس الشمري وتدمير آلياتهم ومدرعاتهم شرقي الجوف",
     "text_ko": null,
     "url": "https://t.me/army21ye/4212"
-   },
-   {
-    "time": "2026-12-04 21:09",
-    "iso": "2026-12-04T21:09:44+03:00",
-    "places": [
-     "타이프",
-     "지잔",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 52 غارة جوية وصاروخا استهدف بها الأعيان المدنية في محافظات صعدة وتعز ولحج والجوف وحجة ومأرب والحديدة والبيضاء وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 6650 غارة جوية وصاروخا. http://t…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 사다, 타이즈, 라흐즈, 자우프, 하자, 마리브, 호데이다, 바이다 주에 있는 민간 시설을 겨냥한 52회의 공습과 미사일 공격을 감행했으며, 나즈란과 지잔에서는 미사일 공격이 이루어져 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 6,650회의 공습과 미사일 공격에 이릅니다. http://t…",
-    "url": "https://t.me/army21ye/4211"
    }
   ],
   "mentions7d": {
@@ -1378,34 +1337,27 @@
    "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-18T19:41:30Z"
+  "last_ok_at": "2026-12-18T23:35:29Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:35Z",
+  "fetched_at": "2026-12-18T23:35:30Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-18T19:41:35Z"
+  "last_ok_at": "2026-12-18T23:35:30Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:35Z",
+  "fetched_at": "2026-12-18T23:35:30Z",
   "kr": [
    {
     "date": "2026-12-18",
-    "published": "2026-12-18T17:41:00+00:00",
-    "source": "KBS",
-    "title": "독일·사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYRlVLS2tDU1B5M0xrYzJ1d2dlZU9ROHNDZGtaLVYzZHBPeXVMbEIwUkRpV0pnR0Y0ZDJIMXJWSUlFYV8ydVlpWWZTR1VaYTVNUEpVelB0ZEZaQ0U?oc=5"
-   },
-   {
-    "date": "2026-12-18",
-    "published": "2026-12-18T17:37:14+00:00",
-    "source": "연합뉴스",
+    "published": "2026-12-18T19:33:20+00:00",
+    "source": "SBS",
     "title": "독일·사우디 등 8개국 \"호르무즈 상선 공격 중단하라\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ydHN3WGNsT1Rzck9Eb2xHMFVzUWZVQ0E1NVJSM0xhcGE1czZuRXRKclhjZlpHVE4yMkRwbmNqTzhpbFRIZ3NqbXFKMUxuNjNoNkp6dzQteFlLS3fSAWBBVV95cUxNWTVkS3d2aTNVSUVjZDFYRHhCaHN6UlBMb04zWTEyWENERW0zS0pDV01qeXBNOWNhTE9QRjZfU2VjRDZ4ejE2WEpWUTJkRDEzVnNuNFMzbExkZWFwbGVKM28?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTmp2Rm5GLW4zS3d0RWtTTUFHS28tSlBjaEJzLWlncE5mQ2dKX2RjTnNGa3lKVUtCcVBOaHVpNEJDV1hYbUVTQ2V0dkpyck5DbEZKZ2drUkd2S3poNklzUHB2NDJkUEFRWHc?oc=5"
    },
    {
     "date": "2026-12-18",
@@ -1427,12 +1379,19 @@
     "source": "연합뉴스",
     "title": "\"中, 후티에 홍해 안전 보장받고 무기부품 유입 묵인\"",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZNzd3bkNwU1hBcU9HM3g4VDA1Z1JUcm50WUJ4bjBnZkx2a2p2dnFMTVRfWUdPemdBeC0xaFhGM3puQkx6anY5aC0xMG1tVzVHQjJWenItMngyclXSAWBBVV95cUxNRk0yMGp4akp5XzhIaXgzdmIyd0FBaDJONTFvRFY1Mmc0ZHlEeE1LRmtHdFBicDlTdnNGQlNPbngycVVhMHZDQVBSSkllN2JhWHg5QTNNcFFXZGIzejhXVnE?oc=5"
+   },
+   {
+    "date": "2026-12-16",
+    "published": "2026-12-16T23:18:58+00:00",
+    "source": "뉴시스",
+    "title": "예멘 후티군, 사우디 국내 자잔 지역의 발전소 공습 --사우디 연합군",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNkZMeVdGUlczY29LWTBTdEFyaG96NEtjSlVjU01xNkU4SFVYWVJrMkJwbkNjTXhiVGM2ZjJhaTFMM3pkbHFBNXl4YUstWGdzekZxcVJJMXFtMzZLdEJxQ9IBeEFVX3lxTE5hVWxZemVMTkZZblYzMC1ESVNYeGp6VnY5c25fblVYVDEwWmttZ1lUQ0RGYU4yVEVEN3Q0WWQ3bmxCQm5RZ3p2VXBVdG5VbWp2ZXViZ01Kdm52RTJUemNUdlMxOHhzWE0zY1dkLXdyMTgtV3N2cnRkSA?oc=5"
    }
   ],
   "en": [
    {
     "date": "2026-12-18",
-    "published": "2026-12-18T16:46:00+00:00",
+    "published": "2026-12-18T19:24:00+00:00",
     "source": "AP News",
     "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5"
@@ -1443,13 +1402,6 @@
     "source": "Bloomberg",
     "title": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5"
-   },
-   {
-    "date": "2026-12-18",
-    "published": "2026-12-18T07:51:47+00:00",
-    "source": "Reuters",
-    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
    },
    {
     "date": "2026-12-17",
@@ -1464,21 +1416,27 @@
     "source": "Al Jazeera",
     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ?oc=5"
+   },
+   {
+    "date": "2026-12-17",
+    "published": "2026-12-17T10:25:00+00:00",
+    "source": "Reuters",
+    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-18T19:41:35Z"
+  "last_ok_at": "2026-12-18T23:35:30Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T19:41:36Z",
+  "fetched_at": "2026-12-18T23:35:31Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 39,
-  "baseline": 26,
-  "baseline_n": 13,
+  "count": 34,
+  "baseline": 28,
+  "baseline_n": 21,
   "tier": "정상",
   "history": {
-   "2026-09-20T15": 32,
    "2026-09-20T18": 31,
    "2026-09-20T21": 32,
    "2026-09-21T00": 45,
@@ -1813,14 +1771,15 @@
    "2026-12-18T01": 39,
    "2026-12-18T08": 24,
    "2026-12-18T14": 31,
-   "2026-12-18T19": 39
+   "2026-12-18T19": 39,
+   "2026-12-18T23": 34
   },
-  "last_ok_at": "2026-12-18T19:41:36Z"
+  "last_ok_at": "2026-12-18T23:35:31Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-18T19:41:36Z",
-  "last_ok_at": "2026-12-18T19:41:36Z"
+  "fetched_at": "2026-12-18T23:35:31Z",
+  "last_ok_at": "2026-12-18T23:35:31Z"
  }
 }
