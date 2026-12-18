@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:02:31Z",
+ "generated_at": "2026-12-18T14:55:50Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:31Z",
+  "fetched_at": "2026-12-18T14:55:50Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,13 +186,27 @@
   "last7d": 3,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-18T08:02:31Z"
+  "last_ok_at": "2026-12-18T14:55:50Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:46Z",
+  "fetched_at": "2026-12-18T14:56:06Z",
   "events": [
+   {
+    "date": "2026-12-18",
+    "time": "11:48",
+    "iso": "2026-12-18T11:48:14+03:00",
+    "city": "지잔",
+    "type": "피격",
+    "weapon": null,
+    "lat": 16.89,
+    "lon": 42.57,
+    "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+    "source": "The National",
+    "outlets": 1
+   },
    {
     "date": "2026-12-17",
     "time": "11:05",
@@ -822,10 +836,10 @@
    },
    "지잔": {
     "7d": {
-     "피격": 2,
+     "피격": 3,
      "공습": 1
     },
-    "total7d": 3,
+    "total7d": 4,
     "prev7d": {},
     "prev_total": 0
    },
@@ -851,14 +865,36 @@
   "history_days": 31,
   "history_since": "2026-11-18",
   "today": "2026-12-18",
-  "last_ok_at": "2026-12-18T08:02:46Z"
+  "last_ok_at": "2026-12-18T14:56:06Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:47Z",
+  "fetched_at": "2026-12-18T14:56:08Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-18 17:30",
+    "iso": "2026-12-18T17:30:13+03:00",
+    "places": [
+     "리야드",
+     "지잔"
+    ],
+    "text_ar": "In response to the brutal Saudi aggression against our country and its heinous crimes against our people, and its targeting of civilian infrastructure in the capital, Sana'a, and the liberated provinces, which resulted in dozens of martyrs and wounded civilians, including women and children: The Yemeni Armed Forces, with Allah Almighty's help, carried out five qualitative military operations: The …",
+    "text_ko": "우리나라에 대한 사우디아라비아의 잔혹한 침략과 우리 국민에 대한 끔찍한 범죄, 수도 사나와 해방된 주들의 민간 인프라를 표적으로 삼아 여성과 어린이를 포함한 수십 명의 순교자와 민간인 부상자를 낸 것에 대한 대응으로: 예멘군은 전능하신 알라의 도움으로 5건의 질적 군사 작전을 수행했습니다.",
+    "url": "https://t.me/army21ye/4268"
+   },
+   {
+    "time": "2026-12-18 17:30",
+    "iso": "2026-12-18T17:30:13+03:00",
+    "places": [
+     "리야드",
+     "지잔"
+    ],
+    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت مصفاة الرياض وأبراج التقطير ومحطة الكهرباء التاسعة في عاصمة العدو السعودي الرياض ومحطة الكهرباء في جيزان ومعمل غاز الحوية في المنطقة الشرقية، وتحشيدات العدو السعودي في محافظة تعز وشرقي محافظة الجوف. http://t.me/army21ye",
+    "text_ko": "예멘군이 사우디아라비아 적국의 수도 리야드에 위치한 리야드 정유소, 증류탑, 제9발전소, 지잔의 발전소, 동부 지역의 하위야 가스 공장, 타이즈 주와 자우프 주 동부에 집결한 사우디아라비아 적군을 겨냥한 5차례의 특수 군사 작전을 실시한 것에 대한 성명. http://t.me/army21ye",
+    "url": "https://t.me/army21ye/4269"
+   },
    {
     "time": "2026-12-17 22:29",
     "iso": "2026-12-17T22:29:53+03:00",
@@ -1297,30 +1333,37 @@
    }
   ],
   "mentions7d": {
-   "제다": 8,
+   "리야드": 8,
    "타이프": 7,
    "카미스무샤이트": 7,
-   "리야드": 7,
+   "제다": 7,
    "나즈란": 6,
+   "지잔": 5,
    "주베일": 3,
-   "지잔": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-18T08:02:47Z"
+  "last_ok_at": "2026-12-18T14:56:08Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:48Z",
+  "fetched_at": "2026-12-18T14:56:14Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-18T08:02:48Z"
+  "last_ok_at": "2026-12-18T14:56:14Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:48Z",
+  "fetched_at": "2026-12-18T14:56:14Z",
   "kr": [
+   {
+    "date": "2026-12-18",
+    "published": "2026-12-18T10:21:52+00:00",
+    "source": "뉴스1",
+    "title": "\"中, 홍해 안전보장 받는 대가로 후티의 무기부품 반입 묵인\"",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhd2VTczdpc2dZYkE0a1A5ZVJ2aHhXcHE4NTFDZlJ3VjY4bXlpQmFBZnNNaXVGenVnVk9DNzJNNEYwVGQzZU5Gcjg0RTVMeDZoSGxidXZIdUJLUHpSTWZ3TjFn?oc=5"
+   },
    {
     "date": "2026-12-18",
     "published": "2026-12-18T07:48:54+00:00",
@@ -1337,40 +1380,47 @@
    },
    {
     "date": "2026-12-16",
-    "published": "2026-12-16T22:00:05+00:00",
-    "source": "연합뉴스",
-    "title": "사우디 e스포츠재단 부대표 \"한국, e스포츠월드컵 생태계 핵심\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5N0Exay1wOVo4bXYxcERBM241a0h4MHc5empLVlptYnhndkZwSFdkYk1lbEJWQmswTjdpNGlEckVyQnVYc3N2UFM1MU04Yncwa3k0aFFqblVyV3PSAWBBVV95cUxPRDd4Q25sZzRGNEhnUnRFeGhUd196TlJvQkhvRm80ZnJvbXFnSjdtSVotbS1IX2VjRkdPTHdpTURJb3B6SVczTEIxZUQ5T0Ntai1JQm9XSHlhUm9qTGhpOFI?oc=5"
-   },
-   {
-    "date": "2026-12-16",
     "published": "2026-12-16T14:40:21+00:00",
     "source": "뉴스1",
     "title": "이라크·사우디 해역서 유조선 연쇄 피격",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iYWNkYjZyT1pTeTViZW5EZWpuUzNNb1FleHJCbEJidE9CcmtaemZSV1pvTy1xRUI1VWpSZDZwOFR6NkIxVzlZQjF0MEdCYzhYRzJUU3o5UVk5cnJCMnRHaTd3?oc=5"
    },
    {
-    "date": "2026-12-15",
-    "published": "2026-12-15T18:23:46+00:00",
-    "source": "뉴스1",
-    "title": "후티 \"사우디 6차례 공격…리야드 타워·정유시설·제다항 겨냥\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EMzNtRGNWM2RLdUJCVXJVWDZyS192TlBmbFpaOVM5RkNQTXBEX19WNldaMnRFYlV1aHRmemFoZWM3Q3hwOVZMR0UzM1RqNTVrcVU2dkFtc2oyVXBZWVpJMWln?oc=5"
+    "date": "2026-12-16",
+    "published": "2026-12-16T13:56:00+00:00",
+    "source": "연합뉴스",
+    "title": "이라크·사우디 해상서 유조선 잇단 피격…당국 조사 중",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15TkJnek5idExEYWVxX3lOaVp6aTg4R3RtVE5nUHY0SFhOSnJzMG0xYXN2LVZGdEljZVE2RGJkekdMVkhtV0ZRMHdsWmZnUmRoRTE2SkJaTVM5eDMyRWVid1Jtc3d4WXM?oc=5"
    }
   ],
   "en": [
    {
     "date": "2026-12-18",
-    "published": "2026-12-18T07:51:47+00:00",
+    "published": "2026-12-18T10:31:35+00:00",
+    "source": "Bloomberg",
+    "title": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5"
+   },
+   {
+    "date": "2026-12-18",
+    "published": "2026-12-18T08:48:14+00:00",
+    "source": "The National",
+    "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+   },
+   {
+    "date": "2026-12-18",
+    "published": "2026-12-18T08:02:10+00:00",
     "source": "Reuters",
-    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
+    "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
    },
    {
     "date": "2026-12-17",
-    "published": "2026-12-17T13:11:59+00:00",
-    "source": "Reuters",
-    "title": "Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5"
+    "published": "2026-12-17T16:53:51+00:00",
+    "source": "Arab News",
+    "title": "Houthi drones, missiles launched toward Saudi Arabia intercepted, coalition says",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjdOdzFHdWxEQjhLby1Qd2gycnFDRzFxUWlEUnhrQ2xXc01wWUF0VEZubDRNYW5kLWZVLWhjTS0zVk94c1JXd3gzb2dPZXBGRTczU2FpbEhwMzVENS1MQ3lLb0NMajVfMWZCZndNRl9PN0g2WjBjUDU0MU5JbzcyeFlzQlRxZk1Vd0k3WFBQZHkzVENQUU1WZTFOYzJySXNYamY5T3BhTkZwWXM4anR3Z3ozY3N2WDZiandMX2NRZ25qZw?oc=5"
    },
    {
     "date": "2026-12-17",
@@ -1378,35 +1428,20 @@
     "source": "Al Jazeera",
     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ?oc=5"
-   },
-   {
-    "date": "2026-12-17",
-    "published": "2026-12-17T05:48:11+00:00",
-    "source": "Al Jazeera",
-    "title": "Why are the Houthis targeting Yemen’s coastguard?",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5"
-   },
-   {
-    "date": "2026-12-16",
-    "published": "2026-12-16T20:51:00+00:00",
-    "source": "AP News",
-    "title": "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-18T08:02:48Z"
+  "last_ok_at": "2026-12-18T14:56:14Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-18T08:02:49Z",
+  "fetched_at": "2026-12-18T14:56:15Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 24,
-  "baseline": 30.0,
-  "baseline_n": 12,
+  "count": 31,
+  "baseline": 15,
+  "baseline_n": 9,
   "tier": "정상",
   "history": {
-   "2026-09-20T06": 32,
    "2026-09-20T11": 32,
    "2026-09-20T15": 32,
    "2026-09-20T18": 31,
@@ -1741,14 +1776,15 @@
    "2026-12-17T16": 38,
    "2026-12-17T21": 41,
    "2026-12-18T01": 39,
-   "2026-12-18T08": 24
+   "2026-12-18T08": 24,
+   "2026-12-18T14": 31
   },
-  "last_ok_at": "2026-12-18T08:02:49Z"
+  "last_ok_at": "2026-12-18T14:56:15Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-18T08:02:50Z",
-  "last_ok_at": "2026-12-18T08:02:50Z"
+  "fetched_at": "2026-12-18T14:56:15Z",
+  "last_ok_at": "2026-12-18T14:56:15Z"
  }
 }
