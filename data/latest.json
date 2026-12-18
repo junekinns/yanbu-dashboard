@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:07:23Z",
+ "generated_at": "2026-12-18T01:25:07Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:23Z",
+  "fetched_at": "2026-12-18T01:25:07Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 3,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-17T21:07:23Z"
+  "last_ok_at": "2026-12-18T01:25:07Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:42Z",
+  "fetched_at": "2026-12-18T01:25:22Z",
   "events": [
    {
     "date": "2026-12-17",
@@ -851,12 +851,12 @@
   "history_days": 31,
   "history_since": "2026-11-18",
   "today": "2026-12-18",
-  "last_ok_at": "2026-12-17T21:07:42Z"
+  "last_ok_at": "2026-12-18T01:25:22Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:43Z",
+  "fetched_at": "2026-12-18T01:25:24Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1302,24 +1302,24 @@
    "타이프": 7,
    "리야드": 7,
    "나즈란": 6,
-   "주베일": 3,
    "지잔": 3,
+   "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-17T21:07:43Z"
+  "last_ok_at": "2026-12-18T01:25:24Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:46Z",
+  "fetched_at": "2026-12-18T01:25:24Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-17T21:07:46Z"
+  "last_ok_at": "2026-12-18T01:25:24Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:46Z",
+  "fetched_at": "2026-12-18T01:25:25Z",
   "kr": [
    {
     "date": "2026-12-16",
@@ -1367,10 +1367,10 @@
    },
    {
     "date": "2026-12-17",
-    "published": "2026-12-17T14:56:37+00:00",
+    "published": "2026-12-17T13:11:59+00:00",
     "source": "Reuters",
-    "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
+    "title": "Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5"
    },
    {
     "date": "2026-12-17",
@@ -1394,19 +1394,18 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-17T21:07:46Z"
+  "last_ok_at": "2026-12-18T01:25:25Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-17T21:07:47Z",
+  "fetched_at": "2026-12-18T01:25:26Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 41,
-  "baseline": 26,
-  "baseline_n": 19,
+  "count": 39,
+  "baseline": 29.0,
+  "baseline_n": 24,
   "tier": "정상",
   "history": {
-   "2026-09-19T22": 37,
    "2026-09-20T01": 31,
    "2026-09-20T06": 32,
    "2026-09-20T11": 32,
@@ -1741,14 +1740,15 @@
    "2026-12-17T02": 39,
    "2026-12-17T09": 43,
    "2026-12-17T16": 38,
-   "2026-12-17T21": 41
+   "2026-12-17T21": 41,
+   "2026-12-18T01": 39
   },
-  "last_ok_at": "2026-12-17T21:07:47Z"
+  "last_ok_at": "2026-12-18T01:25:26Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-17T21:07:48Z",
-  "last_ok_at": "2026-12-17T21:07:48Z"
+  "fetched_at": "2026-12-18T01:25:26Z",
+  "last_ok_at": "2026-12-18T01:25:26Z"
  }
 }
