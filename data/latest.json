@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:39:19Z",
+ "generated_at": "2026-12-19T15:49:32Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-19T15:49:32Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,16 +186,12 @@
   "last7d": 3,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-19T04:56:32Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fcb9ff05e20>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-19T10:39:19Z",
-  "stale": true
+  "last_ok_at": "2026-12-19T15:49:32Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T10:40:20Z",
+  "fetched_at": "2026-12-19T15:49:52Z",
   "events": [
    {
     "date": "2026-12-18",
@@ -852,14 +851,34 @@
   "history_days": 31,
   "history_since": "2026-11-19",
   "today": "2026-12-19",
-  "last_ok_at": "2026-12-19T10:40:20Z"
+  "last_ok_at": "2026-12-19T15:49:52Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T10:40:21Z",
+  "fetched_at": "2026-12-19T15:49:53Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-19 16:55",
+    "iso": "2026-12-19T16:55:24+03:00",
+    "places": [
+     "지잔"
+    ],
+    "text_ar": "نفذت قواتنا المسلحة بعون الله ثلاث عمليات عسكرية في منطقة جيزان استهدفت من خلالها معسكر العقبة ومعسكر اللواء 11 سعود ومحطة المضايا الكهربائية للمرة الثانية وكانت الإصابات دقيقة بفضل الله وخلفت عشرات القتلى والجرحى من جنود وضباط العدو السعودي وأضراراً كبيرة في محطة الكهرباء والمعسكرات المستهدفة. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4275"
+   },
+   {
+    "time": "2026-12-19 15:38",
+    "iso": "2026-12-19T15:38:09+03:00",
+    "places": [
+     "지잔"
+    ],
+    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من استهداف محطات كهرباء صبيا والمضيا والعسيلة بمنطقة جيزان وكانت الإصابات دقيقة ومباشرة وخلفت أضراراً كبيرة فيها وتسببت بانقطاع الكهرباء عن مناطق واسعة في جيزان. يأتي هذا الاستهداف رداً على استهداف العدو السعودي محطات الكهرباء في عدد من المحافظات اليمنية. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4274"
+   },
    {
     "time": "2026-12-18 21:14",
     "iso": "2026-12-18T21:14:25+03:00",
@@ -1329,29 +1348,29 @@
    }
   ],
   "mentions7d": {
+   "지잔": 8,
    "리야드": 8,
    "제다": 8,
    "카미스무샤이트": 7,
    "타이프": 7,
-   "지잔": 6,
-   "나즈란": 6,
+   "나즈란": 5,
    "주베일": 3,
    "송유관": 1
   },
-  "last_ok_at": "2026-12-19T10:40:21Z"
+  "last_ok_at": "2026-12-19T15:49:53Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T10:40:21Z",
+  "fetched_at": "2026-12-19T15:49:55Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-19T10:40:21Z"
+  "last_ok_at": "2026-12-19T15:49:55Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T10:40:22Z",
+  "fetched_at": "2026-12-19T15:49:55Z",
   "kr": [
    {
     "date": "2026-12-18",
@@ -1391,6 +1410,13 @@
   ],
   "en": [
    {
+    "date": "2026-12-19",
+    "published": "2026-12-19T14:17:35+00:00",
+    "source": "Reuters",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5"
+   },
+   {
     "date": "2026-12-18",
     "published": "2026-12-18T19:24:00+00:00",
     "source": "AP News",
@@ -1417,28 +1443,20 @@
     "source": "Al Jazeera",
     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1l5dTIxakZQWmtGTlE2YzlrMHhxaHZDd3M3RXl4RGpLRnVGWmFjdlFoRmdXdXAxSEh4SHp6UXZ3YVk0UWNWYnB5LXJ0blYxUDFURXFYVmZvM2YwQkNUd0xCTzJXcWxPOEIwZW80d0VhaVpqTm05cjltUEJWR3JMUV93aGdOU3FFQkI5RzM4S1BmTHFUVW1nQ0FlMDRUbFdlR0ZvSGZ6ZHBEazVjWUYxcdIBtgFBVV95cUxOdmpzWmVkSy0yRGVzcHc1akRRUkxmR0lBdElQTTluelRoUVJEbEpNTTZqNnR4aUpuVHlGZkxkM2l5QWF5SmMzUkg3eUs5NlhtdWtoZEM3bS1STUt5bWM3ZGc0czhqcVdkbGRkTDh3aFlfQzZqbGVuUHBQTHJTaDd2SWNqUUJNeXUwaUlnNUtydUxOT0pTTDVrN0JUd2FsRzd4VTQwTGVtaG1lWVBPdWRLWDJGV2FqQQ?oc=5"
-   },
-   {
-    "date": "2026-12-17",
-    "published": "2026-12-17T10:25:00+00:00",
-    "source": "Reuters",
-    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-19T10:40:22Z"
+  "last_ok_at": "2026-12-19T15:49:55Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T10:40:23Z",
+  "fetched_at": "2026-12-19T15:49:56Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 43,
-  "baseline": 31,
-  "baseline_n": 11,
+  "count": 33,
+  "baseline": 31.0,
+  "baseline_n": 12,
   "tier": "정상",
   "history": {
-   "2026-09-21T00": 45,
    "2026-09-21T06": 25,
    "2026-09-21T13": 33,
    "2026-09-21T19": 37,
@@ -1773,14 +1791,15 @@
    "2026-12-18T19": 39,
    "2026-12-18T23": 34,
    "2026-12-19T04": 20,
-   "2026-12-19T10": 43
+   "2026-12-19T10": 43,
+   "2026-12-19T15": 33
   },
-  "last_ok_at": "2026-12-19T10:40:23Z"
+  "last_ok_at": "2026-12-19T15:49:56Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-19T10:40:23Z",
-  "last_ok_at": "2026-12-19T10:40:23Z"
+  "fetched_at": "2026-12-19T15:49:56Z",
+  "last_ok_at": "2026-12-19T15:49:56Z"
  }
 }
