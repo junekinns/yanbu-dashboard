@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:56:37Z",
+ "generated_at": "2026-12-20T01:49:10Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:37Z",
+  "fetched_at": "2026-12-20T01:49:10Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -184,14 +184,14 @@
    }
   ],
   "last7d": 3,
-  "baseline": 3.5,
+  "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-19T22:56:37Z"
+  "last_ok_at": "2026-12-20T01:49:10Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:57Z",
+  "fetched_at": "2026-12-20T01:49:28Z",
   "events": [
    {
     "date": "2026-12-18",
@@ -837,12 +837,12 @@
   "history_days": 30,
   "history_since": "2026-11-21",
   "today": "2026-12-20",
-  "last_ok_at": "2026-12-19T22:56:57Z"
+  "last_ok_at": "2026-12-20T01:49:28Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:58Z",
+  "fetched_at": "2026-12-20T01:49:29Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1322,26 +1322,26 @@
   "mentions7d": {
    "지잔": 10,
    "제다": 7,
-   "타이프": 7,
    "카미스무샤이트": 7,
+   "타이프": 7,
    "리야드": 7,
    "나즈란": 5,
    "주베일": 4
   },
-  "last_ok_at": "2026-12-19T22:56:58Z"
+  "last_ok_at": "2026-12-20T01:49:29Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:58Z",
+  "fetched_at": "2026-12-20T01:49:29Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-19T22:56:58Z"
+  "last_ok_at": "2026-12-20T01:49:29Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:58Z",
+  "fetched_at": "2026-12-20T01:49:29Z",
   "kr": [
    {
     "date": "2026-12-19",
@@ -1382,7 +1382,7 @@
   "en": [
    {
     "date": "2026-12-19",
-    "published": "2026-12-19T20:15:00+00:00",
+    "published": "2026-12-19T21:09:33+00:00",
     "source": "Al Jazeera",
     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5"
@@ -1416,19 +1416,18 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-19T22:56:58Z"
+  "last_ok_at": "2026-12-20T01:49:29Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-19T22:56:59Z",
+  "fetched_at": "2026-12-20T01:49:30Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 48,
-  "baseline": 31,
-  "baseline_n": 17,
+  "count": 29,
+  "baseline": 29.0,
+  "baseline_n": 24,
   "tier": "정상",
   "history": {
-   "2026-09-21T19": 37,
    "2026-09-21T23": 36,
    "2026-09-22T04": 34,
    "2026-09-22T09": 33,
@@ -1763,14 +1762,15 @@
    "2026-12-19T10": 43,
    "2026-12-19T15": 33,
    "2026-12-19T19": 29,
-   "2026-12-19T22": 48
+   "2026-12-19T22": 48,
+   "2026-12-20T01": 29
   },
-  "last_ok_at": "2026-12-19T22:56:59Z"
+  "last_ok_at": "2026-12-20T01:49:30Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-19T22:56:59Z",
-  "last_ok_at": "2026-12-19T22:56:59Z"
+  "fetched_at": "2026-12-20T01:49:31Z",
+  "last_ok_at": "2026-12-20T01:49:31Z"
  }
 }
