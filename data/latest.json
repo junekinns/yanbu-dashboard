@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:22:28Z",
+ "generated_at": "2026-12-20T19:15:12Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-20T14:22:28Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +183,13 @@
   "last7d": 3,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-20T14:22:28Z"
+  "last_ok_at": "2026-12-20T14:22:28Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f6434575eb0>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-20T19:15:12Z",
+  "stale": true
  },
  "events": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-20T14:22:43Z",
   "events": [
    {
     "date": "2026-12-20",
@@ -851,14 +849,41 @@
   "history_days": 30,
   "history_since": "2026-11-21",
   "today": "2026-12-20",
-  "last_ok_at": "2026-12-20T14:22:43Z"
+  "last_ok_at": "2026-12-20T14:22:43Z",
+  "ok": false,
+  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28intercepted%20OR%20intercepts%20OR%20%22shot%20down%22%20OR%20destroyed%20OR%20strikes%20OR%20struck%20OR%20attack%20OR%20airstrike%20OR%20alert%20OR%20siren%29%20%28Houthi%20OR%20coalition%20OR%20Saudi%29%20%28Yanbu%20OR%20Jeddah%20OR%20Medina%20OR%20Mecca%20OR%20Taif%20OR%20Jazan%20OR%20Abha%20OR%20%22Khamis%20Mushait%22%20OR%20Najran%20OR%20Riyadh%20OR%20Dammam%20OR%20Dhahran%20OR%20Jubail%20OR%20%22Ras%20Tanura%22%20OR%20Abqaiq%20OR%20pipeline%20OR%20Rabigh%29%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "fetched_at": "2026-12-20T19:16:13Z",
+  "stale": true
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T14:22:44Z",
+  "fetched_at": "2026-12-20T19:16:13Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-20 20:53",
+    "iso": "2026-12-20T20:53:36+03:00",
+    "places": [
+     "제다",
+     "리야드",
+     "지잔"
+    ],
+    "text_ar": "نفذت قواتنا المسلحة بعون الله تعالى ثلاث عمليات عسكرية نوعية: العملية الأولى استهدفت شركة الغاز والصناعات الأهلية وميناء جدة وكانت الإصابات مباشرة بفضل الله وأدت إلى وقوع أضرار ونشوب حرائق في المواقع المستهدفة. والعملية الثانية استهدفت ميناء جيزان وكانت الإصابة دقيقة بفضل الله وخلفت أضراراً في الميناء. أما العملية الثالثة فقد استهدفت محطة الضخ رقم (5) في خط شرق غرب في عاصمة العدو السعودي الرياض وح…",
+    "text_ko": "하나님(swt)의 은혜로 우리 군대는 세 차례의 특수 군사 작전을 수행했습니다. 첫 번째 작전은 가스 및 민간 산업 회사와 제다 항구를 목표로 하였으며, 하나님(swt)의 은혜로 직접 타격에 성공하여 목표 지점에 피해를 입히고 화재를 발생시켰습니다. 두 번째 작전은 지잔 항구를 목표로 하였으며, 하나님의 은혜로 정확한 타격이 이루어져 항구에 피해를 입혔습니다. 세 번째 작전은 사우디아라비아 적국의 수도 리야드에 있는 동서 라인의 제5 펌프장을 목표로 하였으며...",
+    "url": "https://t.me/army21ye/4282"
+   },
+   {
+    "time": "2026-12-20 19:57",
+    "iso": "2026-12-20T19:57:16+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وحجة والحديدة والجوف وإب والضالع وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم أطفال ونساء. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8576 غارة جوية وصاروخا. http://t.me/army21y…",
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 동원하여 수도 사나, 타이즈, 라흐즈, 마리브, 하자, 호데이다, 자우프, 이브, 달레 주에 위치한 민간 시설을 대상으로 146차례의 공습을 가했으며, 이로 인해 어린이와 여성을 포함한 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 8,576회의 공습과 미사일 공격에 이릅니다. http://t.me/army21y…",
+    "url": "https://t.me/army21ye/4281"
+   },
    {
     "time": "2026-12-19 21:49",
     "iso": "2026-12-19T21:49:23+03:00",
@@ -1334,29 +1359,44 @@
    }
   ],
   "mentions7d": {
-   "지잔": 10,
-   "제다": 7,
-   "카미스무샤이트": 7,
+   "지잔": 11,
+   "리야드": 8,
+   "제다": 8,
    "타이프": 7,
-   "리야드": 7,
-   "나즈란": 5,
+   "카미스무샤이트": 7,
+   "나즈란": 4,
    "주베일": 4
   },
-  "last_ok_at": "2026-12-20T14:22:44Z"
+  "last_ok_at": "2026-12-20T19:16:13Z"
  },
  "firms": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-20T14:22:45Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-20T14:22:45Z"
+  "last_ok_at": "2026-12-20T14:22:45Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='firms.modaps.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv (Caused by NewConnectionError(\"HTTPSConnection(host='firms.modaps.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "fetched_at": "2026-12-20T19:16:18Z",
+  "stale": true
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T14:22:45Z",
+  "fetched_at": "2026-12-20T19:17:18Z",
   "kr": [
+   {
+    "date": "2026-12-20",
+    "published": "2026-12-20T18:32:20+00:00",
+    "source": "뉴스1",
+    "title": "사우디 \"후티 드론이 제다 국영 LPG회사 공격\"",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94WTFHZ0JCLXFCeXprTFVSeXVaTFNwZjFoVTlRbGNnWGxxVHd6NnFZZnlocV82enFLWFEtSlU5UmFQdHN3X2xQcHZTcWlkMUJuMnpQMnpMeFJyWURwVjVkSVJB?oc=5"
+   },
+   {
+    "date": "2026-12-20",
+    "published": "2026-12-20T16:12:00+00:00",
+    "source": "연합뉴스",
+    "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5"
+   },
    {
     "date": "2026-12-20",
     "published": "2026-12-20T05:40:41+00:00",
@@ -1377,20 +1417,6 @@
     "source": "뉴시스",
     "title": "[속보]후티군, 예멘항 피격 보복으로 홍해의 모든 사우디항 공격 위협",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUnB0NGstVnVLQzRhWDQtdUtGUzFhUzEyblBaQ1VyZ3g5MFpXdXpYTGtZc3diQnhNaWYyeGVVRDQ5aDBBQmllV3lUWkN3cGhrdGdDLUlCZTA4YlV2WGdodEtB?oc=5"
-   },
-   {
-    "date": "2026-12-19",
-    "published": "2026-12-19T21:16:00+00:00",
-    "source": "KBS",
-    "title": "사우디 연합군, 후티 장악 항구 타격…후티 보복 예고",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOTc1RnZJLVd0T3pxazNscTk3Q0xTemktbmpXaHd2RGZ6NjI5cFFQNnFjc3l3c0VaM0ZUZlNBcU1peFV2MTR2a3pZUGM1bENTVU1tVEhsX3k2MEU?oc=5"
-   },
-   {
-    "date": "2026-12-19",
-    "published": "2026-12-19T20:05:17+00:00",
-    "source": "뉴스1",
-    "title": "후티 반군, 홍해 연안 모든 사우디 항구에 공격 경고",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hWlpxM1VMak8yT1BwbU10d1JmSzRfX2d2b2RLT0ZNZnZVaTBDVGpDczc0bjZQNGRRZzl4YjZobnplQXVOUVhuOGNWQ3pBSDlFTVpiQnRGZFhidXZaUjJYbXVB?oc=5"
    }
   ],
   "en": [
@@ -1399,7 +1425,7 @@
     "published": "2026-12-20T13:26:34+00:00",
     "source": "CNBC",
     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
    },
    {
     "date": "2026-12-20",
@@ -1430,19 +1456,18 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUpaem5FVDZCYURLYlJnNTNWQkx5UXVYSWNuY2U3S3ZLZ2V1Skx3dk9zS3FJODZYT1k3bkRvbWhTYS1uQ1U0cEZsc05pRzN4UTNLSUVETWZPazZteXVmT3pid0hER0d2TnVQNkpkNzlvRFdhUnVGZi1DSUxyUW5McEl3X1Q2RHZlYkJJMHhR?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-20T14:22:45Z"
+  "last_ok_at": "2026-12-20T19:17:18Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T14:22:46Z",
+  "fetched_at": "2026-12-20T19:17:19Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 32,
-  "baseline": 18.5,
-  "baseline_n": 10,
+  "count": 26,
+  "baseline": 27.0,
+  "baseline_n": 14,
   "tier": "정상",
   "history": {
-   "2026-09-22T09": 33,
    "2026-09-22T14": 42,
    "2026-09-22T18": 55,
    "2026-09-22T22": 41,
@@ -1777,14 +1802,15 @@
    "2026-12-19T22": 48,
    "2026-12-20T01": 29,
    "2026-12-20T07": 35,
-   "2026-12-20T14": 32
+   "2026-12-20T14": 32,
+   "2026-12-20T19": 26
   },
-  "last_ok_at": "2026-12-20T14:22:46Z"
+  "last_ok_at": "2026-12-20T19:17:19Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-20T14:22:46Z",
-  "last_ok_at": "2026-12-20T14:22:46Z"
+  "fetched_at": "2026-12-20T19:17:20Z",
+  "last_ok_at": "2026-12-20T19:17:20Z"
  }
 }
