@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:55:58Z",
+ "generated_at": "2026-12-21T22:30:53Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T14:55:58Z",
+  "fetched_at": "2026-12-21T22:30:53Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,9 @@
   "last7d": 5,
   "baseline": 3.0,
   "tier": "증가",
-  "last_ok_at": "2026-12-21T14:55:58Z"
+  "last_ok_at": "2026-12-21T22:30:53Z"
  },
  "events": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-21T14:56:39Z",
   "events": [
    {
     "date": "2026-12-21",
@@ -865,14 +862,29 @@
   "history_days": 31,
   "history_since": "2026-11-21",
   "today": "2026-12-21",
-  "last_ok_at": "2026-12-21T14:56:39Z"
+  "last_ok_at": "2026-12-21T14:56:39Z",
+  "ok": false,
+  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28intercepted%20OR%20intercepts%20OR%20%22shot%20down%22%20OR%20destroyed%20OR%20strikes%20OR%20struck%20OR%20attack%20OR%20airstrike%20OR%20alert%20OR%20siren%29%20%28Houthi%20OR%20coalition%20OR%20Saudi%29%20%28Yanbu%20OR%20Jeddah%20OR%20Medina%20OR%20Mecca%20OR%20Taif%20OR%20Jazan%20OR%20Abha%20OR%20%22Khamis%20Mushait%22%20OR%20Najran%20OR%20Riyadh%20OR%20Dammam%20OR%20Dhahran%20OR%20Jubail%20OR%20%22Ras%20Tanura%22%20OR%20Abqaiq%20OR%20pipeline%20OR%20Rabigh%29%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "fetched_at": "2026-12-21T22:31:08Z",
+  "stale": true
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T14:56:40Z",
+  "fetched_at": "2026-12-21T22:31:08Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-21 19:51",
+    "iso": "2026-12-21T19:51:28+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 124 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة ومأرب والجوف والحديدة و الضالع وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8700 غارةٍ جويةٍ وصاروخٍ. http://t.me/army21y…",
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 수도 사나, 타이즈, 라흐즈, 사다, 마리브, 자우프, 호데이다, 달레 주에 있는 민간 시설을 대상으로 124회의 공습을 가했습니다. 이 공습은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 이루어졌으며, 그 결과 여성과 어린이를 포함한 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 8,700회의 공습과 미사일 공격에 이른다. http://t.me/army21y…",
+    "url": "https://t.me/army21ye/4283"
+   },
    {
     "time": "2026-12-20 20:53",
     "iso": "2026-12-20T20:53:36+03:00",
@@ -1332,44 +1344,28 @@
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 133 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج والحديدة وصعدة والجوف والضالع والبيضاء وحجة وذلك من خلال طائرات \"F-15\" و \"تايفون\" و \"F-16\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من جيزان وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7087 غارة…",
     "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15, 타이푼 및 F-16 전투기를 동원하여 수도 사나, 타이즈, 라흐즈, 호데이다, 사다, 자우프, 달레, 바이다, 하자 주에 위치한 민간 시설을 대상으로 133회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기를 통해 이루어졌으며, 지잔에서 발사된 미사일 공격도 있었습니다. 이로 인해 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 7,087회에 달한다.",
     "url": "https://t.me/army21ye/4225"
-   },
-   {
-    "time": "2026-12-07 19:36",
-    "iso": "2026-12-07T19:36:14+03:00",
-    "places": [
-     "타이프",
-     "지잔",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 93 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبيضاء وإب والمحويت والضالع وحجة وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 69…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 동원하여 카미스 무샤이트와 타이프 기지에서 이륙하여 수도 사나, 조프, 타이즈, 사다, 마리브, 라흐즈, 바이다, 이브, 마흐위트, 달레, 하자 주를 겨냥한 93회의 공습과 미사일 공격을 감행했으며, 나즈란과 지잔에서는 미사일 공격이 이루어져 민간인 사상자가 발생했다. 우리나라에 대한 공격이 시작된 이래 사우디-미국 연합군의 공습 총 횟수는 69회에 달한다.",
-    "url": "https://t.me/army21ye/4223"
    }
   ],
   "mentions7d": {
    "지잔": 11,
    "리야드": 8,
-   "제다": 7,
-   "타이프": 7,
    "카미스무샤이트": 7,
-   "나즈란": 4,
-   "주베일": 4
+   "타이프": 7,
+   "제다": 6,
+   "주베일": 4,
+   "나즈란": 3
   },
-  "last_ok_at": "2026-12-21T14:56:40Z"
+  "last_ok_at": "2026-12-21T22:31:08Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T14:56:41Z",
+  "fetched_at": "2026-12-21T22:31:11Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-21T14:56:41Z"
+  "last_ok_at": "2026-12-21T22:31:11Z"
  },
  "news": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-21T14:56:41Z",
   "kr": [
    {
     "date": "2026-12-21",
@@ -1444,19 +1440,22 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-21T14:56:41Z"
+  "last_ok_at": "2026-12-21T14:56:41Z",
+  "ok": false,
+  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Saudi%20%28Houthi%20OR%20Yanbu%20OR%20Jeddah%20OR%20Riyadh%20OR%20Dhahran%20OR%20Aramco%20OR%20pipeline%20OR%20drone%20OR%20missile%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "fetched_at": "2026-12-21T22:31:11Z",
+  "stale": true
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T14:56:42Z",
+  "fetched_at": "2026-12-21T22:31:12Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 40,
-  "baseline": 18.5,
-  "baseline_n": 10,
+  "count": 32,
+  "baseline": 31,
+  "baseline_n": 17,
   "tier": "정상",
   "history": {
-   "2026-09-23T00": 46,
    "2026-09-23T05": 38,
    "2026-09-23T11": 39,
    "2026-09-23T16": 30,
@@ -1791,14 +1790,15 @@
    "2026-12-20T19": 26,
    "2026-12-20T23": 32,
    "2026-12-21T05": 16,
-   "2026-12-21T14": 40
+   "2026-12-21T14": 40,
+   "2026-12-21T22": 32
   },
-  "last_ok_at": "2026-12-21T14:56:42Z"
+  "last_ok_at": "2026-12-21T22:31:12Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-21T14:56:42Z",
-  "last_ok_at": "2026-12-21T14:56:42Z"
+  "fetched_at": "2026-12-21T22:31:12Z",
+  "last_ok_at": "2026-12-21T22:31:12Z"
  }
 }
