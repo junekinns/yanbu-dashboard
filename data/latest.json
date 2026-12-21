@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:19:30Z",
+ "generated_at": "2026-12-21T14:55:58Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-21T14:55:58Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -162,6 +165,12 @@
   "tracking_since": "2026-09-17T02:02:51Z",
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "url": "https://www.0404.go.kr/bbs/safetyNtc/1321153/detail2?ntnCd=107",
+    "summary": "ㅇ 최근 홍해 항만에 대한 후티 반군의 보복 공격 위협이 이어지고 있는 가운데, 사우디 주도 아랍연합군은 자잔 산업도시(JCPDI) 부두 항만이 후티 반군의 공격을 받았다고 12.21(월) 발표했습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요한 용무가 아닌 한 출국하시고, 여행예정…"
+   },
+   {
     "date": "2026-12-20",
     "title": "젯다 드론 공격 피격 관련 신변 유의",
     "url": "https://www.0404.go.kr/bbs/safetyNtc/1321152/detail2?ntnCd=107",
@@ -172,28 +181,32 @@
     "title": "자잔 발전소 피격 관련 신변 유의",
     "url": "https://www.0404.go.kr/bbs/safetyNtc/1321151/detail2?ntnCd=107",
     "summary": "ㅇ 사우디 주도 아랍연합군은 12.16(수) 밤 자잔 소재 발전소가 후티 반군의 발사체에 피격되었다고 발표하였습니다. 한편, 후티 반군은 사우디 남부지역에 대한 공격을 지속하며 젯다항 등 원거리의 사우디 주요 인프라에 대해서도 위협을 이어오고 있습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민…"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "url": "https://www.0404.go.kr/bbs/safetyNtc/1321150/detail2?ntnCd=107",
-    "summary": "ㅇ 최근 중동 내 군사적 긴장이 지속되는 가운데, 총영사관 관할지역인 사우디 서부 및 서남부 지역의 공항 운영에도 차질이 발생하고 있습니다. 우리 국민께서는 긴요한 용무가 아닌 한 사우디 방문을 자제하시되, 불가피한 여행 계획 수립시 아래 내용 참고하시고 공항 이동 전 해당 항공사나 사우디 민간항공청(GACA, +966-9200-11233)을 통해 공항 및…"
    }
   ],
-  "last7d": 4,
+  "last7d": 5,
   "baseline": 3.0,
-  "tier": "평시",
-  "last_ok_at": "2026-12-20T23:23:15Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fa039889f40>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-21T05:19:30Z",
-  "stale": true
+  "tier": "증가",
+  "last_ok_at": "2026-12-21T14:55:58Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T05:20:31Z",
+  "fetched_at": "2026-12-21T14:56:39Z",
   "events": [
+   {
+    "date": "2026-12-21",
+    "time": "12:15",
+    "iso": "2026-12-21T12:15:12+03:00",
+    "city": "지잔",
+    "type": "피격",
+    "weapon": null,
+    "lat": 16.89,
+    "lon": 42.57,
+    "title": "사우디 자잔 항만 부두 피격…근로자 1명 사망·2명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lWEZBUFoxVkdkNi1oTVY1WFAydmRpeENuRDMxaVRua0JicjVLS1hlRGt3T29uc2hfb3NBSFlWZzlqUFN4dUNBSDloN1ZlN0lXRHY0Ylk1ak9vdDDSAWBBVV95cUxQZ0RBMnpHZ3FUbkFZcFhldTdDcDQxV3o0bXBtWjg2d2tCOGZFOXlhLThhM3VjY1ktVDRnT1RKMTEzekRCbE9RcWUzYmpUYlotZXZuRGtHTXdTWFFjSVBJUXg?oc=5",
+    "source": "연합뉴스",
+    "outlets": 4
+   },
    {
     "date": "2026-12-20",
     "time": "10:00",
@@ -823,10 +836,10 @@
    },
    "지잔": {
     "7d": {
-     "피격": 3,
+     "피격": 4,
      "공습": 1
     },
-    "total7d": 4,
+    "total7d": 5,
     "prev7d": {},
     "prev_total": 0
    },
@@ -852,12 +865,12 @@
   "history_days": 31,
   "history_since": "2026-11-21",
   "today": "2026-12-21",
-  "last_ok_at": "2026-12-21T05:20:31Z"
+  "last_ok_at": "2026-12-21T14:56:39Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T05:20:32Z",
+  "fetched_at": "2026-12-21T14:56:40Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1337,64 +1350,71 @@
   "mentions7d": {
    "지잔": 11,
    "리야드": 8,
-   "제다": 8,
-   "카미스무샤이트": 7,
+   "제다": 7,
    "타이프": 7,
+   "카미스무샤이트": 7,
    "나즈란": 4,
    "주베일": 4
   },
-  "last_ok_at": "2026-12-21T05:20:32Z"
+  "last_ok_at": "2026-12-21T14:56:40Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T05:20:32Z",
+  "fetched_at": "2026-12-21T14:56:41Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-21T05:20:32Z"
+  "last_ok_at": "2026-12-21T14:56:41Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T05:20:33Z",
+  "fetched_at": "2026-12-21T14:56:41Z",
   "kr": [
    {
     "date": "2026-12-21",
-    "published": "2026-12-21T01:56:00+00:00",
-    "source": "YTN",
-    "title": "이란 \"중동 외 미국 자산도 공격 가능\"...후티·사우디 교전 격화",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MYTJuV2QxUFRBR09aVldlSFFVWFNHaG85c1FsTGVMNF9Dek5ueXItYVRYMUtQbnM3SDJUX0F0N0xJQ0xNY0lSOFpmTXVaZng3Zk0wS05YZFl3VUMwMkE?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T21:55:00+00:00",
-    "source": "SBS",
-    "title": "후티 반군, 사우디 가스시설 공격…홍해 긴장 고조",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93TDhGSkdtQkwxb0xrMnZVNTFEM0ZFZUsxVUo1eHd3SEpuMjlJMDgtbmJPMGtCNS0tclh0SkFHRUwwQ3VSQmpReW51NEtCOUV2NlhEM0Zpc1_SAVhBVV95cUxPd0w4RkpHbUJMMW9MazJ2VTUxRDNGRWVLMVVKNXh3d0hKbjI5STA4LW5iTzBrQjUtLXJYdEpBR0VMMEN1UkJqUXludTRLQjlFdjZYRDNGaXNf?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T21:24:00+00:00",
-    "source": "KBS",
-    "title": "“후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YU2tPbU0xc0xFNktYZ08ya0dMTks5YXA1LUR4RkVOcHNaa2dRQzhyMzJkMk5peUU4VVl0OGgyQjNWaDBaQjVMbkg1aE5maU1Gc0MwdmxNOEwzaGwxbGd3TlB5ODFSQQ?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T20:59:14+00:00",
-    "source": "SBS",
-    "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4bVpXRTAtSmR5cUFFdVRIU1dkWTNvUGs5UndNWUJJbGtyMy1iVW1VbWtIWlh2eXNaS3BteEFzNk5IbWQ4eDhSZXNZU01TemU5bnZaZXhScEoxdG5GbDN1cFY3QmNxMWtod3c?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T18:32:20+00:00",
+    "published": "2026-12-21T11:18:09+00:00",
     "source": "뉴스1",
-    "title": "사우디 \"후티 드론이 제다 국영 LPG회사 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94WTFHZ0JCLXFCeXprTFVSeXVaTFNwZjFoVTlRbGNnWGxxVHd6NnFZZnlocV82enFLWFEtSlU5UmFQdHN3X2xQcHZTcWlkMUJuMnpQMnpMeFJyWURwVjVkSVJB?oc=5"
+    "title": "후티, 사우디 홍해 연안 지잔항 공격…1명 숨지고 2명 다쳐",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MVnFUQkxFVE11aHlPRGh1ZDI3UEpLdGRnZVpnd19OZ3Bsa0k5Q3dCSy1hdndpTjZZSW5TQTBNZXREd2dTNWRkd1Izd0hvU3RNaUZENU9DUXhSdHkzZ0pWZjhR?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T10:25:36+00:00",
+    "source": "SBS",
+    "title": "사우디 자잔 항만 부두 피격…근로자 3명 사상",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXaW1aSHFiNHdlY1pqREh4N19na1BPVHJEODJXRnNjNko3a0xFZnJZNVBUZVFudjNGaktxSE5iVXprNkZEbS1wRHUyOTMySnlYdnNRVl9hY0FFQjM0U3VuTHRIWEVrQmRrVEE?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T09:58:00+00:00",
+    "source": "KBS",
+    "title": "사우디 자잔 항만 발사체 공격으로 1명 사망·2명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pb05PdHQ1Zjl6LXUyeXV1M1NYUk5qNkVZcTR0VkltZTJBNFpOU3pNeGNiN2w3RlJJUWZrWVFBeFprRjdzZlJpX1Fsd1o2OUVEZXJYUDduejRYTW8?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T09:42:00+00:00",
+    "source": "연합뉴스",
+    "title": "사우디 자잔 항만 부두 피격…근로자 1명 숨지고 2명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02c05Yc3RENVRMX0NLbzkwbzFuY01lOHFCdzBQRTdtcWxZcjVEUFJpOGVJUGt6NEZpQzJKakx4QVhPdEZDbTAySXRRUGNGY09Fa0pVYy1WMmR6djZIOUhweFZRMHFfLXM?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T09:20:00+00:00",
+    "source": "SBS",
+    "title": "사우디 자잔 항만 부두 피격…근로자 1명 사망·2명 부상",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90bnBtM3lPLUNTR2Z5RWNHcE9nZF96dU1ZTnB5TEltc0lVVWVfUHdFLUQtMlU5cGhnUmI1ZFBYSzBXUmxNU3VTTHpEYkVYZmwwaVY00gFYQVVfeXFMTnZGbmFRZFR3ODExcjVITEpQTUJVbnFVdUJsSno4VEJKeGxERjFhMXNBWFFZOVVQZEgtVnJvMWVwazB6d0xPaUZFWWpiRkhSQzdGX2o1T2dwYQ?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T11:24:48+00:00",
+    "source": "Bloomberg",
+    "title": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5"
+   },
    {
     "date": "2026-12-21",
     "published": "2026-12-21T02:25:28+00:00",
@@ -1422,28 +1442,20 @@
     "source": "CNBC",
     "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T09:44:18+00:00",
-    "source": "Al Jazeera",
-    "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-21T05:20:33Z"
+  "last_ok_at": "2026-12-21T14:56:41Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T05:20:34Z",
+  "fetched_at": "2026-12-21T14:56:42Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 16,
-  "baseline": 19,
-  "baseline_n": 9,
+  "count": 40,
+  "baseline": 18.5,
+  "baseline_n": 10,
   "tier": "정상",
   "history": {
-   "2026-09-22T22": 41,
    "2026-09-23T00": 46,
    "2026-09-23T05": 38,
    "2026-09-23T11": 39,
@@ -1778,14 +1790,15 @@
    "2026-12-20T14": 32,
    "2026-12-20T19": 26,
    "2026-12-20T23": 32,
-   "2026-12-21T05": 16
+   "2026-12-21T05": 16,
+   "2026-12-21T14": 40
   },
-  "last_ok_at": "2026-12-21T05:20:34Z"
+  "last_ok_at": "2026-12-21T14:56:42Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-21T05:20:34Z",
-  "last_ok_at": "2026-12-21T05:20:34Z"
+  "fetched_at": "2026-12-21T14:56:42Z",
+  "last_ok_at": "2026-12-21T14:56:42Z"
  }
 }
