@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:23:15Z",
+ "generated_at": "2026-12-21T05:19:30Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-20T23:23:15Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +183,16 @@
   "last7d": 4,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-20T23:23:15Z"
+  "last_ok_at": "2026-12-20T23:23:15Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fa039889f40>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-21T05:19:30Z",
+  "stale": true
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T23:23:33Z",
+  "fetched_at": "2026-12-21T05:20:31Z",
   "events": [
    {
     "date": "2026-12-20",
@@ -205,7 +206,7 @@
     "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
     "source": "Reuters",
-    "outlets": 6
+    "outlets": 7
    },
    {
     "date": "2026-12-18",
@@ -851,12 +852,12 @@
   "history_days": 31,
   "history_since": "2026-11-21",
   "today": "2026-12-21",
-  "last_ok_at": "2026-12-20T23:23:33Z"
+  "last_ok_at": "2026-12-21T05:20:31Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T23:23:34Z",
+  "fetched_at": "2026-12-21T05:20:32Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1335,41 +1336,55 @@
   ],
   "mentions7d": {
    "지잔": 11,
-   "제다": 8,
    "리야드": 8,
-   "타이프": 7,
+   "제다": 8,
    "카미스무샤이트": 7,
+   "타이프": 7,
    "나즈란": 4,
    "주베일": 4
   },
-  "last_ok_at": "2026-12-20T23:23:34Z"
+  "last_ok_at": "2026-12-21T05:20:32Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T23:23:35Z",
+  "fetched_at": "2026-12-21T05:20:32Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-20T23:23:35Z"
+  "last_ok_at": "2026-12-21T05:20:32Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T23:23:35Z",
+  "fetched_at": "2026-12-21T05:20:33Z",
   "kr": [
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T01:56:00+00:00",
+    "source": "YTN",
+    "title": "이란 \"중동 외 미국 자산도 공격 가능\"...후티·사우디 교전 격화",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MYTJuV2QxUFRBR09aVldlSFFVWFNHaG85c1FsTGVMNF9Dek5ueXItYVRYMUtQbnM3SDJUX0F0N0xJQ0xNY0lSOFpmTXVaZng3Zk0wS05YZFl3VUMwMkE?oc=5"
+   },
    {
     "date": "2026-12-20",
     "published": "2026-12-20T21:55:00+00:00",
     "source": "SBS",
     "title": "후티 반군, 사우디 가스시설 공격…홍해 긴장 고조",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GNmZVcTdhWlFEbUJzMGV3TmpTZ0lmZU1IUURPSXlzemlZbEtMTEpSU2hvMWlBQW43SHRnMTFqNWxZRlJCTGpXS2s4eDZsN2I3SDhz0gFYQVVfeXFMT3dMOEZKR21CTDFvTGsydlU1MUQzRkVlSzFVSjV4d3dISm4yOUkwOC1uYk8wa0I1LS1yWHRKQUdFTDBDdVJCalF5bnU0S0I5RXY2WEQzRmlzXw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93TDhGSkdtQkwxb0xrMnZVNTFEM0ZFZUsxVUo1eHd3SEpuMjlJMDgtbmJPMGtCNS0tclh0SkFHRUwwQ3VSQmpReW51NEtCOUV2NlhEM0Zpc1_SAVhBVV95cUxPd0w4RkpHbUJMMW9MazJ2VTUxRDNGRWVLMVVKNXh3d0hKbjI5STA4LW5iTzBrQjUtLXJYdEpBR0VMMEN1UkJqUXludTRLQjlFdjZYRDNGaXNf?oc=5"
+   },
+   {
+    "date": "2026-12-20",
+    "published": "2026-12-20T21:24:00+00:00",
+    "source": "KBS",
+    "title": "“후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YU2tPbU0xc0xFNktYZ08ya0dMTks5YXA1LUR4RkVOcHNaa2dRQzhyMzJkMk5peUU4VVl0OGgyQjNWaDBaQjVMbkg1aE5maU1Gc0MwdmxNOEwzaGwxbGd3TlB5ODFSQQ?oc=5"
    },
    {
     "date": "2026-12-20",
     "published": "2026-12-20T20:59:14+00:00",
     "source": "SBS",
     "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb1JlLXBjUEtaLS1WMkxJdXY1QjFJMUx3UjVsRk1VaXlrOGI0V016b3FUZW1KZGRSWW1DclhDRXlpZjI5Z01XaTZfcWp5eUZuWEpQVzFVZjZENVdTZ3J1cW05cm1HNnZCT05WU2UtWWZDbmFVZVNDYWozZHFwZklkSjZMUzdjV1BpT2xXdlRPTXBaR0RuUjJieDNJZ0lBTVBPNFRKdF94bndUTFJ0M1E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4bVpXRTAtSmR5cUFFdVRIU1dkWTNvUGs5UndNWUJJbGtyMy1iVW1VbWtIWlh2eXNaS3BteEFzNk5IbWQ4eDhSZXNZU01TemU5bnZaZXhScEoxdG5GbDN1cFY3QmNxMWtod3c?oc=5"
    },
    {
     "date": "2026-12-20",
@@ -1377,23 +1392,16 @@
     "source": "뉴스1",
     "title": "사우디 \"후티 드론이 제다 국영 LPG회사 공격\"",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94WTFHZ0JCLXFCeXprTFVSeXVaTFNwZjFoVTlRbGNnWGxxVHd6NnFZZnlocV82enFLWFEtSlU5UmFQdHN3X2xQcHZTcWlkMUJuMnpQMnpMeFJyWURwVjVkSVJB?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T05:40:41+00:00",
-    "source": "뉴스1",
-    "title": "사우디, 예멘 곳곳 대규모 공습…후티 \"항구 주변 대피하라\" 보복 경고",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zeXJBV0h2LXRHUl85NmJBMU9oMzRwUm9OTEE0SlllY3FoQXE2Y1RxeXBFWERSOUFHcVZGZzA2WWNzRUhtV1pMYQ?oc=5"
-   },
-   {
-    "date": "2026-12-19",
-    "published": "2026-12-19T22:40:51+00:00",
-    "source": "뉴시스",
-    "title": "후티군, 예멘항구 피격 보복으로 \"홍해의 모든 사우디항구\" 공습 경고",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tSjg0R3JvQkU5Qi1vWGxaaFlGNkg4SFBwNl9SMGhwc1NhMnpjYzlLWlFQWG5RbFVjeWZNM1RxQ0FYN2dUOTA4XzRQaTdTdXM1S2pkTVE3RWJCZ1pPWFNtTNIBeEFVX3lxTE00a1RjcnBhYXluQjBlRl9BVmtHVFBsa2JpRUJ1dnZaQjAwTXQyTFJaR1hTWm9BVk5aamhaNldzb1dhMThGbElpdl90QTJ6dmtGaEF0U3h0SFRlSnZQS3JNdjBLLS1CSEpvTW5RTFpuNy01R2V1TTdycQ?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T02:25:28+00:00",
+    "source": "Al Jazeera",
+    "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk?oc=5"
+   },
    {
     "date": "2026-12-20",
     "published": "2026-12-20T13:26:34+00:00",
@@ -1421,28 +1429,20 @@
     "source": "Al Jazeera",
     "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T08:35:38+00:00",
-    "source": "Euronews",
-    "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUpaem5FVDZCYURLYlJnNTNWQkx5UXVYSWNuY2U3S3ZLZ2V1Skx3dk9zS3FJODZYT1k3bkRvbWhTYS1uQ1U0cEZsc05pRzN4UTNLSUVETWZPazZteXVmT3pid0hER0d2TnVQNkpkNzlvRFdhUnVGZi1DSUxyUW5McEl3X1Q2RHZlYkJJMHhR?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-20T23:23:35Z"
+  "last_ok_at": "2026-12-21T05:20:33Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-20T23:23:36Z",
+  "fetched_at": "2026-12-21T05:20:34Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 32,
-  "baseline": 28,
-  "baseline_n": 21,
+  "count": 16,
+  "baseline": 19,
+  "baseline_n": 9,
   "tier": "정상",
   "history": {
-   "2026-09-22T18": 55,
    "2026-09-22T22": 41,
    "2026-09-23T00": 46,
    "2026-09-23T05": 38,
@@ -1777,14 +1777,15 @@
    "2026-12-20T07": 35,
    "2026-12-20T14": 32,
    "2026-12-20T19": 26,
-   "2026-12-20T23": 32
+   "2026-12-20T23": 32,
+   "2026-12-21T05": 16
   },
-  "last_ok_at": "2026-12-20T23:23:36Z"
+  "last_ok_at": "2026-12-21T05:20:34Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-20T23:23:36Z",
-  "last_ok_at": "2026-12-20T23:23:36Z"
+  "fetched_at": "2026-12-21T05:20:34Z",
+  "last_ok_at": "2026-12-21T05:20:34Z"
  }
 }
