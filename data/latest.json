@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:30:53Z",
+ "generated_at": "2026-12-22T03:50:18Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T22:30:53Z",
+  "fetched_at": "2026-12-22T03:50:18Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,12 +183,15 @@
     "summary": "ㅇ 사우디 주도 아랍연합군은 12.16(수) 밤 자잔 소재 발전소가 후티 반군의 발사체에 피격되었다고 발표하였습니다. 한편, 후티 반군은 사우디 남부지역에 대한 공격을 지속하며 젯다항 등 원거리의 사우디 주요 인프라에 대해서도 위협을 이어오고 있습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민…"
    }
   ],
-  "last7d": 5,
+  "last7d": 4,
   "baseline": 3.0,
-  "tier": "증가",
-  "last_ok_at": "2026-12-21T22:30:53Z"
+  "tier": "평시",
+  "last_ok_at": "2026-12-22T03:50:18Z"
  },
  "events": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-22T03:50:37Z",
   "events": [
    {
     "date": "2026-12-21",
@@ -679,48 +682,6 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjByX1BDT2k0SkpyMlo2X3FPbEFnR0sxM2lmMUZOZk5tc1FzR3djTmNDLVRZS25wZVBwcld6dkZQdHZHOE9CcHBfYVR2RXZYY1QwWDdtTDdYQzlSM2dGcVd0U2V2dFAxVmJLc0Q2Xy1GamdldzZOaWZwOWtKSjJNbDNJR1E2enI1SU10cA?oc=5",
     "source": "Middle East Eye",
     "outlets": 1
-   },
-   {
-    "date": "2026-11-21",
-    "time": "14:29",
-    "iso": "2026-11-21T14:29:00+03:00",
-    "city": "리야드",
-    "type": "피격",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "Yemen’s Houthis fire 3 missiles at Riyadh after Saudi coalition’s ‘special operation’",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzIycENDaTJ4dGx4bVhmZXVfM0pQNk9PMGtpNW5KX0h6eXl4NlFMQkx3UEI2czFLSVdtNTdEUWp5cFZmOFdFMmhmSnF4anRzSHREQzFyc0QyOVQ0NENJenR0eDRuMHZpaHRwMnVjMml1VHpNNE94R0VhWHRtdUJoRC14RXZyVjZrcFNwVFMzdUxWd1VZek9lNW43WEJzcHVwTnpzc2RDa1JVVzNVZjZhcnZB0gG3AUFVX3lxTFBZb0xtTXpQeFU4V0hKbUZ1WXpkQy1MRlJDcnNRQzZRakZGV2lOWmNrWUJwRmpudnZ5TF9VZ1lHek4zRWRDQTZjSDg5NlZZeEdUVTg4T3ZvQklBM29yUTlrc1JVSER5WnFGdl9IS0ZISXN5dkUtQTZuVGtYbHgwY3hfSUItMU80TTNRcDBKX3NEd01xTUI1WUNaY092X3k2RFFXMzlXTmFCQ3lETjlHeUh0U1VMRUdBZw?oc=5",
-    "source": "The Times of Israel",
-    "outlets": 1
-   },
-   {
-    "date": "2026-11-21",
-    "time": "04:35",
-    "iso": "2026-11-21T04:35:00+03:00",
-    "city": "리야드",
-    "type": "요격",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "리야드 상공서 ‘쾅’ 폭발음…사우디 “후티 탄도미사일 3발 요격”",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95a1JsZVZ0T0JrcmxERzVGNXdDLXcyOGlRQXhNN3hnRlZTd21ZVE9uWklBeE9jbGV3UHZlODNLYURDVVg0bjdYZGhSdGxhc29NaHVPaFhMUTM2cFVRM1BiNEdYR0JRLUpoWTFaWEYxNEN3QVXSAWZBVV95cUxPSDJmc2NnWmJOYUE3NjgwWEZ2Z1NOUHJDb1ZhcWItMnlKaW5ZUWZIR3dueGhfYjJfb0Z3WWo1cWpRcnZtQzZ4YVZZV3Q3NEZWODBfVHA5V0VlTll3cUI2NEZRYVlLRkE?oc=5",
-    "source": "동아일보",
-    "outlets": 2
-   },
-   {
-    "date": "2026-11-21",
-    "time": "04:17",
-    "iso": "2026-11-21T04:17:30+03:00",
-    "city": "리야드",
-    "type": "공습",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "사우디, 예멘 호데이다항 공습…후티는 미사일로 리야드 공격",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42dXlKYWtLSk9mTE9UTTRqeklwUE1NMEd2V1g1akUzWDdJZVU3bURJeE5TREl0TVYzUllMQlRJbzhoYzZCTkViSC1KcjZSQ2Ywem4yNjlacDJhRG5ILXlyd3hR?oc=5",
-    "source": "뉴스1",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -732,14 +693,14 @@
    },
    "제다": {
     "7d": {
-     "피격": 2
+     "피격": 1
     },
-    "total7d": 2,
+    "total7d": 1,
     "prev7d": {
-     "요격": 1,
-     "피격": 3
+     "피격": 4,
+     "요격": 1
     },
-    "prev_total": 4
+    "prev_total": 5
    },
    "메디나": {
     "7d": {},
@@ -859,19 +820,15 @@
     "prev_total": 0
    }
   },
-  "history_days": 31,
-  "history_since": "2026-11-21",
-  "today": "2026-12-21",
-  "last_ok_at": "2026-12-21T14:56:39Z",
-  "ok": false,
-  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28intercepted%20OR%20intercepts%20OR%20%22shot%20down%22%20OR%20destroyed%20OR%20strikes%20OR%20struck%20OR%20attack%20OR%20airstrike%20OR%20alert%20OR%20siren%29%20%28Houthi%20OR%20coalition%20OR%20Saudi%29%20%28Yanbu%20OR%20Jeddah%20OR%20Medina%20OR%20Mecca%20OR%20Taif%20OR%20Jazan%20OR%20Abha%20OR%20%22Khamis%20Mushait%22%20OR%20Najran%20OR%20Riyadh%20OR%20Dammam%20OR%20Dhahran%20OR%20Jubail%20OR%20%22Ras%20Tanura%22%20OR%20Abqaiq%20OR%20pipeline%20OR%20Rabigh%29%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
-  "fetched_at": "2026-12-21T22:31:08Z",
-  "stale": true
+  "history_days": 28,
+  "history_since": "2026-11-25",
+  "today": "2026-12-22",
+  "last_ok_at": "2026-12-22T03:50:37Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T22:31:08Z",
+  "fetched_at": "2026-12-22T03:50:38Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1349,24 +1306,48 @@
   "mentions7d": {
    "지잔": 11,
    "리야드": 8,
-   "카미스무샤이트": 7,
    "타이프": 7,
+   "카미스무샤이트": 7,
    "제다": 6,
    "주베일": 4,
    "나즈란": 3
   },
-  "last_ok_at": "2026-12-21T22:31:08Z"
+  "last_ok_at": "2026-12-22T03:50:38Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T22:31:11Z",
+  "fetched_at": "2026-12-22T03:50:38Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-21T22:31:11Z"
+  "last_ok_at": "2026-12-22T03:50:38Z"
  },
  "news": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-22T03:50:39Z",
   "kr": [
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T03:31:26+00:00",
+    "source": "뉴스1",
+    "title": "美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obGZ0Z0JjbHNna3hpUUpIdzJxdGpmNS1lanY2T0praVlwbkFJWmYtU2hIMHFudWRVdmFXNTF6YWFPMlV0cHFYVUxNcEVoSXZweTF5aVo4dG0?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T01:54:00+00:00",
+    "source": "KBS",
+    "title": "미국, 사우디에 위성 탄도 미사일 경보시스템 판매 승인",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nYnp5LWQ5MXNkUlhTblloNHZ5dzBrSjR6Smh4Vm0tLTVjQlFkOVNjNXFzSk93VWVQMnl3eXlZOUxXd0FDZnlIOWViSXVMVjVsVG9HQmR3UEhadlk?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T01:27:41+00:00",
+    "source": "연합뉴스",
+    "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwamctLUVHZmpMc1NXWTByWEhfM0Z2T3dqS1VJWi1xemtPRmJ3LTc3OU1rRFBCUV96SWtOZWNKSGo3SFZXa2ZZOUlBQ1B4eE1yWEo2bWxMNldXLVXSAWBBVV95cUxQdnduSUc3djdTdDJ2ZExzQmFEMzRWb3Ryc2FoN0thYkR6TVhtbTNsNW9KZlkzTjNiRVR3cFczZnd5ZTRjZnVoNGh4TVJBMzNnYXpGandXZUptTkl6UUFqTnA?oc=5"
+   },
    {
     "date": "2026-12-21",
     "published": "2026-12-21T11:18:09+00:00",
@@ -1380,30 +1361,23 @@
     "source": "SBS",
     "title": "사우디 자잔 항만 부두 피격…근로자 3명 사상",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXaW1aSHFiNHdlY1pqREh4N19na1BPVHJEODJXRnNjNko3a0xFZnJZNVBUZVFudjNGaktxSE5iVXprNkZEbS1wRHUyOTMySnlYdnNRVl9hY0FFQjM0U3VuTHRIWEVrQmRrVEE?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T09:58:00+00:00",
-    "source": "KBS",
-    "title": "사우디 자잔 항만 발사체 공격으로 1명 사망·2명 부상",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pb05PdHQ1Zjl6LXUyeXV1M1NYUk5qNkVZcTR0VkltZTJBNFpOU3pNeGNiN2w3RlJJUWZrWVFBeFprRjdzZlJpX1Fsd1o2OUVEZXJYUDduejRYTW8?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T09:42:00+00:00",
-    "source": "연합뉴스",
-    "title": "사우디 자잔 항만 부두 피격…근로자 1명 숨지고 2명 부상",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02c05Yc3RENVRMX0NLbzkwbzFuY01lOHFCdzBQRTdtcWxZcjVEUFJpOGVJUGt6NEZpQzJKakx4QVhPdEZDbTAySXRRUGNGY09Fa0pVYy1WMmR6djZIOUhweFZRMHFfLXM?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T09:20:00+00:00",
-    "source": "SBS",
-    "title": "사우디 자잔 항만 부두 피격…근로자 1명 사망·2명 부상",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90bnBtM3lPLUNTR2Z5RWNHcE9nZF96dU1ZTnB5TEltc0lVVWVfUHdFLUQtMlU5cGhnUmI1ZFBYSzBXUmxNU3VTTHpEYkVYZmwwaVY00gFYQVVfeXFMTnZGbmFRZFR3ODExcjVITEpQTUJVbnFVdUJsSno4VEJKeGxERjFhMXNBWFFZOVVQZEgtVnJvMWVwazB6d0xPaUZFWWpiRkhSQzdGX2o1T2dwYQ?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T02:30:03+00:00",
+    "source": "Bloomberg",
+    "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "published": "2026-12-21T15:09:08+00:00",
+    "source": "Reuters",
+    "title": "Saudi crude oil exports hit eight-month high in October, data shows",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5"
+   },
    {
     "date": "2026-12-21",
     "published": "2026-12-21T11:24:48+00:00",
@@ -1420,43 +1394,24 @@
    },
    {
     "date": "2026-12-20",
-    "published": "2026-12-20T13:26:34+00:00",
-    "source": "CNBC",
-    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T13:26:09+00:00",
+    "published": "2026-12-20T16:07:42+00:00",
     "source": "Reuters",
-    "title": "Most Gulf stocks close higher, Saudi shares extend rebound",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T12:33:47+00:00",
-    "source": "CNBC",
-    "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5"
+    "title": "Yemen's Houthis hit Saudi gas company with drone",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-21T14:56:41Z",
-  "ok": false,
-  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Saudi%20%28Houthi%20OR%20Yanbu%20OR%20Jeddah%20OR%20Riyadh%20OR%20Dhahran%20OR%20Aramco%20OR%20pipeline%20OR%20drone%20OR%20missile%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-  "fetched_at": "2026-12-21T22:31:11Z",
-  "stale": true
+  "last_ok_at": "2026-12-22T03:50:39Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-21T22:31:12Z",
+  "fetched_at": "2026-12-22T03:50:40Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 32,
-  "baseline": 31,
-  "baseline_n": 17,
+  "count": 29,
+  "baseline": 24,
+  "baseline_n": 7,
   "tier": "정상",
   "history": {
-   "2026-09-23T05": 38,
    "2026-09-23T11": 39,
    "2026-09-23T16": 30,
    "2026-09-23T20": 29,
@@ -1791,14 +1746,15 @@
    "2026-12-20T23": 32,
    "2026-12-21T05": 16,
    "2026-12-21T14": 40,
-   "2026-12-21T22": 32
+   "2026-12-21T22": 32,
+   "2026-12-22T03": 29
   },
-  "last_ok_at": "2026-12-21T22:31:12Z"
+  "last_ok_at": "2026-12-22T03:50:40Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-21T22:31:12Z",
-  "last_ok_at": "2026-12-21T22:31:12Z"
+  "fetched_at": "2026-12-22T03:50:40Z",
+  "last_ok_at": "2026-12-22T03:50:40Z"
  }
 }
