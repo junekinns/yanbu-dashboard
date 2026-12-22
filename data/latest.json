@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:50:18Z",
+ "generated_at": "2026-12-22T11:23:13Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-22T03:50:18Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,13 +183,31 @@
   "last7d": 4,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-22T03:50:18Z"
+  "last_ok_at": "2026-12-22T03:50:18Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f84cbd7dee0>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-22T11:23:13Z",
+  "stale": true
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T03:50:37Z",
+  "fetched_at": "2026-12-22T11:24:13Z",
   "events": [
+   {
+    "date": "2026-12-22",
+    "time": "02:00",
+    "iso": "2026-12-22T02:00:11+03:00",
+    "city": "제다",
+    "type": "피격",
+    "weapon": "드론",
+    "lat": 21.49,
+    "lon": 39.19,
+    "title": "사우디 연합군 후티 드론, 제다 LPG 회사 공격",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIa2o2R3l1dGJHcF9sWWZDLXM1UksyRlRRek9Mc0E1UGdiSWV0d2l2cDl5SzNkODJhNmZ0dXBEeUN6Z0R3MGxMaFQxa1hrMjg5UEgzd2F4bjVkTThmUVMxU2d6UHRDc0F4aXlNadIBWEFVX3lxTE9jOWlNZ1B5ZW1RNndPVFktejFSZy1vbDhGWHhMSF9QWmFtUkVhT3BaeVgwYVJ5TmQtd0E2cEVtUkVQcjFackhBM251VGplWERBak92MkJPSFc?oc=5",
+    "source": "SBS",
+    "outlets": 1
+   },
    {
     "date": "2026-12-21",
     "time": "12:15",
@@ -693,9 +708,9 @@
    },
    "제다": {
     "7d": {
-     "피격": 1
+     "피격": 2
     },
-    "total7d": 1,
+    "total7d": 2,
     "prev7d": {
      "피격": 4,
      "요격": 1
@@ -823,12 +838,12 @@
   "history_days": 28,
   "history_since": "2026-11-25",
   "today": "2026-12-22",
-  "last_ok_at": "2026-12-22T03:50:37Z"
+  "last_ok_at": "2026-12-22T11:24:13Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T03:50:38Z",
+  "fetched_at": "2026-12-22T11:24:14Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1306,26 +1321,26 @@
   "mentions7d": {
    "지잔": 11,
    "리야드": 8,
-   "타이프": 7,
    "카미스무샤이트": 7,
+   "타이프": 7,
    "제다": 6,
    "주베일": 4,
    "나즈란": 3
   },
-  "last_ok_at": "2026-12-22T03:50:38Z"
+  "last_ok_at": "2026-12-22T11:24:14Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T03:50:38Z",
+  "fetched_at": "2026-12-22T11:24:15Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-22T03:50:38Z"
+  "last_ok_at": "2026-12-22T11:24:15Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T03:50:39Z",
+  "fetched_at": "2026-12-22T11:24:15Z",
   "kr": [
    {
     "date": "2026-12-22",
@@ -1336,17 +1351,24 @@
    },
    {
     "date": "2026-12-22",
+    "published": "2026-12-22T02:05:04+00:00",
+    "source": "MBC",
+    "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeXhENmdrY21ReXZ5SGRqQnVncGFBMzdHYWd0MmNxNHJ1WG51TTBUcmdsenlrRUJCazVndDMwcFlJeGdLbkNFdkxSdkppbU4tb3k3Y1NBY1NpVGh4NVN1Zkd4a0ZEVGVjY1ZKR3Y1VlZURHBIQmfSAXZBVV95cUxQUmo1UFlGQ1lOQmhpNks2dFpkSXo5VEFGVGV4YkVSRVd0WFR2Q3R2aEJES043ak5ETXlsd05hUUQ1eDQzRXZaZ1Iza0tMVTJVTG1wa2dOUVM3S3BOb1hpMG9td1dOZXczaExmb19lT0owUXg3a29R?oc=5"
+   },
+   {
+    "date": "2026-12-22",
     "published": "2026-12-22T01:54:00+00:00",
     "source": "KBS",
     "title": "미국, 사우디에 위성 탄도 미사일 경보시스템 판매 승인",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nYnp5LWQ5MXNkUlhTblloNHZ5dzBrSjR6Smh4Vm0tLTVjQlFkOVNjNXFzSk93VWVQMnl3eXlZOUxXd0FDZnlIOWViSXVMVjVsVG9HQmR3UEhadlk?oc=5"
    },
    {
-    "date": "2026-12-22",
-    "published": "2026-12-22T01:27:41+00:00",
-    "source": "연합뉴스",
-    "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwamctLUVHZmpMc1NXWTByWEhfM0Z2T3dqS1VJWi1xemtPRmJ3LTc3OU1rRFBCUV96SWtOZWNKSGo3SFZXa2ZZOUlBQ1B4eE1yWEo2bWxMNldXLVXSAWBBVV95cUxQdnduSUc3djdTdDJ2ZExzQmFEMzRWb3Ryc2FoN0thYkR6TVhtbTNsNW9KZlkzTjNiRVR3cFczZnd5ZTRjZnVoNGh4TVJBMzNnYXpGandXZUptTkl6UUFqTnA?oc=5"
+    "date": "2026-12-21",
+    "published": "2026-12-21T23:00:11+00:00",
+    "source": "SBS",
+    "title": "사우디 연합군 후티 드론, 제다 LPG 회사 공격",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIa2o2R3l1dGJHcF9sWWZDLXM1UksyRlRRek9Mc0E1UGdiSWV0d2l2cDl5SzNkODJhNmZ0dXBEeUN6Z0R3MGxMaFQxa1hrMjg5UEgzd2F4bjVkTThmUVMxU2d6UHRDc0F4aXlNadIBWEFVX3lxTE9jOWlNZ1B5ZW1RNndPVFktejFSZy1vbDhGWHhMSF9QWmFtUkVhT3BaeVgwYVJ5TmQtd0E2cEVtUkVQcjFackhBM251VGplWERBak92MkJPSFc?oc=5"
    },
    {
     "date": "2026-12-21",
@@ -1354,65 +1376,57 @@
     "source": "뉴스1",
     "title": "후티, 사우디 홍해 연안 지잔항 공격…1명 숨지고 2명 다쳐",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MVnFUQkxFVE11aHlPRGh1ZDI3UEpLdGRnZVpnd19OZ3Bsa0k5Q3dCSy1hdndpTjZZSW5TQTBNZXREd2dTNWRkd1Izd0hvU3RNaUZENU9DUXhSdHkzZ0pWZjhR?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T10:25:36+00:00",
-    "source": "SBS",
-    "title": "사우디 자잔 항만 부두 피격…근로자 3명 사상",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXaW1aSHFiNHdlY1pqREh4N19na1BPVHJEODJXRnNjNko3a0xFZnJZNVBUZVFudjNGaktxSE5iVXprNkZEbS1wRHUyOTMySnlYdnNRVl9hY0FFQjM0U3VuTHRIWEVrQmRrVEE?oc=5"
    }
   ],
   "en": [
    {
     "date": "2026-12-22",
-    "published": "2026-12-22T02:30:03+00:00",
-    "source": "Bloomberg",
-    "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ?oc=5"
+    "published": "2026-12-22T09:17:41+00:00",
+    "source": "Al Jazeera",
+    "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5"
    },
    {
-    "date": "2026-12-21",
-    "published": "2026-12-21T15:09:08+00:00",
+    "date": "2026-12-22",
+    "published": "2026-12-22T08:10:32+00:00",
+    "source": "Reuters",
+    "title": "Most Gulf bourses in red as investors grow wary of maritime risks, Saudi-Houthi conflict",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T06:41:00+00:00",
+    "source": "Bloomberg",
+    "title": "US Clears $12 Billion Sale of Missile Warning Systems to Saudi Arabia",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lCZnBIc240M2xVS0dBVklpbmRDeGQwZXVsQW1CUTRoTmtoTlJzSlMxQUd3eFpzajNpd1I4NjlTRUFxOGRCd0ZfZXVLZ0tLOFg1SzVvOHhpTEo0T3dFN0h2TlllUTlJY1dBWmFLdUdFM3NDOE8tTXI1eU9RVU1QTnZVSGh6Um95SDNXTUJfZHNKRXlXVGUxQ0dYaC1La0tOcUg2UjQxVlZfYWtyWi1TRjJ3QQ?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T06:09:40+00:00",
+    "source": "Arab News",
+    "title": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJHZjduYk5heWdzYW5BT3NrWlEzd3dvSFg4aEg1dzZsSWxucTdwckJlZV96dGF4NGxmc2xmVzdHV1RSTHFscEZ2RkU4bmlwRUhUbmVfRklFeTJ1WmRRbGdMbkRhTm45ZDRROHZoWVA2alo4WHY0UmY0NmFpZ3ZhbTZFQVlLV20zZjJoOU11ODk2b2hRY1ZmcGdMaDlubVdVUzRxNVRIVHN4cFVYZExUalFrZFhnVmJFbUFmcnVKbk5heVU?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T05:35:18+00:00",
     "source": "Reuters",
     "title": "Saudi crude oil exports hit eight-month high in October, data shows",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T11:24:48+00:00",
-    "source": "Bloomberg",
-    "title": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5"
-   },
-   {
-    "date": "2026-12-21",
-    "published": "2026-12-21T02:25:28+00:00",
-    "source": "Al Jazeera",
-    "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk?oc=5"
-   },
-   {
-    "date": "2026-12-20",
-    "published": "2026-12-20T16:07:42+00:00",
-    "source": "Reuters",
-    "title": "Yemen's Houthis hit Saudi gas company with drone",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-22T03:50:39Z"
+  "last_ok_at": "2026-12-22T11:24:15Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T03:50:40Z",
+  "fetched_at": "2026-12-22T11:24:16Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 29,
-  "baseline": 24,
-  "baseline_n": 7,
+  "count": 38,
+  "baseline": 25,
+  "baseline_n": 5,
   "tier": "정상",
   "history": {
-   "2026-09-23T11": 39,
    "2026-09-23T16": 30,
    "2026-09-23T20": 29,
    "2026-09-23T23": 47,
@@ -1747,14 +1761,15 @@
    "2026-12-21T05": 16,
    "2026-12-21T14": 40,
    "2026-12-21T22": 32,
-   "2026-12-22T03": 29
+   "2026-12-22T03": 29,
+   "2026-12-22T11": 38
   },
-  "last_ok_at": "2026-12-22T03:50:40Z"
+  "last_ok_at": "2026-12-22T11:24:16Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-22T03:50:40Z",
-  "last_ok_at": "2026-12-22T03:50:40Z"
+  "fetched_at": "2026-12-22T11:24:16Z",
+  "last_ok_at": "2026-12-22T11:24:16Z"
  }
 }
