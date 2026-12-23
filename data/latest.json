@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:11:03Z",
+ "generated_at": "2026-12-23T00:22:15Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:03Z",
+  "fetched_at": "2026-12-23T00:22:15Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,15 +183,15 @@
     "summary": "ㅇ 사우디 주도 아랍연합군은 12.16(수) 밤 자잔 소재 발전소가 후티 반군의 발사체에 피격되었다고 발표하였습니다. 한편, 후티 반군은 사우디 남부지역에 대한 공격을 지속하며 젯다항 등 원거리의 사우디 주요 인프라에 대해서도 위협을 이어오고 있습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민…"
    }
   ],
-  "last7d": 4,
-  "baseline": 3.0,
+  "last7d": 3,
+  "baseline": 4.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-22T19:11:03Z"
+  "last_ok_at": "2026-12-23T00:22:15Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:24Z",
+  "fetched_at": "2026-12-23T00:22:36Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -205,7 +205,7 @@
     "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEZzZBWVZpcUw4RnVCNWR3LWRZXzNhOGlaVkZUQjRUMi05UTRnNFFkaVpXWHlocVBMdkc1emU4UHIxb2E3Y1AtemRUMXM0cXdfSkVnakZEMTE0eU3SAWBBVV95cUxORzFGdFkybWlIb0E5bFd1RlM0ZFNscGRVMFBKSURZV0xzOFBpM2NDcVpkc2xFdWpzeEJoNldTN0xZUm1JUDFuTDA3VjN0SlI3R3o1R1ltNnBNcm5NWE5tQzI?oc=5",
     "source": "연합뉴스",
-    "outlets": 1
+    "outlets": 2
    },
    {
     "date": "2026-12-22",
@@ -725,10 +725,10 @@
     },
     "total7d": 2,
     "prev7d": {
-     "피격": 4,
+     "피격": 3,
      "요격": 1
     },
-    "prev_total": 5
+    "prev_total": 4
    },
    "메디나": {
     "7d": {},
@@ -762,15 +762,15 @@
    },
    "리야드": {
     "7d": {
-     "피격": 2,
-     "요격": 1
+     "피격": 2
     },
-    "total7d": 3,
+    "total7d": 2,
     "prev7d": {
-     "피격": 4,
-     "공습": 2
+     "요격": 1,
+     "피격": 3,
+     "공습": 1
     },
-    "prev_total": 6
+    "prev_total": 5
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -822,12 +822,14 @@
    },
    "지잔": {
     "7d": {
-     "피격": 4,
+     "피격": 3,
      "공습": 1
     },
-    "total7d": 5,
-    "prev7d": {},
-    "prev_total": 0
+    "total7d": 4,
+    "prev7d": {
+     "피격": 1
+    },
+    "prev_total": 1
    },
    "아브하": {
     "7d": {},
@@ -848,15 +850,15 @@
     "prev_total": 0
    }
   },
-  "history_days": 28,
+  "history_days": 29,
   "history_since": "2026-11-25",
-  "today": "2026-12-22",
-  "last_ok_at": "2026-12-22T19:11:24Z"
+  "today": "2026-12-23",
+  "last_ok_at": "2026-12-23T00:22:36Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:25Z",
+  "fetched_at": "2026-12-23T00:22:37Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1359,51 +1361,52 @@
     "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة 4:50م بعد قليل. http://t.me/army21ye",
     "text_ko": "예멘군이 사우디아라비아 심층 지역에서 수행한 여러 차례의 특수 군사 작전을 발표하는 중요한 성명이 곧 오후 4시 50분에 있을 예정입니다. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4228"
-   },
-   {
-    "time": "2026-12-08 20:42",
-    "iso": "2026-12-08T20:42:57+03:00",
-    "places": [],
-    "text_ar": "قواتنا المسلحة تدعو إلى إخلاء برج المملكة فوراً وتدعو كل الساكنين في محيطه إلى الابتعاد عنه حرصا على سلامتهم، كونه أصبح هدفا مشروعا لقواتنا رداً على الجرائم التي يرتكبها العدو السعودي بحق أبناء شعبنا اليمني العزيز. http://t.me/army21ye",
-    "text_ko": "우리 군은 킹덤 타워를 즉시 철수할 것을 촉구하고, 사우디아라비아 적군이 사랑하는 예멘 국민에게 저지른 범죄에 대한 대응으로 우리 군의 정당한 공격 목표가 되었기 때문에 안전을 위해 주변에 거주하는 모든 주민에게 타워에서 멀리 떨어질 것을 촉구합니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4226"
-   },
-   {
-    "time": "2026-12-08 20:02",
-    "iso": "2026-12-08T20:02:45+03:00",
-    "places": [
-     "타이프",
-     "지잔",
-     "카미스무샤이트"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 133 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج والحديدة وصعدة والجوف والضالع والبيضاء وحجة وذلك من خلال طائرات \"F-15\" و \"تايفون\" و \"F-16\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من جيزان وخلفت شهداء وجرحى من المدنيين. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7087 غارة…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15, 타이푼 및 F-16 전투기를 동원하여 수도 사나, 타이즈, 라흐즈, 호데이다, 사다, 자우프, 달레, 바이다, 하자 주에 위치한 민간 시설을 대상으로 133회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기를 통해 이루어졌으며, 지잔에서 발사된 미사일 공격도 있었습니다. 이로 인해 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 7,087회에 달한다.",
-    "url": "https://t.me/army21ye/4225"
    }
   ],
   "mentions7d": {
-   "카미스무샤이트": 9,
    "지잔": 9,
-   "타이프": 8,
+   "카미스무샤이트": 8,
+   "타이프": 7,
    "리야드": 5,
-   "나즈란": 3,
-   "제다": 2
+   "제다": 2,
+   "나즈란": 2
   },
-  "last_ok_at": "2026-12-22T19:11:25Z"
+  "last_ok_at": "2026-12-23T00:22:37Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:37Z",
+  "fetched_at": "2026-12-23T00:22:37Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-22T19:11:37Z"
+  "last_ok_at": "2026-12-23T00:22:37Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:37Z",
+  "fetched_at": "2026-12-23T00:22:37Z",
   "kr": [
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T21:08:59+00:00",
+    "source": "연합뉴스",
+    "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T20:19:27+00:00",
+    "source": "뉴스1",
+    "title": "유가 3%대 급등, 3주래 최고…후티 사우디 석유시설 공격·호르무즈 긴장 고조",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxZ2xtcnp3UkhFUjNTLUNEajFaOFFVMERuQm04OWFLb3NGVlpvbUk5NzhsTjN6SWVGQnJzYWtJeDJHbmtpbnp3ak1Idm5UNWRWaEJ4Q1g3Qldxd3VqXzR4V2hncGltX28?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T18:49:35+00:00",
+    "source": "MBC",
+    "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZU1EdmZaMWhnRUlra2JYbHdzVDU4eWNGdVl2TnBfRmJHYlltM212bndxcldaYXF6akJRWG5YUmFBRDcwbl9pUGJPWGFYanEyMkdxaDJUdDR3ZG9SSzcxbHc4ZjF5NEFqdC1XRzRFWHItV0phMXfSAXZBVV95cUxPY0xCM2dyLWlIRmJ1ZkZwdjZld2QwSjF1Z3FDSVpmUng4YWtLTG1SSUhxOHpUVklXcFNrbFh6UWJRNzhmRGotV3ZiNDhYMC1kd1B0MHA0OWlKU0EzNGtiM0c3MG5Ndm9sNkJvcjhiQkoyeXRHa0F3?oc=5"
+   },
    {
     "date": "2026-12-22",
     "published": "2026-12-22T16:14:24+00:00",
@@ -1417,30 +1420,16 @@
     "source": "SBS",
     "title": "후티 반군 \"사우디 아람코, 가스 플랜트, 항구 등 타격\"",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObW1Pc1ItUjR0RUpCWjctRVcxWUN5dFRhaExLaXJzY1dWWEtmdXFMUS1uZjlFQlhXVURzejRkcXRTOG1iUW9MbDdPRG9FdGVUZFFPTXRYSC1ucVFKWnBHaDJ4bDhfODFBd2EzS29Gb0FlQkFfVnpCU2R2bGZUbjhkZVVEQW9xVGM?oc=5"
-   },
-   {
-    "date": "2026-12-22",
-    "published": "2026-12-22T14:13:04+00:00",
-    "source": "연합뉴스",
-    "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEZzZBWVZpcUw4RnVCNWR3LWRZXzNhOGlaVkZUQjRUMi05UTRnNFFkaVpXWHlocVBMdkc1emU4UHIxb2E3Y1AtemRUMXM0cXdfSkVnakZEMTE0eU3SAWBBVV95cUxORzFGdFkybWlIb0E5bFd1RlM0ZFNscGRVMFBKSURZV0xzOFBpM2NDcVpkc2xFdWpzeEJoNldTN0xZUm1JUDFuTDA3VjN0SlI3R3o1R1ltNnBNcm5NWE5tQzI?oc=5"
-   },
-   {
-    "date": "2026-12-22",
-    "published": "2026-12-22T03:31:26+00:00",
-    "source": "뉴스1",
-    "title": "美, 사우디에 미사일경보·위성통신 체계 판매 승인…후티 대응 지원",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obGZ0Z0JjbHNna3hpUUpIdzJxdGpmNS1lanY2T0praVlwbkFJWmYtU2hIMHFudWRVdmFXNTF6YWFPMlV0cHFYVUxNcEVoSXZweTF5aVo4dG0?oc=5"
-   },
-   {
-    "date": "2026-12-22",
-    "published": "2026-12-22T02:05:04+00:00",
-    "source": "MBC",
-    "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeXhENmdrY21ReXZ5SGRqQnVncGFBMzdHYWd0MmNxNHJ1WG51TTBUcmdsenlrRUJCazVndDMwcFlJeGdLbkNFdkxSdkppbU4tb3k3Y1NBY1NpVGh4NVN1Zkd4a0ZEVGVjY1ZKR3Y1VlZURHBIQmfSAXZBVV95cUxQUmo1UFlGQ1lOQmhpNks2dFpkSXo5VEFGVGV4YkVSRVd0WFR2Q3R2aEJES043ak5ETXlsd05hUUQ1eDQzRXZaZ1Iza0tMVTJVTG1wa2dOUVM3S3BOb1hpMG9td1dOZXczaExmb19lT0owUXg3a29R?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T22:39:30+00:00",
+    "source": "Al Jazeera",
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0MyWjdJM2IycWhKbThrSVpOcWU5Y2RuUkt6dFkzSnRyTGNac2ZKY0ZXTm1oanBQZWRJZkZkNWNGUUptZUhhTFZWa3BhUUJSVmFsVl96dTE0MWhvQjk5elRjbGZPa2ZQT08teGZQeng1WERMeFJnSXNCaUoxcVBxdDh2N1hxSVZ5Q3FWb1NWUlFXdmpnaE9SaU1yM3E1T2JFWHRCZFYzLTh3NHFMYndjbXMxUdIBuAFBVV95cUxOMkhpeTFSSHVSYlRMY3lqWFNRLWtYZkd0ZTVPOTFTd09oT3IxMU9WekFmOURoaW5nSHY0LVBjUF8wMGxmOEF2NXYxdmpWRTlGemlMQXJsOE13ZmZWTDBLbUxMS3lOcHh1SGwxUG5XdVh4UTNOckR4WGRITEplS0lPU1ctUjE5RW1MSGdBUVZaWHNVcFNPcEN4TUt4NzZMb2RfLVhFNG44NElGTEt2dkd6c1F1NzBzYnRJ?oc=5"
+   },
    {
     "date": "2026-12-22",
     "published": "2026-12-22T17:11:51+00:00",
@@ -1464,32 +1453,24 @@
    },
    {
     "date": "2026-12-22",
-    "published": "2026-12-22T13:49:52+00:00",
-    "source": "Reuters",
-    "title": "Most Gulf bourses retreat, with regional conflict in focus",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5"
-   },
-   {
-    "date": "2026-12-22",
     "published": "2026-12-22T11:14:20+00:00",
     "source": "Bloomberg",
     "title": "US Clears $12 Billion Sale of Missile Warning Systems to Saudi Arabia",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2lCZnBIc240M2xVS0dBVklpbmRDeGQwZXVsQW1CUTRoTmtoTlJzSlMxQUd3eFpzajNpd1I4NjlTRUFxOGRCd0ZfZXVLZ0tLOFg1SzVvOHhpTEo0T3dFN0h2TlllUTlJY1dBWmFLdUdFM3NDOE8tTXI1eU9RVU1QTnZVSGh6Um95SDNXTUJfZHNKRXlXVGUxQ0dYaC1La0tOcUg2UjQxVlZfYWtyWi1TRjJ3QQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-22T19:11:37Z"
+  "last_ok_at": "2026-12-23T00:22:37Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-22T19:11:38Z",
+  "fetched_at": "2026-12-23T00:22:39Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 31,
-  "baseline": 26,
-  "baseline_n": 15,
+  "count": 45,
+  "baseline": 35,
+  "baseline_n": 19,
   "tier": "정상",
   "history": {
-   "2026-09-23T20": 29,
    "2026-09-23T23": 47,
    "2026-09-24T04": 31,
    "2026-09-24T09": 35,
@@ -1824,14 +1805,15 @@
    "2026-12-21T22": 32,
    "2026-12-22T03": 29,
    "2026-12-22T11": 38,
-   "2026-12-22T19": 31
+   "2026-12-22T19": 31,
+   "2026-12-23T00": 45
   },
-  "last_ok_at": "2026-12-22T19:11:38Z"
+  "last_ok_at": "2026-12-23T00:22:39Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-22T19:11:38Z",
-  "last_ok_at": "2026-12-22T19:11:38Z"
+  "fetched_at": "2026-12-23T00:22:39Z",
+  "last_ok_at": "2026-12-23T00:22:39Z"
  }
 }
