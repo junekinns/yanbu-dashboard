@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:25:51Z",
+ "generated_at": "2026-12-25T10:16:33Z",
  "pinned": [
   "얀부",
   "제다",
@@ -186,13 +186,13 @@
   "last_ok_at": "2026-12-24T16:22:25Z",
   "stale": true,
   "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fdff5a75d90>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-25T02:25:51Z"
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fdef2175e20>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-25T10:16:33Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T02:26:52Z",
+  "fetched_at": "2026-12-25T10:17:34Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -853,12 +853,12 @@
   "history_days": 31,
   "history_since": "2026-11-25",
   "today": "2026-12-25",
-  "last_ok_at": "2026-12-25T02:26:52Z"
+  "last_ok_at": "2026-12-25T10:17:34Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T02:26:53Z",
+  "fetched_at": "2026-12-25T10:17:34Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1344,20 +1344,21 @@
    "얀부": 1,
    "나즈란": 1
   },
-  "last_ok_at": "2026-12-25T02:26:53Z"
+  "last_ok_at": "2026-12-25T10:17:34Z"
  },
  "firms": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-25T02:26:53Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-25T02:26:53Z"
+  "last_ok_at": "2026-12-25T02:26:53Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='firms.modaps.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv (Caused by NewConnectionError(\"HTTPSConnection(host='firms.modaps.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "fetched_at": "2026-12-25T10:17:35Z",
+  "stale": true
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T02:26:54Z",
+  "fetched_at": "2026-12-25T10:18:35Z",
   "kr": [
    {
     "date": "2026-12-23",
@@ -1382,20 +1383,27 @@
    },
    {
     "date": "2026-12-22",
-    "published": "2026-12-22T19:18:00+00:00",
-    "source": "SBS",
-    "title": "후티 사우디 리야드의 아람코·지잔항 등 3곳에 보복 타격",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92bW9Td1Z3bkFNbG9BYzF0YThZazVHRDFHZTQ0QVJSYlgwa0R1RWRPR2dRVlRlcElyeHZIX2l1Y2dQSkhSWTJ6Zl82UG1DWWliQ1c40gFYQVVfeXFMT2dhYzFsc1VQRktnVE1FcWRHNlZEUnotLVR3R3RxbE12clVpTS03NjlVaG10M2oxc0hydFJjMjB5LUVjSDljYzZ6eGRhQVV1aDVOTm9Ha04xcg?oc=5"
-   },
-   {
-    "date": "2026-12-22",
     "published": "2026-12-22T18:49:35+00:00",
     "source": "MBC",
     "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZU1EdmZaMWhnRUlra2JYbHdzVDU4eWNGdVl2TnBfRmJHYlltM212bndxcldaYXF6akJRWG5YUmFBRDcwbl9pUGJPWGFYanEyMkdxaDJUdDR3ZG9SSzcxbHc4ZjF5NEFqdC1XRzRFWHItV0phMXfSAXZBVV95cUxPY0xCM2dyLWlIRmJ1ZkZwdjZld2QwSjF1Z3FDSVpmUng4YWtLTG1SSUhxOHpUVklXcFNrbFh6UWJRNzhmRGotV3ZiNDhYMC1kd1B0MHA0OWlKU0EzNGtiM0c3MG5Ndm9sNkJvcjhiQkoyeXRHa0F3?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "published": "2026-12-22T16:14:24+00:00",
+    "source": "뉴스1",
+    "title": "예멘 사나 빈민 캠프 피격, 17명 사망…후티·정부군 책임 공방",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSGVYTVVqUndyQ2xXaWhGeUwtZERqWEpQdWE4c21xQUlwMVE4WmVGeXlqSlEzMTB3U0VOMzFwR2J2NTZDcHdSWFMyZWh6STdlSlBPNTZ0SFozN0llWkN6R0ZR?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-24",
+    "published": "2026-12-24T15:16:50+00:00",
+    "source": "Arab News",
+    "title": "Saudi crown prince receives FIFA president in Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2J4dWpaQ3d1VkxUZUZEVXBGZFR5T05aS3l1d2tkTnotOVFkTm9HTzJVMnFvLUlFOV9VOXZxUFJ0NHR1aGY3MmlHUXFCMEhfRGh1cm5jWFFlUmVVS0FKQ1FkMUlQUV9YSGVsWExma3hOLXc5bUt2aFVFaTEtZFRBRlF6N2ZySzlwN2dXZ0k1X3E4ZFRMTWMxaWt2UlNJbFk?oc=5"
+   },
    {
     "date": "2026-12-24",
     "published": "2026-12-24T04:49:30+00:00",
@@ -1412,13 +1420,6 @@
    },
    {
     "date": "2026-12-23",
-    "published": "2026-12-23T12:01:43+00:00",
-    "source": "Arab News",
-    "title": "Saudi crown prince receives Uzbek official in Riyadh",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczUtNTd5WlVSU1E0VklKcFpZYTZGbHR5ZDhTTVhGWWZKQVFGQ0h3cGV6R09RdC1rcUJZVW5LaXdJQmxuN0ZOaDBVODB2V1VKQ19FejFWQVAwS19hQjNSc1dWQjA4QTZsaHp4QTZtN0xfbEctMnNGX0hvbTRZdGxpbVhtX185UUJwRnhyUnR3eVMtVE9kRTNxTVpKS3FfUzQ?oc=5"
-   },
-   {
-    "date": "2026-12-23",
     "published": "2026-12-23T10:50:36+00:00",
     "source": "Euronews",
     "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
@@ -1432,19 +1433,18 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTBVNEFBaHRPUUJ2bUdsb3Y3cTdYVDRhUDZDeU9hV2xBYjdlV2w4VWx3YUFYRjdILTlQemE3QXpEZVNxU3hxWTczR2E5VUQ2SWdIZ2VERnc0UHgyRU5pYWk5Z0F1TmN2MGxlS3Uza1NGYnpFWUNYUmVxRHVPSE1SQ1FyeXNtSG9VWmlISmlhaXZFQ2tpazR0SE5GNGZJY0lRdFpBVGdGcU1ZWFVSQUJDNw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-25T02:26:54Z"
+  "last_ok_at": "2026-12-25T10:18:35Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T02:26:55Z",
+  "fetched_at": "2026-12-25T10:18:36Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 31,
-  "baseline": 33.0,
-  "baseline_n": 8,
+  "count": 27,
+  "baseline": 31.5,
+  "baseline_n": 12,
   "tier": "정상",
   "history": {
-   "2026-09-25T13": 30,
    "2026-09-25T18": 30,
    "2026-09-25T22": 42,
    "2026-09-26T01": 29,
@@ -1779,14 +1779,15 @@
    "2026-12-24T08": 39,
    "2026-12-24T16": 52,
    "2026-12-24T21": 33,
-   "2026-12-25T02": 31
+   "2026-12-25T02": 31,
+   "2026-12-25T10": 27
   },
-  "last_ok_at": "2026-12-25T02:26:55Z"
+  "last_ok_at": "2026-12-25T10:18:36Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-25T02:26:55Z",
-  "last_ok_at": "2026-12-25T02:26:55Z"
+  "fetched_at": "2026-12-25T10:18:36Z",
+  "last_ok_at": "2026-12-25T10:18:36Z"
  }
 }
