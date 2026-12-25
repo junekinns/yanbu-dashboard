@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:16:33Z",
+ "generated_at": "2026-12-25T17:38:53Z",
  "pinned": [
   "얀부",
   "제다",
@@ -186,13 +186,13 @@
   "last_ok_at": "2026-12-24T16:22:25Z",
   "stale": true,
   "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fdef2175e20>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-25T10:16:33Z"
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f2a5a0fddc0>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-25T17:38:53Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T10:17:34Z",
+  "fetched_at": "2026-12-25T17:39:54Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -853,14 +853,27 @@
   "history_days": 31,
   "history_since": "2026-11-25",
   "today": "2026-12-25",
-  "last_ok_at": "2026-12-25T10:17:34Z"
+  "last_ok_at": "2026-12-25T17:39:54Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T10:17:34Z",
+  "fetched_at": "2026-12-25T17:39:55Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-25 19:25",
+    "iso": "2026-12-25T19:25:41+03:00",
+    "places": [
+     "타이프",
+     "지잔",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 135 غارة جوية وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة والضالع وإب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وجيزان وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9297 غا…",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4294"
+   },
    {
     "time": "2026-12-24 17:06",
     "iso": "2026-12-24T17:06:13+03:00",
@@ -1335,37 +1348,43 @@
    }
   ],
   "mentions7d": {
-   "지잔": 10,
-   "리야드": 7,
-   "카미스무샤이트": 7,
-   "타이프": 6,
+   "카미스무샤이트": 8,
+   "타이프": 7,
+   "지잔": 7,
+   "리야드": 3,
+   "나즈란": 2,
    "제다": 2,
    "메디나": 1,
-   "얀부": 1,
-   "나즈란": 1
+   "얀부": 1
   },
-  "last_ok_at": "2026-12-25T10:17:34Z"
+  "last_ok_at": "2026-12-25T17:39:55Z"
  },
  "firms": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-25T17:39:56Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-25T02:26:53Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='firms.modaps.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv (Caused by NewConnectionError(\"HTTPSConnection(host='firms.modaps.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-  "fetched_at": "2026-12-25T10:17:35Z",
-  "stale": true
+  "last_ok_at": "2026-12-25T17:39:56Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T10:18:35Z",
+  "fetched_at": "2026-12-25T17:39:56Z",
   "kr": [
+   {
+    "date": "2026-12-24",
+    "published": "2026-12-24T07:36:36+00:00",
+    "source": "뉴시스",
+    "title": "2027 사우디 아시안컵 축구 개막 1년 앞…\"대회 준비 착착\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbG54cS11aXdrZHdsY2Q5OUZOQlVSa01xZ04yOGFCZ2ZYZXpiU1RFekdUNHFSbjF5YnVLa24xX3pUZ2ZsSUVWYlZKS1lZSmlOdC1wX0QwdjFZMWRHdVF5StIBeEFVX3lxTE5OTUJsOGw1OXo0ZFRiWFJmeFI3bDM4bDRJUFZ6MGpVZHRfdUZhYWNMcVdVN1pQZEJGaGxmd2tJbFRla0s0MTNlZy1Ib3RmRXh0a0hnRXdiVnprbTdJSXkxWThRaUhTeUk2QzJEcFBFYXlqOHBwekRGRA?oc=5"
+   },
    {
     "date": "2026-12-23",
     "published": "2026-12-23T22:48:55+00:00",
     "source": "뉴시스",
     "title": "예멘 후티군, \"사우디의 사나 공습으로 1명 죽고 11명 부상 \"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxb09fQ2F2dEIyaVExd2hWWGcwTkxHVXRmWFBaaW5fWnpfRlVoUWdHbl9Jc2dSckxjNmhqcTVlYkYwa25uWF82aURKVC1vbFhxbzg1encycE5iNy1LTVJWNNIBeEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWtIBeEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWg?oc=5"
    },
    {
     "date": "2026-12-22",
@@ -1387,29 +1406,22 @@
     "source": "MBC",
     "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZU1EdmZaMWhnRUlra2JYbHdzVDU4eWNGdVl2TnBfRmJHYlltM212bndxcldaYXF6akJRWG5YUmFBRDcwbl9pUGJPWGFYanEyMkdxaDJUdDR3ZG9SSzcxbHc4ZjF5NEFqdC1XRzRFWHItV0phMXfSAXZBVV95cUxPY0xCM2dyLWlIRmJ1ZkZwdjZld2QwSjF1Z3FDSVpmUng4YWtLTG1SSUhxOHpUVklXcFNrbFh6UWJRNzhmRGotV3ZiNDhYMC1kd1B0MHA0OWlKU0EzNGtiM0c3MG5Ndm9sNkJvcjhiQkoyeXRHa0F3?oc=5"
-   },
-   {
-    "date": "2026-12-22",
-    "published": "2026-12-22T16:14:24+00:00",
-    "source": "뉴스1",
-    "title": "예멘 사나 빈민 캠프 피격, 17명 사망…후티·정부군 책임 공방",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVSGVYTVVqUndyQ2xXaWhGeUwtZERqWEpQdWE4c21xQUlwMVE4WmVGeXlqSlEzMTB3U0VOMzFwR2J2NTZDcHdSWFMyZWh6STdlSlBPNTZ0SFozN0llWkN6R0ZR?oc=5"
    }
   ],
   "en": [
-   {
-    "date": "2026-12-24",
-    "published": "2026-12-24T15:16:50+00:00",
-    "source": "Arab News",
-    "title": "Saudi crown prince receives FIFA president in Riyadh",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2J4dWpaQ3d1VkxUZUZEVXBGZFR5T05aS3l1d2tkTnotOVFkTm9HTzJVMnFvLUlFOV9VOXZxUFJ0NHR1aGY3MmlHUXFCMEhfRGh1cm5jWFFlUmVVS0FKQ1FkMUlQUV9YSGVsWExma3hOLXc5bUt2aFVFaTEtZFRBRlF6N2ZySzlwN2dXZ0k1X3E4ZFRMTWMxaWt2UlNJbFk?oc=5"
-   },
    {
     "date": "2026-12-24",
     "published": "2026-12-24T04:49:30+00:00",
     "source": "Al Jazeera",
     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5"
+   },
+   {
+    "date": "2026-12-23",
+    "published": "2026-12-23T14:03:46+00:00",
+    "source": "Arab News",
+    "title": "Saudi Steel Pipe signs $46m contract with Aramco for oil, gas pipes",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVndMWjVrOWJtX1kybld5SGhhQUV3TzVRU2Y1MWxEc25uOFhDVTlmcW1sblNScHpmVjI3aS16aGpyRGpHU3N1UklsaS1FNGlMdUpRd3ltN3NjUXAtb2hUWS0tWjczQVJqb29mX1VOanpVUlp2eW9TWmxnMzhxRGtMRjh1Wi15NEYxeUZXS3dvLTh3ZUVmY3BKMUdTWnAxd0RoRERURzNJNEtGN3M?oc=5"
    },
    {
     "date": "2026-12-23",
@@ -1433,19 +1445,18 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTBVNEFBaHRPUUJ2bUdsb3Y3cTdYVDRhUDZDeU9hV2xBYjdlV2w4VWx3YUFYRjdILTlQemE3QXpEZVNxU3hxWTczR2E5VUQ2SWdIZ2VERnc0UHgyRU5pYWk5Z0F1TmN2MGxlS3Uza1NGYnpFWUNYUmVxRHVPSE1SQ1FyeXNtSG9VWmlISmlhaXZFQ2tpazR0SE5GNGZJY0lRdFpBVGdGcU1ZWFVSQUJDNw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-25T10:18:35Z"
+  "last_ok_at": "2026-12-25T17:39:56Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T10:18:36Z",
+  "fetched_at": "2026-12-25T17:39:57Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 27,
-  "baseline": 31.5,
-  "baseline_n": 12,
+  "count": 36,
+  "baseline": 28.0,
+  "baseline_n": 14,
   "tier": "정상",
   "history": {
-   "2026-09-25T18": 30,
    "2026-09-25T22": 42,
    "2026-09-26T01": 29,
    "2026-09-26T07": 30,
@@ -1780,14 +1791,15 @@
    "2026-12-24T16": 52,
    "2026-12-24T21": 33,
    "2026-12-25T02": 31,
-   "2026-12-25T10": 27
+   "2026-12-25T10": 27,
+   "2026-12-25T17": 36
   },
-  "last_ok_at": "2026-12-25T10:18:36Z"
+  "last_ok_at": "2026-12-25T17:39:57Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-25T10:18:36Z",
-  "last_ok_at": "2026-12-25T10:18:36Z"
+  "fetched_at": "2026-12-25T17:39:57Z",
+  "last_ok_at": "2026-12-25T17:39:57Z"
  }
 }
