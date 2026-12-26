@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:44:55Z",
+ "generated_at": "2026-12-26T02:54:15Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:44:55Z",
+  "fetched_at": "2026-12-26T02:54:15Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 2,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-25T22:44:55Z"
+  "last_ok_at": "2026-12-26T02:54:15Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:45:15Z",
+  "fetched_at": "2026-12-26T02:54:36Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -824,12 +824,12 @@
   "history_days": 31,
   "history_since": "2026-11-26",
   "today": "2026-12-26",
-  "last_ok_at": "2026-12-25T22:45:15Z"
+  "last_ok_at": "2026-12-26T02:54:36Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:45:16Z",
+  "fetched_at": "2026-12-26T02:54:37Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1289,28 +1289,28 @@
   ],
   "mentions7d": {
    "카미스무샤이트": 7,
-   "타이프": 6,
    "지잔": 6,
+   "타이프": 6,
    "리야드": 3,
    "나즈란": 2,
    "제다": 2,
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-25T22:45:16Z"
+  "last_ok_at": "2026-12-26T02:54:37Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:45:18Z",
+  "fetched_at": "2026-12-26T02:54:38Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-25T22:45:18Z"
+  "last_ok_at": "2026-12-26T02:54:38Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:45:19Z",
+  "fetched_at": "2026-12-26T02:54:38Z",
   "kr": [
    {
     "date": "2026-12-25",
@@ -1351,7 +1351,14 @@
   "en": [
    {
     "date": "2026-12-25",
-    "published": "2026-12-25T21:22:30+00:00",
+    "published": "2026-12-25T21:42:28+00:00",
+    "source": "Arab News",
+    "title": "Saudi Arabia condemns drone attacks on Kuwait",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3dURTdHaDZQYUNhSTc2eldVbmplUEpFTF91WWpzeDBXOGVpMlprejFDRC1sVnQwX0k4d1pSYUE1NWFRSUhVMko2dXBLaGhyZFpmcDI3T0FTamxid0hZTk85SzlhYWFpMG91ZjBwWURJeHhLbGRWTXp6alRrT25mVnROTDM3RjBWXzFKeWtBWVFQMnBUM2c?oc=5"
+   },
+   {
+    "date": "2026-12-25",
+    "published": "2026-12-25T21:24:18+00:00",
     "source": "Al Jazeera",
     "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5"
@@ -1365,39 +1372,31 @@
    },
    {
     "date": "2026-12-23",
+    "published": "2026-12-23T14:03:46+00:00",
+    "source": "Arab News",
+    "title": "Saudi Steel Pipe signs $46m contract with Aramco for oil, gas pipes",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVndMWjVrOWJtX1kybld5SGhhQUV3TzVRU2Y1MWxEc25uOFhDVTlmcW1sblNScHpmVjI3aS16aGpyRGpHU3N1UklsaS1FNGlMdUpRd3ltN3NjUXAtb2hUWS0tWjczQVJqb29mX1VOanpVUlp2eW9TWmxnMzhxRGtMRjh1Wi15NEYxeUZXS3dvLTh3ZUVmY3BKMUdTWnAxd0RoRERURzNJNEtGN3M?oc=5"
+   },
+   {
+    "date": "2026-12-23",
     "published": "2026-12-23T12:04:58+00:00",
     "source": "Bloomberg",
     "title": "Saudi Arabia Set to Sell Stakes in Two More Local Football Clubs",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlFBdkRiNTV1eWtBeDJBelZFeEhVQnFrcXQwWEliQ3loQldMRTRzS1JndXBGem1yVWc2WUxkWk15LXBuZWRnZDF5YzRTUHRBM2JQbWRtMFM5SEhsMDhuUHVZMHJsSFJtaGdrUTNoWUViRjdhaHdzb1pod0M1YU5RaF9TaThsd2xpV0gtSGlUZURWOVB0WFVBZlFjRmN0VFRQSWxkZzE3ajUxMnAyVm5qTDIxR1dVN1JpcU5WQkZ3?oc=5"
-   },
-   {
-    "date": "2026-12-23",
-    "published": "2026-12-23T10:50:36+00:00",
-    "source": "Euronews",
-    "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5"
-   },
-   {
-    "date": "2026-12-23",
-    "published": "2026-12-23T03:07:02+00:00",
-    "source": "The Guardian",
-    "title": "Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWg4ZEZLd2d6ZkNrSV9rQnBtaVpmd09vTnBILXNFUFh6ajBYX1RhVlFUSVB6US1lUEItbTQ2UGxLOTRoaXBiYmZvTTltcXRSUWgtZW1RQ2dld2lFLV9Va2hiS1FyTHhWdnVSVF9tMERTcjJtVWdhMEdpcW9BWHZ2Ym5uc2hFdHlTenBBcW9MMFFLYVJyMjNTcG9oNA?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-25T22:45:19Z"
+  "last_ok_at": "2026-12-26T02:54:38Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-25T22:45:20Z",
+  "fetched_at": "2026-12-26T02:54:39Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 33,
-  "baseline": 30.0,
-  "baseline_n": 16,
+  "count": 31,
+  "baseline": 32,
+  "baseline_n": 9,
   "tier": "정상",
   "history": {
-   "2026-09-26T01": 29,
    "2026-09-26T07": 30,
    "2026-09-26T13": 45,
    "2026-09-26T17": 41,
@@ -1732,14 +1731,15 @@
    "2026-12-25T02": 31,
    "2026-12-25T10": 27,
    "2026-12-25T17": 36,
-   "2026-12-25T22": 33
+   "2026-12-25T22": 33,
+   "2026-12-26T02": 31
   },
-  "last_ok_at": "2026-12-25T22:45:20Z"
+  "last_ok_at": "2026-12-26T02:54:39Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-25T22:45:20Z",
-  "last_ok_at": "2026-12-25T22:45:20Z"
+  "fetched_at": "2026-12-26T02:54:39Z",
+  "last_ok_at": "2026-12-26T02:54:39Z"
  }
 }
