@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:15:29Z",
+ "generated_at": "2026-12-26T20:46:55Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-26T20:46:55Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,16 +186,12 @@
   "last7d": 2,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-26T02:54:15Z",
-  "stale": true,
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fbc5a775e20>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-26T16:15:29Z"
+  "last_ok_at": "2026-12-26T20:46:55Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T16:16:29Z",
+  "fetched_at": "2026-12-26T20:47:14Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -825,14 +824,26 @@
   "history_days": 31,
   "history_since": "2026-11-26",
   "today": "2026-12-26",
-  "last_ok_at": "2026-12-26T16:16:29Z"
+  "last_ok_at": "2026-12-26T20:47:14Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T16:16:30Z",
+  "fetched_at": "2026-12-26T20:47:15Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-26 20:11",
+    "iso": "2026-12-26T20:11:05+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 197 غارة جوية وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج والبيضاء وإب وعمران وحجة وصعدة والحديدة والمحويت والضالع والجوف وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء الت…",
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 동원하여 수도 사나, 타이즈, 라흐즈, 바이다, 이브, 이므란, 하자, 사다, 호데이다, 마흐위트, 달레, 자우프 주에 있는 민간 시설을 대상으로 197회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일에 의해 이루어졌으며, 그 결과 여성과 어린이를 포함한 수십 명의 순교자와 부상자가 발생했습니다. 침공이 시작된 이래 사우디아라비아-미국 연합군의 공습 총계는...",
+    "url": "https://t.me/army21ye/4296"
+   },
    {
     "time": "2026-12-26 15:38",
     "iso": "2026-12-26T15:38:46+03:00",
@@ -841,7 +852,7 @@
      "카미스무샤이트"
     ],
     "text_ar": "ردا على استهداف محطات الكهرباء والمجازر الوحشية التي يرتكبها العدو السعودي المجرم بحق أبناء شعبنا العظيم نفذت قواتنا المسلحة بعون الله ثلاث عمليات عسكرية نوعية: العملية الأولى استهدفت محطة الكهرباء رقم (8) في عاصمة العدو السعودي الرياض وكانت الإصابة مباشرة ودقيقة وخلفت أضراراً كبيرةً فيها. العملية الثانية استهدفت محطة الكهرباء رقم (5) في عاصمة العدو السعودي الرياض وكانت الإصابة مباشرة بفضل الله وأ…",
-    "text_ko": null,
+    "text_ko": "사우디아라비아의 범죄적인 적이 우리 위대한 국민을 상대로 저지른 발전소 공격과 잔혹한 학살에 대응하여, 우리 군대는 하나님의 도움으로 세 차례의 특수 군사 작전을 수행했습니다. 첫 번째 작전은 사우디아라비아의 수도 리야드에 위치한 8번 발전소를 목표로 하였으며, 공격은 정확하고 직접적으로 이루어져 큰 피해를 입혔습니다. 두 번째 작전은 사우디아라비아 적국의 수도 리야드에 있는 5번 발전소를 목표로 하였으며, 하나님의 은혜로 직접 타격에 성공하였고...",
     "url": "https://t.me/army21ye/4295"
    },
    {
@@ -1304,25 +1315,25 @@
    "타이프": 6,
    "리야드": 4,
    "지잔": 4,
-   "나즈란": 2,
-   "제다": 2,
+   "나즈란": 3,
    "메디나": 1,
-   "얀부": 1
+   "얀부": 1,
+   "제다": 1
   },
-  "last_ok_at": "2026-12-26T16:16:30Z"
+  "last_ok_at": "2026-12-26T20:47:15Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T16:16:31Z",
+  "fetched_at": "2026-12-26T20:47:20Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-26T16:16:31Z"
+  "last_ok_at": "2026-12-26T20:47:20Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T16:16:32Z",
+  "fetched_at": "2026-12-26T20:47:20Z",
   "kr": [
    {
     "date": "2026-12-26",
@@ -1362,54 +1373,53 @@
   ],
   "en": [
    {
-    "date": "2026-12-25",
-    "published": "2026-12-25T21:42:28+00:00",
-    "source": "Arab News",
-    "title": "Saudi Arabia condemns drone attacks on Kuwait",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3dURTdHaDZQYUNhSTc2eldVbmplUEpFTF91WWpzeDBXOGVpMlprejFDRC1sVnQwX0k4d1pSYUE1NWFRSUhVMko2dXBLaGhyZFpmcDI3T0FTamxid0hZTk85SzlhYWFpMG91ZjBwWURJeHhLbGRWTXp6alRrT25mVnROTDM3RjBWXzFKeWtBWVFQMnBUM2c?oc=5"
-   },
-   {
-    "date": "2026-12-24",
-    "published": "2026-12-24T04:49:30+00:00",
+    "date": "2026-12-26",
+    "published": "2026-12-26T18:01:13+00:00",
     "source": "Al Jazeera",
-    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5"
+    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5"
    },
    {
-    "date": "2026-12-23",
-    "published": "2026-12-23T14:03:46+00:00",
-    "source": "Arab News",
-    "title": "Saudi Steel Pipe signs $46m contract with Aramco for oil, gas pipes",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVndMWjVrOWJtX1kybld5SGhhQUV3TzVRU2Y1MWxEc25uOFhDVTlmcW1sblNScHpmVjI3aS16aGpyRGpHU3N1UklsaS1FNGlMdUpRd3ltN3NjUXAtb2hUWS0tWjczQVJqb29mX1VOanpVUlp2eW9TWmxnMzhxRGtMRjh1Wi15NEYxeUZXS3dvLTh3ZUVmY3BKMUdTWnAxd0RoRERURzNJNEtGN3M?oc=5"
+    "date": "2026-12-26",
+    "published": "2026-12-26T17:28:30+00:00",
+    "source": "The National",
+    "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
    },
    {
-    "date": "2026-12-23",
-    "published": "2026-12-23T12:04:58+00:00",
-    "source": "Bloomberg",
-    "title": "Saudi Arabia Set to Sell Stakes in Two More Local Football Clubs",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlFBdkRiNTV1eWtBeDJBelZFeEhVQnFrcXQwWEliQ3loQldMRTRzS1JndXBGem1yVWc2WUxkWk15LXBuZWRnZDF5YzRTUHRBM2JQbWRtMFM5SEhsMDhuUHVZMHJsSFJtaGdrUTNoWUViRjdhaHdzb1pod0M1YU5RaF9TaThsd2xpV0gtSGlUZURWOVB0WFVBZlFjRmN0VFRQSWxkZzE3ajUxMnAyVm5qTDIxR1dVN1JpcU5WQkZ3?oc=5"
+    "date": "2026-12-26",
+    "published": "2026-12-26T17:22:21+00:00",
+    "source": "DW",
+    "title": "Two killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnZnV1I4d1dJSzVycjF6MnVFYjliZDFIeUlyRHY2WXBaUEpkLTlCck5vbXZEaUhsc3JnRWRQZWc5OFlfSG5IOU9Cbk9QbWJSdTN5bXdwVXRJU2xjeDZscmtnalp1QkR2S2xRTG1TRF80dmZwQ20zYXRZTEJrdWo3bjRVZnhzREo4NHhMR2xKbTjSAZABQVVfeXFMTVB1Y09fdVVYbTJBeFVRbDd2SFU0QkFmN0RuNGdOQ1FDSWRQdGxpVDlsWk8ya2xQbUxWU0hnUmlwMzdVUndPUVBIS1Y4QVhnN2EzaC1WTHdFQ1AwVGVBdlU5ZWpwUDVLV3Rpcmt5NVBscTJIWmJiVmJ0eFhfVldEUnVMNTRXdGlyNHYzcGlKRzdo?oc=5"
    },
    {
-    "date": "2026-12-23",
-    "published": "2026-12-23T10:50:36+00:00",
-    "source": "Euronews",
-    "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5"
+    "date": "2026-12-26",
+    "published": "2026-12-26T17:11:21+00:00",
+    "source": "Reuters",
+    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+   },
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T16:53:13+00:00",
+    "source": "The Washington Post",
+    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWljdDExOTBYeElVMWZzeWJPMlluNWM3bEJFRnBTSTNGbmRnbGVkQ1VDaFp4VkJvQmZ1TnZfTGR1am5XWF9fcGc2anNPMHRVRWRZNkJhWG9jcFkzY0JhR2tHWmNjOFJZSWxIb1ZXdGM3NFVsS2ZrNWJ2SG8zMTJhQ09XbGs4bzRpNmtYZUlaYWxHRFNkRFJicWdONlk2Y2lMTnBCZUxRVl9nSkpzOGdrV3FWODN0S3NRR1JsaEM4QlZjc1JiaG13NjZYS0hmVXZrdzFxR2U1VQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-26T16:16:32Z"
+  "last_ok_at": "2026-12-26T20:47:20Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T16:16:33Z",
+  "fetched_at": "2026-12-26T20:47:21Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 33,
-  "baseline": 27,
-  "baseline_n": 17,
+  "count": 26,
+  "baseline": 20,
+  "baseline_n": 19,
   "tier": "정상",
   "history": {
-   "2026-09-26T17": 41,
    "2026-09-26T19": 59,
    "2026-09-26T22": 38,
    "2026-09-27T01": 40,
@@ -1744,14 +1754,15 @@
    "2026-12-25T22": 33,
    "2026-12-26T02": 31,
    "2026-12-26T09": 41,
-   "2026-12-26T16": 33
+   "2026-12-26T16": 33,
+   "2026-12-26T20": 26
   },
-  "last_ok_at": "2026-12-26T16:16:33Z"
+  "last_ok_at": "2026-12-26T20:47:21Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-26T16:16:33Z",
-  "last_ok_at": "2026-12-26T16:16:33Z"
+  "fetched_at": "2026-12-26T20:47:21Z",
+  "last_ok_at": "2026-12-26T20:47:21Z"
  }
 }
