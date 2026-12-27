@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:37:46Z",
+ "generated_at": "2026-12-27T23:42:41Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T19:37:46Z",
+  "fetched_at": "2026-12-27T23:42:41Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,9 @@
   "last7d": 2,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-27T19:37:46Z"
+  "last_ok_at": "2026-12-27T23:42:41Z"
  },
  "events": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-27T19:38:04Z",
   "events": [
    {
     "date": "2026-12-27",
@@ -796,12 +793,16 @@
   "history_days": 30,
   "history_since": "2026-11-28",
   "today": "2026-12-27",
-  "last_ok_at": "2026-12-27T19:38:04Z"
+  "last_ok_at": "2026-12-27T19:38:04Z",
+  "ok": false,
+  "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28intercepted%20OR%20intercepts%20OR%20%22shot%20down%22%20OR%20destroyed%20OR%20strikes%20OR%20struck%20OR%20attack%20OR%20airstrike%20OR%20alert%20OR%20siren%29%20%28Houthi%20OR%20coalition%20OR%20Saudi%29%20%28Yanbu%20OR%20Jeddah%20OR%20Medina%20OR%20Mecca%20OR%20Taif%20OR%20Jazan%20OR%20Abha%20OR%20%22Khamis%20Mushait%22%20OR%20Najran%20OR%20Riyadh%20OR%20Dammam%20OR%20Dhahran%20OR%20Jubail%20OR%20%22Ras%20Tanura%22%20OR%20Abqaiq%20OR%20pipeline%20OR%20Rabigh%29%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
+  "fetched_at": "2026-12-27T23:42:57Z",
+  "stale": true
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T19:38:05Z",
+  "fetched_at": "2026-12-27T23:42:57Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1288,89 +1289,70 @@
     "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع مسلح نوع \"بيرقدار أكنجي\" تركية الصنع تابعة للعدو السعودي وذلك أثناء قيامها بأعمال عدائية في أجواء محافظة الجوف وذلك بسلاح مناسب وتعد هذه هي الطائرة الرابعة من هذا النوع التى تتمكن قواتنا من إسقاطها منذ بدء التصعيد. http://t.me/army21ye",
     "text_ko": "사우디아라비아 적군의 터키제 '바이락타르 아킨지' 무장 정찰기를 알라의 은총으로 우리 군이 적절한 무기를 사용하여 자우프 주 상공에서 적대 행위를 하던 중 격추하는 데 성공했습니다. 이는 긴장이 고조되기 시작한 이래 우리 군이 격추한 네 번째 같은 기종의 항공기입니다. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4252"
-   },
-   {
-    "time": "2026-12-13 20:38",
-    "iso": "2026-12-13T20:38:39+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 133 غارة جوية وصاروخا استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبيضاء وذمار والحديدة وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7619 غ…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 수도 사나와 조프, 타이즈, 사다, 마리브, 라흐즈, 바이다, 자마르, 호데이다 주에 있는 민간 시설을 목표로 133회의 공습과 미사일 공격을 가했으며, 나즈란에서 미사일 공격을 가하여 여성과 어린이를 포함한 수십 명의 순교자와 부상자를 냈다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 7,619회에 달합니다.",
-    "url": "https://t.me/army21ye/4251"
    }
   ],
   "mentions7d": {
    "카미스무샤이트": 9,
    "타이프": 7,
-   "리야드": 6,
    "지잔": 6,
+   "리야드": 6,
    "나즈란": 4,
    "제다": 3,
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-27T19:38:05Z"
+  "last_ok_at": "2026-12-27T23:42:57Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T19:38:16Z",
+  "fetched_at": "2026-12-27T23:42:58Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-27T19:38:16Z"
+  "last_ok_at": "2026-12-27T23:42:58Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T19:38:16Z",
+  "fetched_at": "2026-12-27T23:42:58Z",
   "kr": [
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T22:49:37+00:00",
+    "source": "뉴스1",
+    "title": "예멘 시장 공습 18명 사망…사우디-후티 진실공방(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lT19NYmRLZEVqMzVvaFg2aFBDU2RoWGdjNnNYam5VYXNjVTdBRHdGSGE5eWZCV0dGQVk2Y1Z5SEs1LUhNc1hFNTZXaWgwQUM2Y01qNDRmTDdoSmpQOGJGb19B?oc=5"
+   },
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T20:51:00+00:00",
+    "source": "연합뉴스",
+    "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mR3dsLWZiRnlVVzNEY21BWFNNSHFFZWozdEVwYVFqYl9BbmZkUnlOS1FpVlpOdmdWamtEdnBmVXVZQUpkNEhraDUtWlZJRVQzMXRRSzRrczVEbmJUazdEaGVNMWE0cE0?oc=5"
+   },
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T20:49:34+00:00",
+    "source": "뉴스1",
+    "title": "후티 반군, 사우디 리야드·제다 군사시설·기반시설 공격",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jREJ1a2Y1aFliTjg2WGdqRmxBZlhwcnJhSGFaY0NCN0RXcG1JWl9PUHlvcGVoeENjNzQtcWxpekMzbENzN3RJdHY2X3RQenJkeUxnYm9nd1lOZzNYdWh0QXN3?oc=5"
+   },
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T20:11:26+00:00",
+    "source": "연합뉴스",
+    "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Uc0V2aGRTQUFuWXNSWG5IaVhsblE3bmlpZjNVQVJYLXAyb2o5UjJKbmQ5Wk5aS1lTZFJ0TTdJTzhHc3F6UENTWjBSb0hua2JyZlFtbV9QVDNVQm8?oc=5"
+   },
    {
     "date": "2026-12-26",
     "published": "2026-12-26T22:39:00+00:00",
     "source": "한국일보",
     "title": "후티 미사일 요격 파편에 사우디서 2명 숨져…두달 만에 민간인 사망",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40emVvQVNpVEIwTVljSXJ5UndIS2hENzdmUGtMQ1dWYnd2eDAwRUNTVVAwVGdDTHVVZDVWT3dmb3ZPVFdQTEZ6UFBjN2xsUnlvMEZqSWRrbWRUMjNHajZSd0N5cGRyN2RYUmdfUlpMdFBlV2fSAXNBVV95cUxONHplb0FTaVRCME1ZY0lyeVJ3SEtoRDc3ZlBrTENXVmJ3dngwMEVDU1VQMFRnQ0x1VWQ1Vk93Zm92T1RXUExGelBQYzdsbFJ5bzBGaklka21kVDIzR2o2UndDeXBkcjdkWFJnX1JaTHRQZVdn?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T19:29:18+00:00",
-    "source": "SBS",
-    "title": "후티, 예멘 중부 학교 등 공격…7명 사망·60명 부상",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWIwNy1QRktEUW9jN0pFaUdRX0dRVFZheUs5ODRQa0x3VlNxVFZMcVBWZlZBZzBnQ1hnbllaNnlVQ2h6OVRONnI1OTJzUkdSbG5JcnV6OGJiQWMwTHZUbHd1STUtN1pFd0VOSEtGRHhoc3BTOUItTjRoVzVhclNta3ZVdEVCT2FRUmktZDhzc0hxRjJLMTBVNkw2aw?oc=5"
-   },
-   {
-    "date": "2026-12-25",
-    "published": "2026-12-25T14:48:51+00:00",
-    "source": "뉴스1",
-    "title": "예멘 후티 장악 항구서 연료 하역하려던 선박 피격…2명 사망",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xdi1tMFE5YU1DUVc4ZGl1cm0zUUZFX2pXR0lQMmVPOVNjQnBZTlpEY0Z3ZU11cUtSbkJYc2RKVy01ajNlSktIUlV1cXlEY0pSM2RqREg4eDdOTFl1b0NNSWFn?oc=5"
-   },
-   {
-    "date": "2026-12-24",
-    "published": "2026-12-24T07:36:36+00:00",
-    "source": "뉴시스",
-    "title": "2027 사우디 아시안컵 축구 개막 1년 앞…\"대회 준비 착착\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbG54cS11aXdrZHdsY2Q5OUZOQlVSa01xZ04yOGFCZ2ZYZXpiU1RFekdUNHFSbjF5YnVLa24xX3pUZ2ZsSUVWYlZKS1lZSmlOdC1wX0QwdjFZMWRHdVF5StIBeEFVX3lxTE5OTUJsOGw1OXo0ZFRiWFJmeFI3bDM4bDRJUFZ6MGpVZHRfdUZhYWNMcVdVN1pQZEJGaGxmd2tJbFRla0s0MTNlZy1Ib3RmRXh0a0hnRXdiVnprbTdJSXkxWThRaUhTeUk2QzJEcFBFYXlqOHBwekRGRA?oc=5"
-   },
-   {
-    "date": "2026-12-23",
-    "published": "2026-12-23T22:48:55+00:00",
-    "source": "뉴시스",
-    "title": "예멘 후티군, \"사우디의 사나 공습으로 1명 죽고 11명 부상 \"",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWtIBeEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWg?oc=5"
    }
   ],
   "en": [
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T16:33:08+00:00",
-    "source": "Reuters",
-    "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5"
-   },
    {
     "date": "2026-12-27",
     "published": "2026-12-27T14:50:03+00:00",
@@ -1398,21 +1380,27 @@
     "source": "The National",
     "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
+   },
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T20:45:10+00:00",
+    "source": "The New York Times",
+    "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-27T19:38:16Z"
+  "last_ok_at": "2026-12-27T23:42:58Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T19:38:17Z",
+  "fetched_at": "2026-12-27T23:42:59Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 34,
-  "baseline": 26.0,
-  "baseline_n": 14,
+  "count": 45,
+  "baseline": 28,
+  "baseline_n": 21,
   "tier": "정상",
   "history": {
-   "2026-09-27T13": 33,
    "2026-09-27T18": 31,
    "2026-09-27T22": 29,
    "2026-09-28T00": 39,
@@ -1747,14 +1735,15 @@
    "2026-12-27T00": 48,
    "2026-12-27T07": 32,
    "2026-12-27T14": 33,
-   "2026-12-27T19": 34
+   "2026-12-27T19": 34,
+   "2026-12-27T23": 45
   },
-  "last_ok_at": "2026-12-27T19:38:17Z"
+  "last_ok_at": "2026-12-27T23:42:59Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-27T19:38:17Z",
-  "last_ok_at": "2026-12-27T19:38:17Z"
+  "fetched_at": "2026-12-27T23:42:59Z",
+  "last_ok_at": "2026-12-27T23:42:59Z"
  }
 }
