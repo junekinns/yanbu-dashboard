@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:02:42Z",
+ "generated_at": "2026-12-27T14:26:35Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:02:42Z",
+  "fetched_at": "2026-12-27T14:26:35Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,13 +186,27 @@
   "last7d": 1,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-27T07:02:42Z"
+  "last_ok_at": "2026-12-27T14:26:35Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:03:02Z",
+  "fetched_at": "2026-12-27T14:26:53Z",
   "events": [
+   {
+    "date": "2026-12-27",
+    "time": "17:05",
+    "iso": "2026-12-27T17:05:47+03:00",
+    "city": "제다",
+    "type": "피격",
+    "weapon": null,
+    "lat": 21.49,
+    "lon": 39.19,
+    "title": "Houthis attack power transmission station in Jeddah: Saudi-led coalition",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUl91M0wyWXNfREdSTDJLUTZkd2p3cHlWU0NMOFBNc1JSQy1uY2F0MmIwZXN1WnF6SUFSM3hUcnZvSnUwVmI2eVR0Ykk4dl8zeFNDemRHaTlvNzFta1dPWUJHc2EyTXlvS29ielQ4QWEwTXVoOGswUHozWDQ0Vk1OTHNBMTViY2xkQ3hYbUZGOHJoNEhVdmRTMS1LdjdXRXd3dW4ySjZJMDVUSkpYVkRrRzdR?oc=5",
+    "source": "Anadolu",
+    "outlets": 1
+   },
    {
     "date": "2026-12-22",
     "time": "17:13",
@@ -651,9 +665,9 @@
    },
    "제다": {
     "7d": {
-     "피격": 1
+     "피격": 2
     },
-    "total7d": 1,
+    "total7d": 2,
     "prev7d": {
      "피격": 2,
      "요격": 1
@@ -782,14 +796,22 @@
   "history_days": 30,
   "history_since": "2026-11-28",
   "today": "2026-12-27",
-  "last_ok_at": "2026-12-27T07:03:02Z"
+  "last_ok_at": "2026-12-27T14:26:53Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:03:03Z",
+  "fetched_at": "2026-12-27T14:26:54Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-27 11:06",
+    "iso": "2026-12-27T11:06:39+03:00",
+    "places": [],
+    "text_ar": "القوات المسلحة اليمنية تتمكن بعون الله من تأمين مركز مديرية مشرعة وحدنان ومعظم عزلها وقراها مع تأمين أجزاء واسعة من مديرية صالة ومناطق حسنات وثعبات والدمغة ودار النصر والكريفة والقفيعة ومرتفع النبي شعيب ورأس الرون وعزلة سعية وذي مهنة في محافظة تعز. إن القوات المسلحة تقدم شكرها واعتزازها لأبناء تعز العز الذي أسهموا في تأمين هذه المناطق وكان لهم دور مشرف في ذلك. وتجدد القوات المسلحة دعوتها لمن تبقى …",
+    "text_ko": "예멘군은 하나님의 도움으로 마슈라아 와흐다난 지구의 중심지와 대부분의 하위 지구 및 마을을 확보하고, 살라 지구의 광범위한 지역과 타이즈 주에 있는 하스나트, 투바트, 담가, 다르 알-나스르, 카리파, 카피아, 나비 슈아이브 고원, 라스 알-룬, 사이아 하위 지구 및 지 마흐나 지역을 확보하는 데 성공했습니다. 군은 이 지역들을 확보하는 데 기여하고 그 과정에서 훌륭한 역할을 한 자랑스러운 타이즈 주민들에게 감사를 표하고 그들을 자랑스럽게 생각한다. 또한 무장군은 남아 있는 사람들에게 다시 한번 호소한다...",
+    "url": "https://t.me/army21ye/4298"
+   },
    {
     "time": "2026-12-27 00:12",
     "iso": "2026-12-27T00:12:35+03:00",
@@ -1223,20 +1245,20 @@
    "얀부": 1,
    "제다": 1
   },
-  "last_ok_at": "2026-12-27T07:03:03Z"
+  "last_ok_at": "2026-12-27T14:26:54Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:03:04Z",
+  "fetched_at": "2026-12-27T14:26:57Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-27T07:03:04Z"
+  "last_ok_at": "2026-12-27T14:26:57Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:03:04Z",
+  "fetched_at": "2026-12-27T14:26:57Z",
   "kr": [
    {
     "date": "2026-12-26",
@@ -1277,53 +1299,52 @@
   "en": [
    {
     "date": "2026-12-27",
-    "published": "2026-12-27T04:29:31+00:00",
-    "source": "The National",
-    "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
+    "published": "2026-12-27T13:11:22+00:00",
+    "source": "Reuters",
+    "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
    },
    {
-    "date": "2026-12-26",
-    "published": "2026-12-26T23:20:25+00:00",
+    "date": "2026-12-27",
+    "published": "2026-12-27T12:01:12+00:00",
+    "source": "BBC",
+    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYnowTUxYcE4zVk9PVGZIb2FWeWZya0JWenQxenYyZFJFX2xqRVJtMUgtTnBteXR1ajdyOVRyOTRCOUJIVGxCMUYyUzBRMnRXQUJucUFZbWpkclk?oc=5"
+   },
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T11:02:40+00:00",
+    "source": "Bloomberg",
+    "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVpkNEJtVHdCdzd4bFZmSWRKMG54blJWQXlCUFlrOGVZMjIwUjFna0ZDVjI2eTlLckRfQ0FGeDdxT3ZXeXZIVU9jWm1QQzNkLU8tUHpMamNyNURqc19JdlhabG1COERvR3QweXhhUmNYVFJXVjNWR1hVcUd3eTBZNkJNOVlNZWZva3hoWThka0FnYVJxWU81WVNaWUZIaVRqdHdoZFNkSWJxclQ3cFpxckl0cFQ?oc=5"
+   },
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T05:25:21+00:00",
     "source": "DW",
     "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5"
    },
    {
-    "date": "2026-12-26",
-    "published": "2026-12-26T20:45:09+00:00",
-    "source": "The New York Times",
-    "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T18:01:13+00:00",
-    "source": "Al Jazeera",
-    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T17:11:21+00:00",
-    "source": "Reuters",
-    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+    "date": "2026-12-27",
+    "published": "2026-12-27T04:29:31+00:00",
+    "source": "The National",
+    "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-27T07:03:04Z"
+  "last_ok_at": "2026-12-27T14:26:57Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-27T07:03:05Z",
+  "fetched_at": "2026-12-27T14:26:58Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 32,
-  "baseline": 25.5,
-  "baseline_n": 18,
+  "count": 33,
+  "baseline": 22,
+  "baseline_n": 11,
   "tier": "정상",
   "history": {
-   "2026-09-27T01": 40,
    "2026-09-27T08": 29,
    "2026-09-27T13": 33,
    "2026-09-27T18": 31,
@@ -1658,14 +1679,15 @@
    "2026-12-26T16": 33,
    "2026-12-26T20": 26,
    "2026-12-27T00": 48,
-   "2026-12-27T07": 32
+   "2026-12-27T07": 32,
+   "2026-12-27T14": 33
   },
-  "last_ok_at": "2026-12-27T07:03:05Z"
+  "last_ok_at": "2026-12-27T14:26:58Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-27T07:03:05Z",
-  "last_ok_at": "2026-12-27T07:03:05Z"
+  "fetched_at": "2026-12-27T14:26:59Z",
+  "last_ok_at": "2026-12-27T14:26:59Z"
  }
 }
