@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:46:55Z",
+ "generated_at": "2026-12-27T00:35:25Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T20:46:55Z",
+  "fetched_at": "2026-12-27T00:35:25Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -183,15 +183,15 @@
     "summary": "ㅇ 사우디 주도 아랍연합군은 12.16(수) 밤 자잔 소재 발전소가 후티 반군의 발사체에 피격되었다고 발표하였습니다. 한편, 후티 반군은 사우디 남부지역에 대한 공격을 지속하며 젯다항 등 원거리의 사우디 주요 인프라에 대해서도 위협을 이어오고 있습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민…"
    }
   ],
-  "last7d": 2,
+  "last7d": 1,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-26T20:46:55Z"
+  "last_ok_at": "2026-12-27T00:35:25Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T20:47:14Z",
+  "fetched_at": "2026-12-27T00:35:44Z",
   "events": [
    {
     "date": "2026-12-22",
@@ -640,48 +640,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5",
     "source": "뉴스1",
     "outlets": 1
-   },
-   {
-    "date": "2026-11-26",
-    "time": "11:00",
-    "iso": "2026-11-26T11:00:00+03:00",
-    "city": "지잔",
-    "type": "피격",
-    "weapon": null,
-    "lat": 16.89,
-    "lon": 42.57,
-    "title": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGZnZjhfSVBOMkp2VnNxeTh6ZHVxQmQ4X09jMnFmMFg1VUlhQ3RSTlVUN09RZEZpUlZFeV96MlpENFFwTHhoS0dEWTk5Q0U0Y2F0QS1Zb0Q0amNWMkw3cEs3S0d3Rml4QTV0ZExPXzVBaVRaTkZHVUpmYVVIbVk2SGtkcWtJLXVTUkk4Y2gxelVuUGtnU1BxM0gtN2J6ZF92SnJvczdjaGQxQkZad0RzZF9pb9IBuAFBVV95cUxPbDVuYThMckJDbU1vT3VsN21LaEc5ZVVQZVZKUjZzMWQ3UnlhbmxQZlZkVzdFUWZFbzVEZ1FkZ3hJSFMzY1dHRzdkYUF4MDIxOEpNckdiZHpHTXIxWGxQb3hHbFBGZ3VEZjdPZXBPVWJEejNFaHMzaVpBeER5aEZKYzZlVFVWSEVnLWpsSHA3cTBvY0pqM3YySXRNZGxhS1hGN0Z0VEtBb3dPNnFwQ2JXWnA5TFl2dDNX?oc=5",
-    "source": "Al Jazeera",
-    "outlets": 2
-   },
-   {
-    "date": "2026-11-26",
-    "time": "01:04",
-    "iso": "2026-11-26T01:04:13+03:00",
-    "city": "리야드",
-    "type": "요격",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "Saudi-led coalition intercepts 2 Houthi ballistic missiles launched toward Riyadh",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3U4ZTVSSG5aVzZIZ3N1T2JLcmlCU0R2WFRXWm83cDlxd1VENkJEREtNUFNMYS1lQ09vQ1FHeGx1YXF2eDROYVhEUEd2eXh0WkJtZW4xNzd4ZEN6c0lNOGZTdGFGWUdZSEtua0Uxb3dNc051bHc0UkFZQ1NpcnVMUTJfM3ItZm1ZY1k1ek1fM0lmbXRENnNkMDNkZTBnRVVyMU1LWkJMWElQdFlxZlFMRWlWenZJRGozYjdvQUlKckZTekxp?oc=5",
-    "source": "Anadolu",
-    "outlets": 1
-   },
-   {
-    "date": "2026-11-26",
-    "time": "00:42",
-    "iso": "2026-11-26T00:42:00+03:00",
-    "city": "리야드",
-    "type": "피격",
-    "weapon": null,
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "Loud explosions rock Riyadh as Houthis attack Saudi ports",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjByX1BDT2k0SkpyMlo2X3FPbEFnR0sxM2lmMUZOZk5tc1FzR3djTmNDLVRZS25wZVBwcld6dkZQdHZHOE9CcHBfYVR2RXZYY1QwWDdtTDdYQzlSM2dGcVd0U2V2dFAxVmJLc0Q2Xy1GamdldzZOaWZwOWtKSjJNbDNJR1E2enI1SU10cA?oc=5",
-    "source": "Middle East Eye",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -693,9 +651,9 @@
    },
    "제다": {
     "7d": {
-     "피격": 2
+     "피격": 1
     },
-    "total7d": 2,
+    "total7d": 1,
     "prev7d": {
      "피격": 2,
      "요격": 1
@@ -821,17 +779,25 @@
     "prev_total": 0
    }
   },
-  "history_days": 31,
-  "history_since": "2026-11-26",
-  "today": "2026-12-26",
-  "last_ok_at": "2026-12-26T20:47:14Z"
+  "history_days": 30,
+  "history_since": "2026-11-28",
+  "today": "2026-12-27",
+  "last_ok_at": "2026-12-27T00:35:44Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T20:47:15Z",
+  "fetched_at": "2026-12-27T00:35:45Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-27 00:12",
+    "iso": "2026-12-27T00:12:35+03:00",
+    "places": [],
+    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع نوع (سكان إيغل Scan Eagle) تابعة للعدو السعودي أثناء قيامها بأعمال عدائية في أجواء محافظة حجة وذلك بسلاح مناسب. وتعد هذه الطائرة هي العاشرة من نوعها التي تمكنت قواتنا المسلحة من إسقاطها منذ بدء التصعيد. http://t.me/army21ye",
+    "text_ko": "하나님의 은혜로 우리 군은 하자주 상공에서 적대 행위를 하던 사우디아라비아 적군의 스캔이글(Scan Eagle) 정찰기를 적절한 무기로 격추하는 데 성공했습니다. 이 드론은 긴장이 고조되기 시작한 이래로 우리 군이 격추한 10번째 드론이다. http://t.me/army21ye",
+    "url": "https://t.me/army21ye/4297"
+   },
    {
     "time": "2026-12-26 20:11",
     "iso": "2026-12-26T20:11:05+03:00",
@@ -1245,69 +1211,6 @@
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 133 غارة جوية وصاروخا استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبيضاء وذمار والحديدة وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7619 غ…",
     "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 수도 사나와 조프, 타이즈, 사다, 마리브, 라흐즈, 바이다, 자마르, 호데이다 주에 있는 민간 시설을 목표로 133회의 공습과 미사일 공격을 가했으며, 나즈란에서 미사일 공격을 가하여 여성과 어린이를 포함한 수십 명의 순교자와 부상자를 냈다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 7,619회에 달합니다.",
     "url": "https://t.me/army21ye/4251"
-   },
-   {
-    "time": "2026-12-12 23:32",
-    "iso": "2026-12-12T23:32:27+03:00",
-    "places": [
-     "제다",
-     "리야드"
-    ],
-    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت محطة الضخ (9) بخط شرق-غرب، وميناء جدة، ومحطة غاز \"غازكو\" ومركز عبدالله المالي بالرياض، ومقر وسكن حرس الحدود بجزيرة رامين، محققةً إصابات دقيقة. http://t.me/army21ye",
-    "text_ko": "예멘군이 동서선 9번 펌프장, 제다 항구, '가스코' 가스 플랜트, 리야드 압둘라 금융 센터, 라민섬 국경 경비대 본부 및 숙소를 대상으로 한 5차례의 특수 군사 작전을 실시하여 정확한 타격을 가했다는 성명. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4247"
-   },
-   {
-    "time": "2026-12-12 23:32",
-    "iso": "2026-12-12T23:32:14+03:00",
-    "places": [
-     "제다",
-     "리야드"
-    ],
-    "text_ar": "بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على جرائمِهِ الوحشيةِ بحقِّ شعبِنا واستهدافِهِ للموانئِ والجزرِ والمصانعِ وغيرها من الأعيانِ المدنيةِ في العاصمةِ صنعاءَ والمحافظاتِ الحرةِ مخلفًا بذلك عشراتِ الشهداءِ والجرحى من المدنيينَ نفذتِ …",
-    "text_ko": "자비로우시고 자애로우신 알라의 이름으로. 알라는 이렇게 말씀하셨습니다. \"그러므로 누가 너희에게 가혹하게 하거든, 그가 너희에게 가혹하게 한 것과 같은 정도로 그에게 가혹하게 하라.\" 알라의 말씀은 진리입니다. 우리 나라에 대한 사우디아라비아의 잔인한 침략과 우리 국민에 대한 그들의 잔혹한 범죄, 수도 사나와 해방된 주들의 항구, 섬, 공장 및 기타 민간 시설을 표적으로 삼아 수십 명의 민간인 순교자와 부상자를 낸 것에 대한 대응으로...",
-    "url": "https://t.me/army21ye/4245"
-   },
-   {
-    "time": "2026-12-12 23:32",
-    "iso": "2026-12-12T23:32:14+03:00",
-    "places": [
-     "제다",
-     "리야드",
-     "송유관"
-    ],
-    "text_ar": "In response to the brutal Saudi aggression against our country and its heinous crimes against our people, including the targeting of ports, islands, factories, and other civilian infrastructure in the capital, Sana'a, and the liberated provinces, resulting in dozens of civilian martyrs and wounded, the Yemeni Armed Forces, with Allah Almighty's help, carried out five qualitative military operation…",
-    "text_ko": "수도 사나와 해방된 주를 포함한 항구, 섬, 공장 및 기타 민간 인프라를 표적으로 삼는 것을 포함하여 우리 국가에 대한 사우디아라비아의 잔혹한 침략과 우리 국민에 대한 끔찍한 범죄로 인해 수십 명의 민간인 순교자와 부상자가 발생했습니다. 예멘군은 전능하신 알라의 도움으로 5차례의 질적 군사 작전을 수행했습니다…",
-    "url": "https://t.me/army21ye/4246"
-   },
-   {
-    "time": "2026-12-12 22:56",
-    "iso": "2026-12-12T22:56:57+03:00",
-    "places": [],
-    "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي في تمام الساعة 11:30م، بعد قليل. http://t.me/army21ye",
-    "text_ko": "예멘군이 사우디아라비아 심층부에서 수행한 여러 차례의 특수 군사 작전을 발표하는 중요한 성명이 곧 오후 11시 30분에 있을 예정입니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4244"
-   },
-   {
-    "time": "2026-12-12 20:13",
-    "iso": "2026-12-12T20:13:40+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 143 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والبيضاء وذمار وعمران والحديدة والجوف وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 7486 غارة جوية وصاروخا. http://t.me…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트 및 타이프 기지에서 이륙한 F-15 및 타이푼 전투기를 통해 수도 사나와 타이즈, 라흐즈, 사다, 하자, 바이다, 자마르, 아마란, 호데이다, 자우프 주에 있는 민간 시설을 겨냥한 143회의 공습을 가했으며, 이로 인해 여성과 어린이를 포함한 수십 명의 순교자와 부상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 7,486회의 공습과 미사일 공격에 달한다. http://t.me…",
-    "url": "https://t.me/army21ye/4243"
-   },
-   {
-    "time": "2026-12-12 16:21",
-    "iso": "2026-12-12T16:21:35+03:00",
-    "places": [
-     "나즈란"
-    ],
-    "text_ar": "مشاهد نوعية لقنص عدد من الضباط والجنود السعوديين في جبهات نجران الحدودية - 12 ديسمبر 2026م",
-    "text_ko": "나즈란 국경 전선에서 사우디아라비아 장교와 병사 여러 명을 저격하는 장면 - 2026년 12월 12일",
-    "url": "https://t.me/army21ye/4242"
    }
   ],
   "mentions7d": {
@@ -1320,21 +1223,29 @@
    "얀부": 1,
    "제다": 1
   },
-  "last_ok_at": "2026-12-26T20:47:15Z"
+  "last_ok_at": "2026-12-27T00:35:45Z"
  },
  "firms": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-26T20:47:20Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-26T20:47:20Z"
+  "last_ok_at": "2026-12-26T20:47:20Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='firms.modaps.eosdis.nasa.gov', port=443): Max retries exceeded with url: /data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv (Caused by NewConnectionError(\"HTTPSConnection(host='firms.modaps.eosdis.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "fetched_at": "2026-12-27T00:35:47Z",
+  "stale": true
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T20:47:20Z",
+  "fetched_at": "2026-12-27T00:36:47Z",
   "kr": [
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T22:39:00+00:00",
+    "source": "한국일보",
+    "title": "후티 미사일 요격 파편에 사우디서 2명 숨져…두달 만에 민간인 사망",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40emVvQVNpVEIwTVljSXJ5UndIS2hENzdmUGtMQ1dWYnd2eDAwRUNTVVAwVGdDTHVVZDVWT3dmb3ZPVFdQTEZ6UFBjN2xsUnlvMEZqSWRrbWRUMjNHajZSd0N5cGRyN2RYUmdfUlpMdFBlV2fSAXNBVV95cUxONHplb0FTaVRCME1ZY0lyeVJ3SEtoRDc3ZlBrTENXVmJ3dngwMEVDU1VQMFRnQ0x1VWQ1Vk93Zm92T1RXUExGelBQYzdsbFJ5bzBGaklka21kVDIzR2o2UndDeXBkcjdkWFJnX1JaTHRQZVdn?oc=5"
+   },
    {
     "date": "2026-12-26",
     "published": "2026-12-26T14:55:32+00:00",
@@ -1362,16 +1273,16 @@
     "source": "뉴시스",
     "title": "예멘 후티군, \"사우디의 사나 공습으로 1명 죽고 11명 부상 \"",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWtIBeEFVX3lxTE9sZUw3SjRnYnktV0RhNE9KN0R6aXpmREZhbTdwUzlXYXc0ZkQ4b0gyTkIxUG04LU1oNDdtcVFCTEZOb1JJdVk2NndYUWtCcTZ4blFiWkczeVJTYUtrVjhvUzYzUmFEaDJNeWxBRUpOYk9pQms2aFFfWg?oc=5"
-   },
-   {
-    "date": "2026-12-22",
-    "published": "2026-12-22T21:08:59+00:00",
-    "source": "연합뉴스",
-    "title": "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZmhUcVZoUmtra1RzbFc3X0p3MmgxWXVpWEtYNmJCMmgzWEVmTEZCMmR2Ym1qX0s2YjNGZWZFaWZOSHF2R2pOSWdFaVNhRk1VV21wcmowVTFBZzTSAWBBVV95cUxQbWpJUU1taFJZQ3MtbHgtbE43NHpUX0Rtd1NsRUROSUs0MEhFS0ozSjhTTTIxbGh2ZEtXeXQ3dllieGdxbVN0dTFtMHZySWpWa0FVdWxaLWdneTZySWlPdk4?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T20:45:09+00:00",
+    "source": "The New York Times",
+    "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5"
+   },
    {
     "date": "2026-12-26",
     "published": "2026-12-26T18:01:13+00:00",
@@ -1381,46 +1292,38 @@
    },
    {
     "date": "2026-12-26",
-    "published": "2026-12-26T17:28:30+00:00",
+    "published": "2026-12-26T17:54:25+00:00",
+    "source": "DW",
+    "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5"
+   },
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T17:32:20+00:00",
+    "source": "AP News",
+    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+   },
+   {
+    "date": "2026-12-26",
+    "published": "2026-12-26T17:28:43+00:00",
     "source": "The National",
     "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T17:22:21+00:00",
-    "source": "DW",
-    "title": "Two killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnZnV1I4d1dJSzVycjF6MnVFYjliZDFIeUlyRHY2WXBaUEpkLTlCck5vbXZEaUhsc3JnRWRQZWc5OFlfSG5IOU9Cbk9QbWJSdTN5bXdwVXRJU2xjeDZscmtnalp1QkR2S2xRTG1TRF80dmZwQ20zYXRZTEJrdWo3bjRVZnhzREo4NHhMR2xKbTjSAZABQVVfeXFMTVB1Y09fdVVYbTJBeFVRbDd2SFU0QkFmN0RuNGdOQ1FDSWRQdGxpVDlsWk8ya2xQbUxWU0hnUmlwMzdVUndPUVBIS1Y4QVhnN2EzaC1WTHdFQ1AwVGVBdlU5ZWpwUDVLV3Rpcmt5NVBscTJIWmJiVmJ0eFhfVldEUnVMNTRXdGlyNHYzcGlKRzdo?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T17:11:21+00:00",
-    "source": "Reuters",
-    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T16:53:13+00:00",
-    "source": "The Washington Post",
-    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWljdDExOTBYeElVMWZzeWJPMlluNWM3bEJFRnBTSTNGbmRnbGVkQ1VDaFp4VkJvQmZ1TnZfTGR1am5XWF9fcGc2anNPMHRVRWRZNkJhWG9jcFkzY0JhR2tHWmNjOFJZSWxIb1ZXdGM3NFVsS2ZrNWJ2SG8zMTJhQ09XbGs4bzRpNmtYZUlaYWxHRFNkRFJicWdONlk2Y2lMTnBCZUxRVl9nSkpzOGdrV3FWODN0S3NRR1JsaEM4QlZjc1JiaG13NjZYS0hmVXZrdzFxR2U1VQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-26T20:47:20Z"
+  "last_ok_at": "2026-12-27T00:36:47Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-26T20:47:21Z",
+  "fetched_at": "2026-12-27T00:36:48Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 26,
-  "baseline": 20,
-  "baseline_n": 19,
+  "count": 48,
+  "baseline": 36.0,
+  "baseline_n": 20,
   "tier": "정상",
   "history": {
-   "2026-09-26T19": 59,
    "2026-09-26T22": 38,
    "2026-09-27T01": 40,
    "2026-09-27T08": 29,
@@ -1755,14 +1658,15 @@
    "2026-12-26T02": 31,
    "2026-12-26T09": 41,
    "2026-12-26T16": 33,
-   "2026-12-26T20": 26
+   "2026-12-26T20": 26,
+   "2026-12-27T00": 48
   },
-  "last_ok_at": "2026-12-26T20:47:21Z"
+  "last_ok_at": "2026-12-27T00:36:48Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-26T20:47:21Z",
-  "last_ok_at": "2026-12-26T20:47:21Z"
+  "fetched_at": "2026-12-27T00:36:48Z",
+  "last_ok_at": "2026-12-27T00:36:48Z"
  }
 }
