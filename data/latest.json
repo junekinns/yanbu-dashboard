@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:01:24Z",
+ "generated_at": "2026-12-28T16:20:25Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-28T16:20:25Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -180,19 +183,15 @@
     "summary": "ㅇ 최근 홍해 항만에 대한 후티 반군의 보복 공격 위협이 이어지고 있는 가운데, 사우디 주도 아랍연합군은 오늘(12.20) 오전 젯다 소재 가스, LPG 충전 유통기업(Khazeen) 시설이 후티 반군의 드론 공격에 피격되었다고 발표했습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요…"
    }
   ],
-  "last7d": 2,
-  "baseline": 3.0,
+  "last7d": 1,
+  "baseline": 2.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-27T23:42:41Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7fbe95571d90>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-28T06:01:24Z",
-  "stale": true
+  "last_ok_at": "2026-12-28T16:20:25Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T06:02:25Z",
+  "fetched_at": "2026-12-28T16:20:41Z",
   "events": [
    {
     "date": "2026-12-28",
@@ -808,12 +807,12 @@
   "history_days": 31,
   "history_since": "2026-11-28",
   "today": "2026-12-28",
-  "last_ok_at": "2026-12-28T06:02:25Z"
+  "last_ok_at": "2026-12-28T16:20:41Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T06:02:26Z",
+  "fetched_at": "2026-12-28T16:20:42Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1312,21 +1311,28 @@
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-28T06:02:26Z"
+  "last_ok_at": "2026-12-28T16:20:42Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T06:02:26Z",
+  "fetched_at": "2026-12-28T16:20:42Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-28T06:02:26Z"
+  "last_ok_at": "2026-12-28T16:20:42Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T06:02:27Z",
+  "fetched_at": "2026-12-28T16:20:43Z",
   "kr": [
+   {
+    "date": "2026-12-28",
+    "published": "2026-12-28T10:44:00+00:00",
+    "source": "채널A",
+    "title": "“알라 도움으로 4차례 공격”…후티, 사우디 발전시설 공격",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoOEJxUDNETVlrbUowUDJOYlduYXRTSnJpZTRjM1AyT3Bibm9fSjgwLWhQTVBZbW9TbTdWWUNQU18xSnFqbm4zQXpnQ1dEZDAtLWMySzZwVFEyMmpPSEHSAWNBVV95cUxPOTB6V0JIZkQwQ3F5OEYzdE1LelI2RzhlS0NlQURuTEN1WGFhVG1FT095X212X2p4bmUyWGdpWUFCaWJiVlpic05wVnhfWF9kbEN4NHBlV3d1MlFma0JJaUhYYnM?oc=5"
+   },
    {
     "date": "2026-12-28",
     "published": "2026-12-28T00:39:49+00:00",
@@ -1354,16 +1360,16 @@
     "source": "연합뉴스",
     "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mR3dsLWZiRnlVVzNEY21BWFNNSHFFZWozdEVwYVFqYl9BbmZkUnlOS1FpVlpOdmdWamtEdnBmVXVZQUpkNEhraDUtWlZJRVQzMXRRSzRrczVEbmJUazdEaGVNMWE0cE0?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T20:49:34+00:00",
-    "source": "뉴스1",
-    "title": "후티 반군, 사우디 리야드·제다 군사시설·기반시설 공격",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jREJ1a2Y1aFliTjg2WGdqRmxBZlhwcnJhSGFaY0NCN0RXcG1JWl9PUHlvcGVoeENjNzQtcWxpekMzbENzN3RJdHY2X3RQenJkeUxnYm9nd1lOZzNYdWh0QXN3?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-27",
+    "published": "2026-12-27T16:29:10+00:00",
+    "source": "AP News",
+    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+   },
    {
     "date": "2026-12-27",
     "published": "2026-12-27T14:50:03+00:00",
@@ -1391,28 +1397,20 @@
     "source": "The National",
     "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
-   },
-   {
-    "date": "2026-12-26",
-    "published": "2026-12-26T23:02:28+00:00",
-    "source": "DW",
-    "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-28T06:02:27Z"
+  "last_ok_at": "2026-12-28T16:20:43Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T06:02:28Z",
+  "fetched_at": "2026-12-28T16:20:44Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 27,
-  "baseline": 25.0,
-  "baseline_n": 12,
+  "count": 42,
+  "baseline": 27.5,
+  "baseline_n": 18,
   "tier": "정상",
   "history": {
-   "2026-09-27T22": 29,
    "2026-09-28T00": 39,
    "2026-09-28T06": 27,
    "2026-09-28T15": 35,
@@ -1747,14 +1745,15 @@
    "2026-12-27T14": 33,
    "2026-12-27T19": 34,
    "2026-12-27T23": 45,
-   "2026-12-28T06": 27
+   "2026-12-28T06": 27,
+   "2026-12-28T16": 42
   },
-  "last_ok_at": "2026-12-28T06:02:28Z"
+  "last_ok_at": "2026-12-28T16:20:44Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-28T06:02:28Z",
-  "last_ok_at": "2026-12-28T06:02:28Z"
+  "fetched_at": "2026-12-28T16:20:44Z",
+  "last_ok_at": "2026-12-28T16:20:44Z"
  }
 }
