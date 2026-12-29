@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:20:25Z",
+ "generated_at": "2026-12-29T01:00:02Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-28T16:20:25Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,17 +183,21 @@
   "last7d": 1,
   "baseline": 2.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-28T16:20:25Z"
+  "last_ok_at": "2026-12-28T16:20:25Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f444568df40>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-29T01:00:02Z",
+  "stale": true
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T16:20:41Z",
+  "fetched_at": "2026-12-29T01:01:02Z",
   "events": [
    {
     "date": "2026-12-28",
-    "time": "03:39",
-    "iso": "2026-12-28T03:39:49+03:00",
+    "time": "01:03",
+    "iso": "2026-12-28T01:03:00+03:00",
     "city": "제다",
     "type": "피격",
     "weapon": null,
@@ -205,7 +206,7 @@
     "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNnd4dGxVVnNSNGUyOVpua2ptdG5LaG5JSzU1dV9zd2wyWHdtdmp0cFFVZ0NWNWJtS19kclU3UTREeWZxSWs5V3k1aW90cXo5YVJ3clRrZjk0dzBKRWRIMFlnZEVwbzdSbUpJWkw3UVM3QzZjUXfSAXZBVV95cUxPUUNTU1Qxd3JCaVp6WDdVY1RPMGRaU0UzTjBhNXpMMWNkaXlyNThDbXhYRzdocDNBLTlBWU4wX19mNVR0Mk5BMUhjbzUxN1ZkMHltdy0wdGNCYlpwMFRlckd0aFI3VWVDazRFdzU2U0l4T3laMEt3?oc=5",
     "source": "MBC",
-    "outlets": 1
+    "outlets": 2
    },
    {
     "date": "2026-12-27",
@@ -654,20 +655,6 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pOURqUERtQ2xjaW9DSHBHWllHMXR1NEcwR29lbXhvOFhEUmVvUDRxeVNhNngzSWZrcTYyT0lHV0xwSDI5REZBZ3lCaTRQbE8wRy1GWWNBX2FlZw?oc=5",
     "source": "서울신문",
     "outlets": 1
-   },
-   {
-    "date": "2026-11-28",
-    "time": "17:29",
-    "iso": "2026-11-28T17:29:25+03:00",
-    "city": "리야드",
-    "type": "요격",
-    "weapon": "미사일",
-    "lat": 24.71,
-    "lon": 46.68,
-    "title": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5",
-    "source": "뉴스1",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -679,9 +666,9 @@
    },
    "제다": {
     "7d": {
-     "피격": 3
+     "피격": 2
     },
-    "total7d": 3,
+    "total7d": 2,
     "prev7d": {
      "피격": 2
     },
@@ -718,15 +705,13 @@
     "prev_total": 0
    },
    "리야드": {
-    "7d": {
-     "피격": 1
-    },
-    "total7d": 1,
+    "7d": {},
+    "total7d": 0,
     "prev7d": {
-     "피격": 1,
+     "피격": 2,
      "요격": 1
     },
-    "prev_total": 2
+    "prev_total": 3
    },
    "프린스술탄 공군기지": {
     "7d": {},
@@ -805,16 +790,28 @@
    }
   },
   "history_days": 31,
-  "history_since": "2026-11-28",
-  "today": "2026-12-28",
-  "last_ok_at": "2026-12-28T16:20:41Z"
+  "history_since": "2026-11-29",
+  "today": "2026-12-29",
+  "last_ok_at": "2026-12-29T01:01:02Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T16:20:42Z",
+  "fetched_at": "2026-12-29T01:01:03Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-28 19:42",
+    "iso": "2026-12-28T19:42:08+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 204 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وذمار وصعدة والجوف والضالع وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9834 غ…",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4308"
+   },
    {
     "time": "2026-12-27 22:10",
     "iso": "2026-12-27T22:10:01+03:00",
@@ -1259,72 +1256,32 @@
     "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي، في تمام الساعة 8:10مساءٍ. http://t.me/army21ye",
     "text_ko": "예멘군이 사우디아라비아 깊숙한 곳에서 수행한 여러 차례의 특수 군사 작전을 발표하는 중요한 성명, 오후 8시 10분. http://t.me/army21ye",
     "url": "https://t.me/army21ye/4256"
-   },
-   {
-    "time": "2026-12-14 21:33",
-    "iso": "2026-12-14T21:33:22+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 174 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف والبيضاء والحديدة وتعز وحجة وريمة وصعدة ومأرب وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلد…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 조프, 바이다, 호데이다, 타이즈, 하자, 라이마, 사다, 마리브, 이므란 주에 있는 민간 시설을 대상으로 174회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일에 의해 이루어졌으며, 그 결과 여성과 어린이를 포함한 수십 명의 순교자와 부상자가 발생했습니다. 사태가 악화되기 시작한 이래 사우디아라비아-미국 연합군의 공격 총 횟수는...",
-    "url": "https://t.me/army21ye/4255"
-   },
-   {
-    "time": "2026-12-14 20:03",
-    "iso": "2026-12-14T20:03:30+03:00",
-    "places": [
-     "제다"
-    ],
-    "text_ar": "تدعو قواتنا المسلحة كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً وتدعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم، كونه أصبح هدفا مشروعا لقواتنا رداً على استهداف العدو السعودي لميناء رأس عيسى. http://t.me/army21ye",
-    "text_ko": null,
-    "url": "https://t.me/army21ye/4254"
-   },
-   {
-    "time": "2026-12-14 17:12",
-    "iso": "2026-12-14T17:12:21+03:00",
-    "places": [
-     "제다"
-    ],
-    "text_ar": "تدعو قواتنا المسلحة كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً وتدعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم، كونه أصبح هدفا مشروعا لقواتنا رداً على استهداف العدو السعودي لميناء رأس عيسى. http://t.me/army21ye",
-    "text_ko": "우리 군은 모든 근로자, 직원 및 선박에게 즉시 제다 항구를 비울 것을 촉구하며, 사우디아라비아 적군이 라스 이사 항구를 공격한 데 대한 대응으로 우리 군의 정당한 공격 목표가 되었기 때문에 모든 해운 회사에게 안전을 위해 항구에서 멀리 떨어질 것을 촉구합니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4253"
-   },
-   {
-    "time": "2026-12-14 14:22",
-    "iso": "2026-12-14T14:22:09+03:00",
-    "places": [],
-    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع مسلح نوع \"بيرقدار أكنجي\" تركية الصنع تابعة للعدو السعودي وذلك أثناء قيامها بأعمال عدائية في أجواء محافظة الجوف وذلك بسلاح مناسب وتعد هذه هي الطائرة الرابعة من هذا النوع التى تتمكن قواتنا من إسقاطها منذ بدء التصعيد. http://t.me/army21ye",
-    "text_ko": "사우디아라비아 적군의 터키제 '바이락타르 아킨지' 무장 정찰기를 알라의 은총으로 우리 군이 적절한 무기를 사용하여 자우프 주 상공에서 적대 행위를 하던 중 격추하는 데 성공했습니다. 이는 긴장이 고조되기 시작한 이래 우리 군이 격추한 네 번째 같은 기종의 항공기입니다. http://t.me/army21ye",
-    "url": "https://t.me/army21ye/4252"
    }
   ],
   "mentions7d": {
    "카미스무샤이트": 9,
    "타이프": 7,
-   "지잔": 6,
    "리야드": 6,
-   "나즈란": 4,
+   "지잔": 6,
+   "나즈란": 5,
    "제다": 3,
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-28T16:20:42Z"
+  "last_ok_at": "2026-12-29T01:01:03Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T16:20:42Z",
+  "fetched_at": "2026-12-29T01:01:04Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-28T16:20:42Z"
+  "last_ok_at": "2026-12-29T01:01:04Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T16:20:43Z",
+  "fetched_at": "2026-12-29T01:01:04Z",
   "kr": [
    {
     "date": "2026-12-28",
@@ -1364,11 +1321,11 @@
   ],
   "en": [
    {
-    "date": "2026-12-27",
-    "published": "2026-12-27T16:29:10+00:00",
-    "source": "AP News",
-    "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+    "date": "2026-12-28",
+    "published": "2026-12-28T14:46:53+00:00",
+    "source": "Al Jazeera",
+    "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEZ5b3VNbFdPVVJBbkllTW8zUFc0NmwyQWNUTHRIUDNOdzJCbndWS2ZLY3VyMTloOWxkYldfR0paWExXdEczOWRkdjVNeEQ0UWZ1dFdYZDA5ejBUZXFQaUpKY21fV05NLUhiZjh3R3J3di1zdl9UMmVXbkRGTjBJTHZqNllGR0dybnYzNzZMNE1va2xVc1NCdmgwMldOR3ByV0I0RmFwWG7SAa4BQVVfeXFMTlV0MzVwdzUtc241RlNjQjdXQXJXYTJqbXhXdnFIV1RiSWNsbmw0V1FPUFc2aXY5SFN5cURCTUJXZURlSVNlSDNuZW9PdnBXSWdaa0ZnTzROcnJCcS1UQnV5WlQwVEpJVFRqNXh1WVNSMlNTMHloa2ZSSHFrSmNKWWRjU0wzN0tFOU9yaG5Qa2kyTVd2eE9uMnhNek9uQzVVRmRJNmpmcDJRMy1iZXZ3?oc=5"
    },
    {
     "date": "2026-12-27",
@@ -1399,19 +1356,18 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-28T16:20:43Z"
+  "last_ok_at": "2026-12-29T01:01:04Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-28T16:20:44Z",
+  "fetched_at": "2026-12-29T01:01:05Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 42,
-  "baseline": 27.5,
-  "baseline_n": 18,
+  "count": 39,
+  "baseline": 29,
+  "baseline_n": 23,
   "tier": "정상",
   "history": {
-   "2026-09-28T00": 39,
    "2026-09-28T06": 27,
    "2026-09-28T15": 35,
    "2026-09-28T21": 25,
@@ -1746,14 +1702,15 @@
    "2026-12-27T19": 34,
    "2026-12-27T23": 45,
    "2026-12-28T06": 27,
-   "2026-12-28T16": 42
+   "2026-12-28T16": 42,
+   "2026-12-29T01": 39
   },
-  "last_ok_at": "2026-12-28T16:20:44Z"
+  "last_ok_at": "2026-12-29T01:01:05Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-28T16:20:44Z",
-  "last_ok_at": "2026-12-28T16:20:44Z"
+  "fetched_at": "2026-12-29T01:01:05Z",
+  "last_ok_at": "2026-12-29T01:01:05Z"
  }
 }
