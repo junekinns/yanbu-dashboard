@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:00:02Z",
+ "generated_at": "2026-12-29T08:09:58Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,6 +8,9 @@
   "담맘"
  ],
  "mofa": {
+  "ok": true,
+  "error": null,
+  "fetched_at": "2026-12-29T08:09:58Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -181,18 +184,14 @@
    }
   ],
   "last7d": 1,
-  "baseline": 2.5,
+  "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-28T16:20:25Z",
-  "ok": false,
-  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f444568df40>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
-  "fetched_at": "2026-12-29T01:00:02Z",
-  "stale": true
+  "last_ok_at": "2026-12-29T08:09:58Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T01:01:02Z",
+  "fetched_at": "2026-12-29T08:10:14Z",
   "events": [
    {
     "date": "2026-12-28",
@@ -792,12 +791,12 @@
   "history_days": 31,
   "history_since": "2026-11-29",
   "today": "2026-12-29",
-  "last_ok_at": "2026-12-29T01:01:02Z"
+  "last_ok_at": "2026-12-29T08:10:14Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T01:01:03Z",
+  "fetched_at": "2026-12-29T08:10:15Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -809,7 +808,7 @@
      "나즈란"
     ],
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 204 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وذمار وصعدة والجوف والضالع وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9834 غ…",
-    "text_ko": null,
+    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 타이즈, 라흐즈, 마리브, 자마르, 사다, 자우프, 달레, 이므란 주에 있는 민간 시설을 대상으로 204회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일을 통해 이루어졌으며, 그 결과 여성과 어린이를 포함한 수십 명의 순교자와 부상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 9,834회에 달한다.",
     "url": "https://t.me/army21ye/4308"
    },
    {
@@ -1261,28 +1260,42 @@
   "mentions7d": {
    "카미스무샤이트": 9,
    "타이프": 7,
-   "리야드": 6,
    "지잔": 6,
+   "리야드": 6,
    "나즈란": 5,
    "제다": 3,
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-29T01:01:03Z"
+  "last_ok_at": "2026-12-29T08:10:15Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T01:01:04Z",
+  "fetched_at": "2026-12-29T08:10:18Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-29T01:01:04Z"
+  "last_ok_at": "2026-12-29T08:10:18Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T01:01:04Z",
+  "fetched_at": "2026-12-29T08:10:18Z",
   "kr": [
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T04:21:43+00:00",
+    "source": "뉴스1",
+    "title": "예멘 후티 반군 \"사우디, 모카 공격…어린이 포함 최소 15명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yRE1zMzRDSWNvYTM1b21hcmxqOTJTbVNVNzM2TDBDMGFFU28wNlUza09SbExIal94WTUtQnRrVjhHcTBGWmYyb1Q1SmFQdlJmNTh3YTdpQVhEX0JyWkQ0Ymp3?oc=5"
+   },
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T03:18:12+00:00",
+    "source": "연합뉴스",
+    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NY0VMM05iUEpvdTJWbkJEUUJ3b2FzQ0xCbHVLOFlONGFzRWpWemZ3NEtFWFdYRmxLd0x0SHpMUGdLWGlObHQtSkV4dnE0UXlTOGpMN2tXMnZyams?oc=5"
+   },
    {
     "date": "2026-12-28",
     "published": "2026-12-28T10:44:00+00:00",
@@ -1303,29 +1316,15 @@
     "source": "뉴스1",
     "title": "예멘 시장 공습 18명 사망…사우디-후티 진실공방(종합)",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lT19NYmRLZEVqMzVvaFg2aFBDU2RoWGdjNnNYam5VYXNjVTdBRHdGSGE5eWZCV0dGQVk2Y1Z5SEs1LUhNc1hFNTZXaWgwQUM2Y01qNDRmTDdoSmpQOGJGb19B?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T21:46:41+00:00",
-    "source": "뉴시스",
-    "title": "사우디, 예멘 시장과 공장들 폭격..11명 죽고 33명 부상--후티 매체",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82NXNKbkRhVm1hdE80ekRpTHRTLXo1RW1VZEJrZk9tQ0RkclNLYXVDYzV2cG1HVVp0Z0xvZk1EZVBpWi0xMWZmNmF0T2tsaG4wb0V0VVNVN0Zabk1rWjZ0ONIBeEFVX3lxTFBWRkc0NUlZUXFQZ2pJV3pCcWp4b3ZGbVZINlozT0Q1OUJ6cVVHQVl3RkloUnZnYUpmeVQ4SklTZXh4dWQtSGI2MFFmUWUwMlZ2Wld0bDd1VENxbTY0VktOaTA2TXpnY2dEbHdwN1lWcEdnYWhaRHhvaA?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T20:51:00+00:00",
-    "source": "연합뉴스",
-    "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mR3dsLWZiRnlVVzNEY21BWFNNSHFFZWozdEVwYVFqYl9BbmZkUnlOS1FpVlpOdmdWamtEdnBmVXVZQUpkNEhraDUtWlZJRVQzMXRRSzRrczVEbmJUazdEaGVNMWE0cE0?oc=5"
    }
   ],
   "en": [
    {
-    "date": "2026-12-28",
-    "published": "2026-12-28T14:46:53+00:00",
-    "source": "Al Jazeera",
-    "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEZ5b3VNbFdPVVJBbkllTW8zUFc0NmwyQWNUTHRIUDNOdzJCbndWS2ZLY3VyMTloOWxkYldfR0paWExXdEczOWRkdjVNeEQ0UWZ1dFdYZDA5ejBUZXFQaUpKY21fV05NLUhiZjh3R3J3di1zdl9UMmVXbkRGTjBJTHZqNllGR0dybnYzNzZMNE1va2xVc1NCdmgwMldOR3ByV0I0RmFwWG7SAa4BQVVfeXFMTlV0MzVwdzUtc241RlNjQjdXQXJXYTJqbXhXdnFIV1RiSWNsbmw0V1FPUFc2aXY5SFN5cURCTUJXZURlSVNlSDNuZW9PdnBXSWdaa0ZnTzROcnJCcS1UQnV5WlQwVEpJVFRqNXh1WVNSMlNTMHloa2ZSSHFrSmNKWWRjU0wzN0tFOU9yaG5Qa2kyTVd2eE9uMnhNek9uQzVVRmRJNmpmcDJRMy1iZXZ3?oc=5"
+    "date": "2026-12-27",
+    "published": "2026-12-27T19:25:02+00:00",
+    "source": "Reuters",
+    "title": "Houthis claim responsibility for attack on Saudi power station",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
    },
    {
     "date": "2026-12-27",
@@ -1356,19 +1355,18 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-29T01:01:04Z"
+  "last_ok_at": "2026-12-29T08:10:18Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T01:01:05Z",
+  "fetched_at": "2026-12-29T08:10:19Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 39,
-  "baseline": 29,
-  "baseline_n": 23,
+  "count": 36,
+  "baseline": 31,
+  "baseline_n": 13,
   "tier": "정상",
   "history": {
-   "2026-09-28T06": 27,
    "2026-09-28T15": 35,
    "2026-09-28T21": 25,
    "2026-09-29T01": 28,
@@ -1703,14 +1701,15 @@
    "2026-12-27T23": 45,
    "2026-12-28T06": 27,
    "2026-12-28T16": 42,
-   "2026-12-29T01": 39
+   "2026-12-29T01": 39,
+   "2026-12-29T08": 36
   },
-  "last_ok_at": "2026-12-29T01:01:05Z"
+  "last_ok_at": "2026-12-29T08:10:19Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-29T01:01:05Z",
-  "last_ok_at": "2026-12-29T01:01:05Z"
+  "fetched_at": "2026-12-29T08:10:19Z",
+  "last_ok_at": "2026-12-29T08:10:19Z"
  }
 }
