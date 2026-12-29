@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:09:58Z",
+ "generated_at": "2026-12-29T17:07:36Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:09:58Z",
+  "fetched_at": "2026-12-29T17:07:36Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 1,
   "baseline": 3.0,
   "tier": "평시",
-  "last_ok_at": "2026-12-29T08:09:58Z"
+  "last_ok_at": "2026-12-29T17:07:36Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:10:14Z",
+  "fetched_at": "2026-12-29T17:07:51Z",
   "events": [
    {
     "date": "2026-12-28",
@@ -791,12 +791,12 @@
   "history_days": 31,
   "history_since": "2026-11-29",
   "today": "2026-12-29",
-  "last_ok_at": "2026-12-29T08:10:14Z"
+  "last_ok_at": "2026-12-29T17:07:51Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:10:15Z",
+  "fetched_at": "2026-12-29T17:07:52Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1260,28 +1260,49 @@
   "mentions7d": {
    "카미스무샤이트": 9,
    "타이프": 7,
-   "지잔": 6,
-   "리야드": 6,
    "나즈란": 5,
+   "리야드": 5,
+   "지잔": 4,
    "제다": 3,
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-29T08:10:15Z"
+  "last_ok_at": "2026-12-29T17:07:52Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:10:18Z",
+  "fetched_at": "2026-12-29T17:07:53Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-29T08:10:18Z"
+  "last_ok_at": "2026-12-29T17:07:53Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:10:18Z",
+  "fetched_at": "2026-12-29T17:07:53Z",
   "kr": [
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T16:40:18+00:00",
+    "source": "연합뉴스",
+    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 사망\"(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2cTdtNERucWhOREtFanJOcFVDd0xNQjJUSU5BRlp6dWM2cVBFY085MjUtTW56bTEwWnRoMFdocGZkQU5IU0VaU2hJZWtUTnRNcEFhdlEyMlRfRGfSAWBBVV95cUxPVFIxOG5LYjlaSWtBZE9qM1BNcVZTLTZuMTJJcjdYNGRhWEVyNjRPMHN6NjFwUXlUSENfY3BjcFBUamtzMWgtU1ZoU0pYREo3WHpreTd6cGpLdzBqemNQQng?oc=5"
+   },
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T10:12:48+00:00",
+    "source": "뉴시스",
+    "title": "후티 반군, \"사우디의 모차 항 공습으로 26명 사망…어린이 포함\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QeVd3c09FMTlXcUJUVkRtWjlCdWE5N09UenlQc050N0o2YkpsYUpCUTN4d3k0VWZYTTBBZkhDQnpBcFVvT3dmWDNZLTY2OU94TUZEQ0NfdllmbTdRRGVkTNIBeEFVX3lxTE92THlaeGprdUM3STBfSm5ObXVKZ1pJRDZUc3BOaFViamhYdUkzM0xqZk5DRGpCUmVSdVpTeWx0MXRYcmZMcmFCZVdnUjVlTlVLdHlDYWNwaHZDVThpZmZsSUx5b0hDbkhZRHZPUWVueVFFenplSVZtVQ?oc=5"
+   },
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T05:08:54+00:00",
+    "source": "SBS",
+    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHlXVDZ2MG9aS1o5elFyaXRZSWt3N0Z5N3B4UVZkV0VncmlmNUZ5WDZiM3hmdC04WWYwRDBHTlZBX0l2YWFtWXN1Tnk5c25JdWFycUV1b2lSbnBGdlFMV04tZElUSUM3NlNPRGdFMUloa3ExVTZsZFRlQUtISGtOVzk3M1pySHB5MTlMbUxR?oc=5"
+   },
    {
     "date": "2026-12-29",
     "published": "2026-12-29T04:21:43+00:00",
@@ -1290,35 +1311,28 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yRE1zMzRDSWNvYTM1b21hcmxqOTJTbVNVNzM2TDBDMGFFU28wNlUza09SbExIal94WTUtQnRrVjhHcTBGWmYyb1Q1SmFQdlJmNTh3YTdpQVhEX0JyWkQ0Ymp3?oc=5"
    },
    {
-    "date": "2026-12-29",
-    "published": "2026-12-29T03:18:12+00:00",
-    "source": "연합뉴스",
-    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NY0VMM05iUEpvdTJWbkJEUUJ3b2FzQ0xCbHVLOFlONGFzRWpWemZ3NEtFWFdYRmxLd0x0SHpMUGdLWGlObHQtSkV4dnE0UXlTOGpMN2tXMnZyams?oc=5"
-   },
-   {
     "date": "2026-12-28",
     "published": "2026-12-28T10:44:00+00:00",
     "source": "채널A",
     "title": "“알라 도움으로 4차례 공격”…후티, 사우디 발전시설 공격",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoOEJxUDNETVlrbUowUDJOYlduYXRTSnJpZTRjM1AyT3Bibm9fSjgwLWhQTVBZbW9TbTdWWUNQU18xSnFqbm4zQXpnQ1dEZDAtLWMySzZwVFEyMmpPSEHSAWNBVV95cUxPOTB6V0JIZkQwQ3F5OEYzdE1LelI2RzhlS0NlQURuTEN1WGFhVG1FT095X212X2p4bmUyWGdpWUFCaWJiVlpic05wVnhfWF9kbEN4NHBlV3d1MlFma0JJaUhYYnM?oc=5"
-   },
-   {
-    "date": "2026-12-28",
-    "published": "2026-12-28T00:39:49+00:00",
-    "source": "MBC",
-    "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNnd4dGxVVnNSNGUyOVpua2ptdG5LaG5JSzU1dV9zd2wyWHdtdmp0cFFVZ0NWNWJtS19kclU3UTREeWZxSWs5V3k1aW90cXo5YVJ3clRrZjk0dzBKRWRIMFlnZEVwbzdSbUpJWkw3UVM3QzZjUXfSAXZBVV95cUxPUUNTU1Qxd3JCaVp6WDdVY1RPMGRaU0UzTjBhNXpMMWNkaXlyNThDbXhYRzdocDNBLTlBWU4wX19mNVR0Mk5BMUhjbzUxN1ZkMHltdy0wdGNCYlpwMFRlckd0aFI3VWVDazRFdzU2U0l4T3laMEt3?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T22:49:37+00:00",
-    "source": "뉴스1",
-    "title": "예멘 시장 공습 18명 사망…사우디-후티 진실공방(종합)",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lT19NYmRLZEVqMzVvaFg2aFBDU2RoWGdjNnNYam5VYXNjVTdBRHdGSGE5eWZCV0dGQVk2Y1Z5SEs1LUhNc1hFNTZXaWgwQUM2Y01qNDRmTDdoSmpQOGJGb19B?oc=5"
    }
   ],
   "en": [
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T16:47:42+00:00",
+    "source": "The New York Times",
+    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5"
+   },
+   {
+    "date": "2026-12-29",
+    "published": "2026-12-29T10:49:43+00:00",
+    "source": "Arab News",
+    "title": "Saudi Arabia vows to defend its people against missile, drone attacks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBHX3Izd0thNGxva1owSU52VjU0UkdRdDJBNEhZRnlua2JIMWVEMU1fMXJ5MFpuVmlyODlkbVZsbldWSzJXNlJxTmktNW4xdEtyenVzWV9HS216c1FXWmFTRjdZTzRQWXdrLXEyeVlfcVBIaVItOVlMcDFsMXZsN3hFd2JXc0kwNjIwcUlpRWVUMkR0dU92c25uT3BaX1VKN3RKNF91VFozazBabE03WG5UWQ?oc=5"
+   },
    {
     "date": "2026-12-27",
     "published": "2026-12-27T19:25:02+00:00",
@@ -1339,35 +1353,20 @@
     "source": "Reuters",
     "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T12:01:12+00:00",
-    "source": "BBC",
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYnowTUxYcE4zVk9PVGZIb2FWeWZya0JWenQxenYyZFJFX2xqRVJtMUgtTnBteXR1ajdyOVRyOTRCOUJIVGxCMUYyUzBRMnRXQUJucUFZbWpkclk?oc=5"
-   },
-   {
-    "date": "2026-12-27",
-    "published": "2026-12-27T04:29:31+00:00",
-    "source": "The National",
-    "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-29T08:10:18Z"
+  "last_ok_at": "2026-12-29T17:07:53Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-29T08:10:19Z",
+  "fetched_at": "2026-12-29T17:07:54Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 36,
-  "baseline": 31,
-  "baseline_n": 13,
+  "count": 24,
+  "baseline": 28.0,
+  "baseline_n": 14,
   "tier": "정상",
   "history": {
-   "2026-09-28T15": 35,
    "2026-09-28T21": 25,
    "2026-09-29T01": 28,
    "2026-09-29T08": 41,
@@ -1702,14 +1701,15 @@
    "2026-12-28T06": 27,
    "2026-12-28T16": 42,
    "2026-12-29T01": 39,
-   "2026-12-29T08": 36
+   "2026-12-29T08": 36,
+   "2026-12-29T17": 24
   },
-  "last_ok_at": "2026-12-29T08:10:19Z"
+  "last_ok_at": "2026-12-29T17:07:54Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-29T08:10:19Z",
-  "last_ok_at": "2026-12-29T08:10:19Z"
+  "fetched_at": "2026-12-29T17:07:55Z",
+  "last_ok_at": "2026-12-29T17:07:55Z"
  }
 }
