@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:00:20Z",
+ "generated_at": "2026-12-30T14:04:37Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:20Z",
+  "fetched_at": "2026-12-30T14:04:37Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 1,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-30T06:00:20Z"
+  "last_ok_at": "2026-12-30T14:04:37Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:36Z",
+  "fetched_at": "2026-12-30T14:04:52Z",
   "events": [
    {
     "date": "2026-12-30",
@@ -764,12 +764,12 @@
   "history_days": 31,
   "history_since": "2026-11-30",
   "today": "2026-12-30",
-  "last_ok_at": "2026-12-30T06:00:36Z"
+  "last_ok_at": "2026-12-30T14:04:52Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:37Z",
+  "fetched_at": "2026-12-30T14:04:53Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1195,26 +1195,26 @@
    "아브하": 1,
    "메디나": 1
   },
-  "last_ok_at": "2026-12-30T06:00:37Z"
+  "last_ok_at": "2026-12-30T14:04:53Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:38Z",
+  "fetched_at": "2026-12-30T14:04:54Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-30T06:00:38Z"
+  "last_ok_at": "2026-12-30T14:04:54Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:38Z",
+  "fetched_at": "2026-12-30T14:04:54Z",
   "kr": [
    {
     "date": "2026-12-30",
-    "published": "2026-12-30T05:54:00+00:00",
+    "published": "2026-12-30T06:15:00+00:00",
     "source": "한겨레",
-    "title": "후티 “에너지시설 등 4곳 공습” 사우디 공격에 맞대응",
+    "title": "후티 “에너지시설 등 4곳 공습” 사우디에 맞대응…추가 공격 예고도",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zb2JhelpNYTk1WTZuLVlzaVBXby1mMWtHOHU0c3ctd252SGY0QktjVmd6MkhVQ3FBeDZQTlNXbXg5REhjd1Y2SDBCR0Z6TEd5Wk1HclpsNjdZOW44R0xNNFQxZW9TdVJTaTQ2NWRJU2hWMjA?oc=5"
    },
    {
@@ -1249,10 +1249,24 @@
   "en": [
    {
     "date": "2026-12-30",
-    "published": "2026-12-30T04:41:48+00:00",
+    "published": "2026-12-30T13:25:19+00:00",
     "source": "Reuters",
-    "title": "Oil falls more than 1% as US stockpiles rise",
+    "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T10:37:07+00:00",
+    "source": "Reuters",
+    "title": "Oil falls more than 2% on rising US inventories",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T09:27:24+00:00",
+    "source": "France 24",
+    "title": "Tanker hit at Saudi Arabian port",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zSFJkcDRXZVZQT05uZUFZZl80bVk1WXdFMzBwM1FCMXBlYU1nZnNZdGFtQlZCMDl1UlpjQmZfRWpUN1pLd2VTSTctTWZOeW4tUTZadkpwX0RDWlFWNDlWV3RLSHM1VXdNYmlCOA?oc=5"
    },
    {
     "date": "2026-12-30",
@@ -1262,40 +1276,25 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
    },
    {
-    "date": "2026-12-30",
-    "published": "2026-12-30T02:42:00+00:00",
-    "source": "CNBC",
-    "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQm1ZWnYwX1JmSmt1aXBwLXZTc0NiakFpN3hKa0NSLW91LTdYTkJhbS1DQXRzRmE1eHNTbnN3TWF4b19iaG9oeXBFcmpFLVdPOFRid0dwNTFqaWxnNGxTY3JNdnh5S1Zsc3hyWGx2dmdtdzY4ejdrYtIBfkFVX3lxTE9YdXJBdW9vU0xFMXNOQ0lSNVZURS1NQWNOb2dxZUtWZXVoRUEyaWFWSldiaWpjM0hVTHlWdnRmN2haTDh4MGpJdFpWRlh6UEg2X3N4Y3RjRVZJSG1yQVRBbGVMa2RHYm9PQUptTVY1YmRremp1cGpoTGpLNGhtQQ?oc=5"
-   },
-   {
     "date": "2026-12-29",
     "published": "2026-12-29T16:47:43+00:00",
     "source": "The New York Times",
     "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5"
-   },
-   {
-    "date": "2026-12-29",
-    "published": "2026-12-29T10:49:41+00:00",
-    "source": "Arab News",
-    "title": "Saudi Arabia vows to defend its people against missile, drone attacks",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHVZMlJpazllaGdQNWN6OUpTQ3p4MVNhbWVPaEk2VG1PWlAxeEVzaGNlclVoQkNjT0Z1dVdkQmZtVER3ZW5hbHhCNjNVQTB6R0wta0gwX0g3Z1lvS1VaaUlYZXQ0S0paQVRQbmgxZHhzOWtwZ2IzTFlnR2pidnMtT21jejRmQml0NHBob2JlLXpLbDNWV2ExME0zUUc3a0JGT3d1QnZBRjZBZ19ma1cyVllkV1Y?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-30T06:00:38Z"
+  "last_ok_at": "2026-12-30T14:04:54Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T06:00:39Z",
+  "fetched_at": "2026-12-30T14:04:55Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 28,
-  "baseline": 25.0,
+  "count": 39,
+  "baseline": 25.5,
   "baseline_n": 12,
   "tier": "정상",
   "history": {
-   "2026-09-29T08": 41,
    "2026-09-29T15": 40,
    "2026-09-29T20": 25,
    "2026-09-30T00": 43,
@@ -1630,14 +1629,15 @@
    "2026-12-29T08": 36,
    "2026-12-29T17": 24,
    "2026-12-29T23": 35,
-   "2026-12-30T06": 28
+   "2026-12-30T06": 28,
+   "2026-12-30T14": 39
   },
-  "last_ok_at": "2026-12-30T06:00:39Z"
+  "last_ok_at": "2026-12-30T14:04:55Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-30T06:00:40Z",
-  "last_ok_at": "2026-12-30T06:00:40Z"
+  "fetched_at": "2026-12-30T14:04:55Z",
+  "last_ok_at": "2026-12-30T14:04:55Z"
  }
 }
