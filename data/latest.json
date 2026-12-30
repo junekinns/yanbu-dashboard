@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:04:37Z",
+ "generated_at": "2026-12-30T23:35:14Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-30T14:04:37Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,13 +183,31 @@
   "last7d": 1,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-30T14:04:37Z"
+  "last_ok_at": "2026-12-30T14:04:37Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f0ca3a91bb0>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2026-12-30T23:35:14Z",
+  "stale": true
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T14:04:52Z",
+  "fetched_at": "2026-12-30T23:36:14Z",
   "events": [
+   {
+    "date": "2026-12-30",
+    "time": "23:52",
+    "iso": "2026-12-30T23:52:32+03:00",
+    "city": "리야드",
+    "type": "피격",
+    "weapon": null,
+    "lat": 24.71,
+    "lon": 46.68,
+    "title": "후티 \"리야드 발전소 등 타격\"‥사우디 기반시설 잇단 공격",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqQ1VuUFJkMXM2QTl0UkhTTmNucUtRSUJ2TmtFODgwbkR3eFUyYkVvM3lnTGtjOUhJc1BQTWp3QVozY0ZyRW84TjVZR20wY0NKYmRKdjBNSkNaMlFrYnBja0MwV01GWTM3djd4TWdhTFkxMHlBV1HSAXZBVV95cUxObGNCNmEzQklIVUpFXzBNX2hNRFR5cUltWHFaM3ROS09RXzdneEV3c29TMzJON1E3OURMVlFnd2NEY0x3SS16a2lBd2ZRZHF3SnMwc3N5MEpnTldRUHlROFpyVk9qOFBYWjMxVUtkOGU2S3U5R2V3?oc=5",
+    "source": "MBC",
+    "outlets": 1
+   },
    {
     "date": "2026-12-30",
     "time": "02:05",
@@ -612,20 +627,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OYVZ3Q1BQR2VkVUFMOElIbDhObjJFMVFPS3Bka3M1X3lta0NfcXpYV1FCNEFLajFmeFZ4ZkF1YjdZUEJvQTlJa2VReWxCRWFnRk5sMENUYXJUc0XSAWBBVV95cUxPMVlyRjRxc1VaOENzNXBWNGotbDhIOVpGdC1mZFdmQ3l4OTlhUkFfV0lUcUY3X3YxZzBiQVRLZnNjVFZlMGpaZExTMnd3al9FWEdzT0tVWDQ3bmhwdkFoekw?oc=5",
     "source": "연합뉴스",
     "outlets": 4
-   },
-   {
-    "date": "2026-11-30",
-    "time": "07:45",
-    "iso": "2026-11-30T07:45:56+03:00",
-    "city": "제다",
-    "type": "피격",
-    "weapon": null,
-    "lat": 21.49,
-    "lon": 39.19,
-    "title": "후티, 사우디 제다 등 5곳 타격…사우디는 24곳 공격",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DVGxaSWtHSldDN0FRdEVJT3g2bEh0YmVqZ1liRnNQVG1jQ3NlM1VLYjAyX19SeDFjRzU5N1ZLNGRRcFJwMU9VRDg3RE9vQVFsb1Vnc0wxZmxrVHZIWVlMbNIBeEFVX3lxTFAwdWp1N3ZLdjg1dl8zV3dCeXNVX2ZEMlpmdGZoVzBlTV9sb1N6Y0pjVDE2Qm1sWE9jUUYyRnhMQkVsNnEyYW1Eb1RKdjBNUEVyTG0wbWM4N1loV3EyNVlVbEc5UTMwNUxSb1RiSU15V1hJS0NJdVU2Vw?oc=5",
-    "source": "뉴시스",
-    "outlets": 1
    }
   ],
   "tempo": {
@@ -676,8 +677,10 @@
     "prev_total": 0
    },
    "리야드": {
-    "7d": {},
-    "total7d": 0,
+    "7d": {
+     "피격": 1
+    },
+    "total7d": 1,
     "prev7d": {
      "피격": 2
     },
@@ -735,10 +738,9 @@
     "7d": {},
     "total7d": 0,
     "prev7d": {
-     "피격": 3,
-     "공습": 1
+     "피격": 2
     },
-    "prev_total": 4
+    "prev_total": 2
    },
    "아브하": {
     "7d": {
@@ -761,17 +763,91 @@
     "prev_total": 0
    }
   },
-  "history_days": 31,
-  "history_since": "2026-11-30",
-  "today": "2026-12-30",
-  "last_ok_at": "2026-12-30T14:04:52Z"
+  "history_days": 29,
+  "history_since": "2026-12-03",
+  "today": "2026-12-31",
+  "last_ok_at": "2026-12-30T23:36:14Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T14:04:53Z",
+  "fetched_at": "2026-12-30T23:36:15Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
+   {
+    "time": "2026-12-31 01:48",
+    "iso": "2026-12-31T01:48:18+03:00",
+    "places": [
+     "리야드"
+    ],
+    "text_ar": "تدعو القوات المسلحة لإخلاء برج المجدول التجاري في عاصمة العدو السعودي الرياض فوراً وتدعو كل العاملين فيه والمتواجدين بجواره من المواطنين لإخلاء الموقع فوراً كونه أصبح هدفاً مشروعاً لقواتنا المسلحة وذلك رداً على مجازر العدو السعودي بحق شعبنا واستهدافه للأعيان المدنية من مصانع ومدارس ومساكن وموانئ وغير ذلك. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4322"
+   },
+   {
+    "time": "2026-12-30 21:08",
+    "iso": "2026-12-30T21:08:27+03:00",
+    "places": [
+     "타이프",
+     "카미스무샤이트",
+     "나즈란"
+    ],
+    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 244 غارة جوية وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة وعمران والضالع والجوف ومأرب والبيضاء وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى جلُّهم من النساء والأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء ال…",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4321"
+   },
+   {
+    "time": "2026-12-30 19:00",
+    "iso": "2026-12-30T19:00:26+03:00",
+    "places": [],
+    "text_ar": "تمكنت قواتنا المسلحة بفضل الله من إسقاط طائرة استطلاع مسلح نوع \"بيرقدار تي بي2 Bayraktar TB2\"تركية الصنع تابعة للعدو السعودي أثناء قيامها بأعمال عدائية في أجواء محافظة صعدة وذلك بسلاح مناسب. وتعد هذه الطائرة الثانية من هذا النوع التي تم إسقاطها من قبل قواتنا منذ بدء التصعيد. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4320"
+   },
+   {
+    "time": "2026-12-30 18:40",
+    "iso": "2026-12-30T18:40:19+03:00",
+    "places": [
+     "제다",
+     "리야드",
+     "지잔",
+     "아브하"
+    ],
+    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ أربع عمليات عسكرية نوعية في العمق السعودي، استهدفت محطة الكهرباء رقم (8) في الرياض، وميناء جدة، وميناء جيزان الاقتصادي وسفينة نفطية فيه، ومطار أبها الدولي، محققة إصابات دقيقة ومباشرة. وذلك يأتي رداً على العدوان السعودي وجرائمه بحق شعبنا واستهدافه سبل عيش مواطنينا والمنشآت المدنية في بلدنا. جودة منخفضة http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4315"
+   },
+   {
+    "time": "2026-12-30 18:40",
+    "iso": "2026-12-30T18:40:18+03:00",
+    "places": [
+     "제다",
+     "리야드",
+     "지잔",
+     "아브하"
+    ],
+    "text_ar": "بيانٌ صادرٌ عن القواتِ المسلحةِ اليمنيةِ بسمِ اللهِ الرحمنِ الرحيمِ قالَ تعالى: {فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ} صدقَ اللهُ العظيم في إطارِ الردِّ على العدوانِ السعوديِّ الغاشمِ على بلدِنا وردًّا على جرائمِهِ الوحشيةِ بحقِّ شعبِنا واستهدافِهِ لسُبُلٍ عيشِ المواطنينَ والأعيانِ المدنيةِ من مصانعَ وموانئَ وسفنٍ نفطيةٍ وغير ذلك نفذتِ القواتُ المسلحةُ ا…",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4314"
+   },
+   {
+    "time": "2026-12-30 17:37",
+    "iso": "2026-12-30T17:37:58+03:00",
+    "places": [
+     "메디나"
+    ],
+    "text_ar": "تنفي القوات المسلحة اليمنية نفياً قاطعا ما يدعيه العدو من استهداف لمدينة تعز بصاروخ باليستي وتؤكد أنها لم تطلق أي صاروخ باتجاه المدينة. وتؤكد أنها لم تستهدف مدينة تعز طوال المراحل الماضية بأي صاروخ بالستي فهي حريصة كل الحرص على أبناء بلدنا وشعبنا وعلى سلامة المدنيين. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4313"
+   },
+   {
+    "time": "2026-12-30 17:29",
+    "iso": "2026-12-30T17:29:17+03:00",
+    "places": [],
+    "text_ar": "بيان مهم للقوات المسلحة اليمنية للإعلان عن عدد من العمليات العسكرية النوعية داخل العمق السعودي في تمام الساعة 6:40 مساء. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4312"
+   },
    {
     "time": "2026-12-29 23:39",
     "iso": "2026-12-29T23:39:29+03:00",
@@ -809,6 +885,18 @@
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 204 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وذمار وصعدة والجوف والضالع وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت عشرات الشهداء والجرحى بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 9834 غ…",
     "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 통해 수도 사나, 타이즈, 라흐즈, 마리브, 자마르, 사다, 자우프, 달레, 이므란 주에 있는 민간 시설을 대상으로 204회의 공습과 미사일 공격을 가했습니다. 이 공격은 카미스 무샤이트와 타이프 기지에서 이륙한 전투기와 나즈란에서 발사된 미사일을 통해 이루어졌으며, 그 결과 여성과 어린이를 포함한 수십 명의 순교자와 부상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 9,834회에 달한다.",
     "url": "https://t.me/army21ye/4308"
+   },
+   {
+    "time": "2026-12-27 22:10",
+    "iso": "2026-12-27T22:10:47+03:00",
+    "places": [
+     "제다",
+     "리야드",
+     "지잔"
+    ],
+    "text_ar": "بيان القوات المسلحة اليمنية بشأن تنفيذ أربع عمليات عسكرية نوعية استهدفت الأولى محطة الكهرباء رقم (8) في الرياض، والثانية استهدفت أربعة أهداف في ميناء جدة، والثالثة استهدفت مقر قوات اللواء الثامن عشر في جيزان، أما العملية الرابعة فقد استهدفت هدفا حساسا في عاصمة العدو السعودي الرياض، وحققت العمليات أهدافها بنجاح بفضل الله. http://t.me/army21ye",
+    "text_ko": null,
+    "url": "https://t.me/army21ye/4304"
    },
    {
     "time": "2026-12-27 22:10",
@@ -1170,46 +1258,55 @@
     "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 144 غارة جوية وصاروخا استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وصعدة والبيضاء والحديدة والجوف وعمران وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 816…",
     "text_ko": "지난 24시간 동안 사우디아라비아 공군은 F-15와 타이푼 전투기를 동원하여 카미스 무샤이트와 타이프 기지에서 이륙하여 수도 사나, 타이즈, 라흐즈, 마리브, 사다, 바이다, 호데이다, 자우프, 이므란 주를 대상으로 144회의 공습과 미사일 공격을 가했으며, 나즈란에서는 미사일 공격을 가하여 여성과 어린이를 포함한 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총 횟수는 816회에 달합니다...",
     "url": "https://t.me/army21ye/4265"
-   },
-   {
-    "time": "2026-12-16 20:16",
-    "iso": "2026-12-16T20:16:53+03:00",
-    "places": [
-     "타이프",
-     "카미스무샤이트",
-     "나즈란"
-    ],
-    "text_ar": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 97 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في محافظات صعدة وتعز ولحج والجوف ومأرب والضالع وإب وذلك من خلال طائرات \"F-15\" و \"تايفون\" أقلعت من قاعدتي خميس مشيط والطائف والعدوان الصاروخي من نجران وخلفت شهداء وجرحى من المدنيين بينهم نساء وأطفال. ليبلغ إجمالي غارات العدوان السعودي الأمريكي منذ بدء التصعيد على بلدِنا 8024 غارة جوية وصاروخا. http:…",
-    "text_ko": "지난 24시간 동안 사우디아라비아 공군은 카미스 무샤이트와 타이프 기지에서 이륙한 F-15와 타이푼 전투기를 통해 사다, 타이즈, 라흐즈, 자우프, 마리브, 달레, 이브 주에 있는 민간 시설을 겨냥한 97회의 공습과 미사일 공격을 감행했으며, 나즈란에서 발사된 미사일 공격으로 여성과 어린이를 포함한 민간인 사상자가 발생했습니다. 우리나라에 대한 공격이 격화되기 시작한 이래 사우디아라비아-미국 연합군의 공습 총계는 8,024회의 공습과 미사일 공격에 이릅니다. http:…",
-    "url": "https://t.me/army21ye/4264"
    }
   ],
   "mentions7d": {
+   "리야드": 9,
+   "지잔": 9,
    "카미스무샤이트": 8,
    "나즈란": 7,
    "타이프": 7,
-   "지잔": 6,
-   "리야드": 5,
-   "제다": 3,
-   "얀부": 2,
-   "아브하": 1,
-   "메디나": 1
+   "제다": 6,
+   "아브하": 3,
+   "메디나": 2,
+   "얀부": 2
   },
-  "last_ok_at": "2026-12-30T14:04:53Z"
+  "last_ok_at": "2026-12-30T23:36:15Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T14:04:54Z",
+  "fetched_at": "2026-12-30T23:36:20Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-30T14:04:54Z"
+  "last_ok_at": "2026-12-30T23:36:20Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T14:04:54Z",
+  "fetched_at": "2026-12-30T23:36:21Z",
   "kr": [
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T21:08:03+00:00",
+    "source": "국민일보",
+    "title": "후티, 사우디 발전소·공항 등 공격⋯ “홍해 항구 떠나라” 경고",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01dmI4NXV0aDU1bzAtaURNTjAwV0h6djlQVWYtNDUtZDhUa1llQXd5MWhVN1l1ZUxlaXRCajZRV2ZvT3dPMXdZOVlUbjB4cGJTcFV3UExlVmU?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T20:52:32+00:00",
+    "source": "MBC",
+    "title": "후티 \"리야드 발전소 등 타격\"‥사우디 기반시설 잇단 공격",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqQ1VuUFJkMXM2QTl0UkhTTmNucUtRSUJ2TmtFODgwbkR3eFUyYkVvM3lnTGtjOUhJc1BQTWp3QVozY0ZyRW84TjVZR20wY0NKYmRKdjBNSkNaMlFrYnBja0MwV01GWTM3djd4TWdhTFkxMHlBV1HSAXZBVV95cUxObGNCNmEzQklIVUpFXzBNX2hNRFR5cUltWHFaM3ROS09RXzdneEV3c29TMzJON1E3OURMVlFnd2NEY0x3SS16a2lBd2ZRZHF3SnMwc3N5MEpnTldRUHlROFpyVk9qOFBYWjMxVUtkOGU2S3U5R2V3?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T19:30:00+00:00",
+    "source": "동아일보",
+    "title": "다시 불붙은 홍해… 후티, 사우디 시설 3곳 공습",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kNWJEc0o0VHp1NHVUUm1YTm1Weklsb0g4WktGdE1ZQUxYb1VMbFFvTFQyQjl1VVZyUm5NeWQwdmZOVUhHWFZmLWRrb05NYUVta0tsMDRuWklHWklwbDNETEN6RE9DeUh2MU5zOG9KUkM5ODDSAWZBVV95cUxQV1c1MnQyUThsYjVhQl9sbW5YRjdiQTZhaUZhNXpvNTBNcjQ5VTVVZk9wRjNzc0daeW9kQ2J4YXhUTFZXOU5lZ19kTlk2cUhaT09kSjFhd1Y0TlZ5bTVDTXZZZmxxSWc?oc=5"
+   },
    {
     "date": "2026-12-30",
     "published": "2026-12-30T06:15:00+00:00",
@@ -1223,42 +1320,35 @@
     "source": "뉴스1",
     "title": "예멘 후티, 사우디 에너지시설 공격 주장…항구 7곳 대피 경고",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpaGVoWnZuZDBZTlhBZl9xZ2xacW1UYlF6bXpKVDFrdldPaW9rX3FMelBFRGdhM3U5U0ZTTmFIWnZUVDd3Z0dtTUY2LVBlTkFFQXpIRl80OEx2eUt5dnNCMEx3?oc=5"
-   },
-   {
-    "date": "2026-12-30",
-    "published": "2026-12-30T00:41:00+00:00",
-    "source": "KBS",
-    "title": "후티 “사우디 에너지 시설 3곳 공격…아브하 공항 운항 중단”",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSnBjVHFncWRiNEExZTRIZ2Z0Q0ZadkFIU3pQU09hckxBQkdQUXN6NkNSa2YwVG04djJBQjlVMFdPREstcFFDRHVsbE1jR1JfS01RS2trcGEybkE?oc=5"
-   },
-   {
-    "date": "2026-12-29",
-    "published": "2026-12-29T23:05:48+00:00",
-    "source": "연합뉴스",
-    "title": "후티 \"사우디 에너지시설 3곳 공격…아브하 공항 운항중단\" 주장",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40b0k3NEpUSVBfdlhlNVhEQzNVTmpxQVp3Ml9OVzZyWnlyM29KOXZ5Y0gtN1prWWp5eWwzTk5XVUl0ZEJJSDllNjh1Q2RxemRkMjhybDBaSC10NHPSAWBBVV95cUxPRjNBTUxEbjJpalROQnpEMVBfX1pfcjZvVVZLbEV4SFpxSjhUcmVlSjJqT01fc2ZwNjJfNmQtRFhtNWZadE9vNGpVcjhRUExKLWhDM1ljTTJpLXVWbVNtaDY?oc=5"
-   },
-   {
-    "date": "2026-12-29",
-    "published": "2026-12-29T22:36:06+00:00",
-    "source": "뉴시스",
-    "title": "예멘 후티군, 사우디 국제공항· 석유 시설들 4 차례 공습했다 주장",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ldnh4OXBlNDBtOUhnSDRHZVdtZXh2N1BxZkJOcC1wWE9DMWtFbUNmWk1vaDVWRUswc19IWjdnUmh1ZXRJWmVQck55cnhTblBPVWxCaFpRUWhoMGZmbEV6U9IBeEFVX3lxTFB0UmdlVTZqY1N2U2RQME1Oam80emRqV1NxVVRtdUNIdDlMSmE2VWNwMkttYnA3YWZYcFFNSFdWYm1VTEQ1RlNOUWtYOWxhLXdHRGFsNVp6VEhQVkVKOGZFR2hyMFo3T0RrX0Q5RjFDNkRrMTllVGpsLQ?oc=5"
    }
   ],
   "en": [
    {
     "date": "2026-12-30",
-    "published": "2026-12-30T13:25:19+00:00",
+    "published": "2026-12-30T23:06:08+00:00",
     "source": "Reuters",
-    "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5"
+    "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
    },
    {
     "date": "2026-12-30",
-    "published": "2026-12-30T10:37:07+00:00",
+    "published": "2026-12-30T22:41:00+00:00",
+    "source": "The Guardian",
+    "title": "Yemen’s Houthis attack Saudi ports, airport and power station",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T20:45:31+00:00",
+    "source": "Arab News",
+    "title": "Saudi vice foreign minister receives Bahraini ministers in Riyadh",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncySG9tRExoejNEODM2UXJRVmFjTkRyZWYtLTB6OXhvandkZS02V3BVLWktV0hSNkNuMEpEVzdNT25vV25hTnlneS1PTUY2X3JyMkV5anczY0pQQTBLdjRYVktZZnhJbzZ1dWFIVmFJYkRPZnFVTHNYNEVud09XVnk2R1U4aWl3VlNyZmdEZjhlS2pRR3UxVzdxNVBvMGVyQ2wxZkxVUWtDaXpTM2EyYQ?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T19:49:48+00:00",
     "source": "Reuters",
-    "title": "Oil falls more than 2% on rising US inventories",
+    "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
    },
    {
@@ -1267,35 +1357,20 @@
     "source": "France 24",
     "title": "Tanker hit at Saudi Arabian port",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zSFJkcDRXZVZQT05uZUFZZl80bVk1WXdFMzBwM1FCMXBlYU1nZnNZdGFtQlZCMDl1UlpjQmZfRWpUN1pLd2VTSTctTWZOeW4tUTZadkpwX0RDWlFWNDlWV3RLSHM1VXdNYmlCOA?oc=5"
-   },
-   {
-    "date": "2026-12-30",
-    "published": "2026-12-30T04:31:16+00:00",
-    "source": "Al Jazeera",
-    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
-   },
-   {
-    "date": "2026-12-29",
-    "published": "2026-12-29T16:47:43+00:00",
-    "source": "The New York Times",
-    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-30T14:04:54Z"
+  "last_ok_at": "2026-12-30T23:36:21Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-30T14:04:55Z",
+  "fetched_at": "2026-12-30T23:36:22Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 39,
-  "baseline": 25.5,
-  "baseline_n": 12,
+  "count": 27,
+  "baseline": 29,
+  "baseline_n": 23,
   "tier": "정상",
   "history": {
-   "2026-09-29T15": 40,
    "2026-09-29T20": 25,
    "2026-09-30T00": 43,
    "2026-09-30T06": 43,
@@ -1630,14 +1705,15 @@
    "2026-12-29T17": 24,
    "2026-12-29T23": 35,
    "2026-12-30T06": 28,
-   "2026-12-30T14": 39
+   "2026-12-30T14": 39,
+   "2026-12-30T23": 27
   },
-  "last_ok_at": "2026-12-30T14:04:55Z"
+  "last_ok_at": "2026-12-30T23:36:22Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-30T14:04:55Z",
-  "last_ok_at": "2026-12-30T14:04:55Z"
+  "fetched_at": "2026-12-30T23:36:22Z",
+  "last_ok_at": "2026-12-30T23:36:22Z"
  }
 }
