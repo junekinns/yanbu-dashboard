@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:16:50Z",
+ "generated_at": "2026-12-31T17:49:49Z",
  "pinned": [
   "얀부",
   "제다",
@@ -10,7 +10,7 @@
  "mofa": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:16:50Z",
+  "fetched_at": "2026-12-31T17:49:49Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +186,12 @@
   "last7d": 2,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-31T09:16:50Z"
+  "last_ok_at": "2026-12-31T17:49:49Z"
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:17:09Z",
+  "fetched_at": "2026-12-31T17:50:09Z",
   "events": [
    {
     "date": "2026-12-31",
@@ -780,12 +780,12 @@
   "history_days": 29,
   "history_since": "2026-12-03",
   "today": "2026-12-31",
-  "last_ok_at": "2026-12-31T09:17:09Z"
+  "last_ok_at": "2026-12-31T17:50:09Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:17:10Z",
+  "fetched_at": "2026-12-31T17:50:10Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1277,29 +1277,43 @@
   "mentions7d": {
    "지잔": 9,
    "리야드": 8,
-   "카미스무샤이트": 8,
-   "타이프": 7,
+   "카미스무샤이트": 7,
    "나즈란": 7,
+   "타이프": 6,
    "제다": 6,
    "아브하": 3,
-   "메디나": 2,
+   "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-31T09:17:10Z"
+  "last_ok_at": "2026-12-31T17:50:10Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:17:11Z",
+  "fetched_at": "2026-12-31T17:50:11Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-31T09:17:11Z"
+  "last_ok_at": "2026-12-31T17:50:11Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:17:11Z",
+  "fetched_at": "2026-12-31T17:50:11Z",
   "kr": [
+   {
+    "date": "2026-12-31",
+    "published": "2026-12-31T17:16:37+00:00",
+    "source": "뉴시스",
+    "title": "사우디 주도 연합군 \"후티, 홍해 남부에 기뢰 배치\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTllPUnBoeGc0QWdmbjRtWHdBQXRZM0x3NWY2dE5Ic0NvNzRjRnRBa0x6ZllUTzlGR2REVENhUUtDUGpQSm43anlPVWJhX2Z4b3B5c1R5TUFIQmxfQnQwQ9IBeEFVX3lxTE50R0NWZUg1XzQ0S1ZQaVJ0TjNFSmY3Qk9aWTlDdEhjSkJkUnNJbzdlSUhiUGlWT2RuQVRlRmU1Rno4TGJFeVlSX3dLU3ZCVkh5bHpRVlZyNm1nY05VRnBnaDV1ZDZYd1F2TVRETXI5aFF3cDNXV09mVQ?oc=5"
+   },
+   {
+    "date": "2026-12-31",
+    "published": "2026-12-31T14:54:59+00:00",
+    "source": "연합뉴스",
+    "title": "사우디 주도 연합군 \"후티 반군, 홍해 남부에 기뢰 부설 시작\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iN09KQmQ3V2poSmJkYkstTjdUbzFyVGdURVczRlVqNTVhRkU5eFJEOGtEVktERjQ1VkdRZjNOdkdXS29JdDA3YnIzQlNfLTMzMkxnekxOWGhMdmfSAWBBVV95cUxQb200cDQxTmJ1ZVNQUWw1WWQwLWthZDRiaU1ISDYwVWlsSm5aWmcwZ0xaRG1zb01fZnhmdGxuQWo5b3NVQm9mR0Z6d3YzelVpQXpCbnZSYWd4RFQzZXYySzY?oc=5"
+   },
    {
     "date": "2026-12-31",
     "published": "2026-12-31T01:47:56+00:00",
@@ -1320,29 +1334,15 @@
     "source": "뉴스1",
     "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YzVnb1BQbVNKRVNXd0oyWnhiUlNBTENMdUpUWkdzUDhVNWZaVTEwQVpwZHlIOXMtOS02ZS1HX0dLMEZ1UDVBcThaSlh6Q1luR3FReWtkUzFIVEk1ZlVqWExn?oc=5"
-   },
-   {
-    "date": "2026-12-30",
-    "published": "2026-12-30T21:08:03+00:00",
-    "source": "국민일보",
-    "title": "후티, 사우디 발전소·공항 등 공격⋯ “홍해 항구 떠나라” 경고",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01dmI4NXV0aDU1bzAtaURNTjAwV0h6djlQVWYtNDUtZDhUa1llQXd5MWhVN1l1ZUxlaXRCajZRV2ZvT3dPMXdZOVlUbjB4cGJTcFV3UExlVmU?oc=5"
-   },
-   {
-    "date": "2026-12-30",
-    "published": "2026-12-30T20:52:32+00:00",
-    "source": "MBC",
-    "title": "후티 \"리야드 발전소 등 타격\"‥사우디 기반시설 잇단 공격",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqQ1VuUFJkMXM2QTl0UkhTTmNucUtRSUJ2TmtFODgwbkR3eFUyYkVvM3lnTGtjOUhJc1BQTWp3QVozY0ZyRW84TjVZR20wY0NKYmRKdjBNSkNaMlFrYnBja0MwV01GWTM3djd4TWdhTFkxMHlBV1HSAXZBVV95cUxObGNCNmEzQklIVUpFXzBNX2hNRFR5cUltWHFaM3ROS09RXzdneEV3c29TMzJON1E3OURMVlFnd2NEY0x3SS16a2lBd2ZRZHF3SnMwc3N5MEpnTldRUHlROFpyVk9qOFBYWjMxVUtkOGU2S3U5R2V3?oc=5"
    }
   ],
   "en": [
    {
     "date": "2026-12-31",
-    "published": "2026-12-31T08:32:08+00:00",
-    "source": "Reuters",
-    "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    "published": "2026-12-31T16:18:46+00:00",
+    "source": "CNBC",
+    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5"
    },
    {
     "date": "2026-12-31",
@@ -1352,11 +1352,18 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
    },
    {
-    "date": "2026-12-31",
-    "published": "2026-12-31T00:05:19+00:00",
+    "date": "2026-12-30",
+    "published": "2026-12-30T19:49:48+00:00",
     "source": "Reuters",
-    "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+    "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T13:25:19+00:00",
+    "source": "Reuters",
+    "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5"
    },
    {
     "date": "2026-12-30",
@@ -1364,28 +1371,20 @@
     "source": "Al Jazeera",
     "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
-   },
-   {
-    "date": "2026-12-29",
-    "published": "2026-12-29T16:47:43+00:00",
-    "source": "The New York Times",
-    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-31T09:17:11Z"
+  "last_ok_at": "2026-12-31T17:50:11Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T09:17:12Z",
+  "fetched_at": "2026-12-31T17:50:12Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 33,
-  "baseline": 30,
-  "baseline_n": 13,
+  "count": 30,
+  "baseline": 28,
+  "baseline_n": 15,
   "tier": "정상",
   "history": {
-   "2026-09-30T06": 43,
    "2026-09-30T13": 44,
    "2026-09-30T19": 41,
    "2026-09-30T23": 41,
@@ -1720,14 +1719,15 @@
    "2026-12-30T14": 39,
    "2026-12-30T23": 27,
    "2026-12-31T01": 39,
-   "2026-12-31T09": 33
+   "2026-12-31T09": 33,
+   "2026-12-31T17": 30
   },
-  "last_ok_at": "2026-12-31T09:17:12Z"
+  "last_ok_at": "2026-12-31T17:50:12Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-31T09:17:12Z",
-  "last_ok_at": "2026-12-31T09:17:12Z"
+  "fetched_at": "2026-12-31T17:50:12Z",
+  "last_ok_at": "2026-12-31T17:50:12Z"
  }
 }
