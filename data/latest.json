@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:26:47Z",
+ "generated_at": "2027-01-01T06:36:02Z",
  "pinned": [
   "얀부",
   "제다",
@@ -8,9 +8,6 @@
   "담맘"
  ],
  "mofa": {
-  "ok": true,
-  "error": null,
-  "fetched_at": "2026-12-31T23:26:47Z",
   "source_url": "https://www.0404.go.kr/ntnSafetyInfo/107/detail",
   "advisories": [
    {
@@ -186,12 +183,16 @@
   "last7d": 2,
   "baseline": 3.5,
   "tier": "평시",
-  "last_ok_at": "2026-12-31T23:26:47Z"
+  "last_ok_at": "2026-12-31T23:26:47Z",
+  "ok": false,
+  "error": "HTTPSConnectionPool(host='www.0404.go.kr', port=443): Max retries exceeded with url: /ntnSafetyInfo/107/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.0404.go.kr', port=443) at 0x7f47f4b7dd30>, 'Connection to www.0404.go.kr timed out. (connect timeout=10)'))",
+  "fetched_at": "2027-01-01T06:36:02Z",
+  "stale": true
  },
  "events": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T23:27:08Z",
+  "fetched_at": "2027-01-01T06:37:02Z",
   "events": [
    {
     "date": "2026-12-31",
@@ -780,12 +781,12 @@
   "history_days": 30,
   "history_since": "2026-12-03",
   "today": "2027-01-01",
-  "last_ok_at": "2026-12-31T23:27:08Z"
+  "last_ok_at": "2027-01-01T06:37:02Z"
  },
  "telegram": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T23:27:09Z",
+  "fetched_at": "2027-01-01T06:37:03Z",
   "channel": "https://t.me/s/army21ye",
   "messages": [
    {
@@ -1297,21 +1298,28 @@
    "메디나": 1,
    "얀부": 1
   },
-  "last_ok_at": "2026-12-31T23:27:09Z"
+  "last_ok_at": "2027-01-01T06:37:03Z"
  },
  "firms": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T23:27:13Z",
+  "fetched_at": "2027-01-01T06:37:03Z",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
   "hotspots": [],
-  "last_ok_at": "2026-12-31T23:27:13Z"
+  "last_ok_at": "2027-01-01T06:37:03Z"
  },
  "news": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T23:27:13Z",
+  "fetched_at": "2027-01-01T06:37:04Z",
   "kr": [
+   {
+    "date": "2026-12-31",
+    "published": "2026-12-31T22:28:00+00:00",
+    "source": "채널A",
+    "title": "사우디 주도 연합군 “후티, 홍해 남부에 기뢰 배치 시작”",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVmRFSW5YRTlFYTkwSFU1WE1fYTRnb2ZGR2x1dG9ra3E4UC1aNzF0OTVaNnJyNEpkTjdMcldyeFZxcWpNODh4ODZUZzhOcGw4SXgwbG12cEdNbFBqUWfSAWNBVV95cUxQS0hsc1ZIVHlTQ2gzei01eFlBN3FhQk52bG9lRkZLMUJqbWEtbVF2R3NqX1hSMXlSZ19HNVBnLWVZTE11ZUM1SkN3MDFZWm4tWVFGRGFfQkI3MmNFb1FrVVVXVEU?oc=5"
+   },
    {
     "date": "2026-12-31",
     "published": "2026-12-31T17:16:37+00:00",
@@ -1339,13 +1347,6 @@
     "source": "뉴시스",
     "title": "사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRNIBeEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRA?oc=5"
-   },
-   {
-    "date": "2026-12-31",
-    "published": "2026-12-31T01:31:49+00:00",
-    "source": "뉴스1",
-    "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YzVnb1BQbVNKRVNXd0oyWnhiUlNBTENMdUpUWkdzUDhVNWZaVTEwQVpwZHlIOXMtOS02ZS1HX0dLMEZ1UDVBcThaSlh6Q1luR3FReWtkUzFIVEk1ZlVqWExn?oc=5"
    }
   ],
   "en": [
@@ -1371,33 +1372,32 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90MUgyNnpMRHdLWHc5X1pJcWIyRl8tZHhEa1hjMWJ1aG55ZURHYkU3NnUzVG5Ia01ZSHUxd2VnSUtoU09YelhCTF9OZFJDWDdCeVh0MGhKblJ1TW1xX256X3JCZmFlanFSWVhSbF9talI2ZDk1dlFXedIBfkFVX3lxTE9mcVpuVjQwWHdEUHRPUE01TUcxdkdjaDFrMkl0el9uM0dvTHRuTjJzb3RkYkc1QzNjMWtHT2JoVjFWdHVXNmxyR3dscDItTjJzT0x5bWRkbWFvbTRIUG41QjF0RjNRR1k0dzgzSmluWGN6OS1OS0pVNkdYMHVRUQ?oc=5"
    },
    {
-    "date": "2026-12-31",
-    "published": "2026-12-31T01:36:00+00:00",
-    "source": "The Guardian",
-    "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
-   },
-   {
     "date": "2026-12-30",
-    "published": "2026-12-30T19:49:48+00:00",
+    "published": "2026-12-30T20:00:52+00:00",
     "source": "Reuters",
     "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
+   },
+   {
+    "date": "2026-12-30",
+    "published": "2026-12-30T04:31:16+00:00",
+    "source": "Al Jazeera",
+    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5"
    }
   ],
-  "last_ok_at": "2026-12-31T23:27:13Z"
+  "last_ok_at": "2027-01-01T06:37:04Z"
  },
  "flights": {
   "ok": true,
   "error": null,
-  "fetched_at": "2026-12-31T23:27:14Z",
+  "fetched_at": "2027-01-01T06:37:05Z",
   "source_url": "https://data-cloud.flightradar24.com/zones/fcgi/feed.js",
-  "count": 29,
-  "baseline": 28.5,
-  "baseline_n": 24,
+  "count": 28,
+  "baseline": 25.0,
+  "baseline_n": 12,
   "tier": "정상",
   "history": {
-   "2026-09-30T19": 41,
    "2026-09-30T23": 41,
    "2026-10-01T05": 24,
    "2026-10-01T13": 31,
@@ -1732,14 +1732,15 @@
    "2026-12-31T01": 39,
    "2026-12-31T09": 33,
    "2026-12-31T17": 30,
-   "2026-12-31T23": 29
+   "2026-12-31T23": 29,
+   "2027-01-01T06": 28
   },
-  "last_ok_at": "2026-12-31T23:27:14Z"
+  "last_ok_at": "2027-01-01T06:37:05Z"
  },
  "notams": {
   "ok": true,
   "enabled": false,
-  "fetched_at": "2026-12-31T23:27:14Z",
-  "last_ok_at": "2026-12-31T23:27:14Z"
+  "fetched_at": "2027-01-01T06:37:05Z",
+  "last_ok_at": "2027-01-01T06:37:05Z"
  }
 }
